@@ -1,0 +1,141 @@
+/* Grade Search Specific Styles */
+
+.filter-bar {
+    display: flex;
+    gap: 1rem;
+    background: white;
+    padding: 1.25rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    margin-bottom: 2rem;
+    align-items: center;
+}
+
+.filter-bar select {
+    min-width: 200px;
+}
+
+.search-input {
+    flex: 1;
+}
+
+.grades-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.grade-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius-lg);
+    border-top: 4px solid var(--primary);
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+}
+
+.grade-card .label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.grade-card .value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--secondary);
+}
+
+.detail-link {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.detail-link:hover {
+    text-decoration: underline;
+}
+/* Auto-extracted from SinhVien/tracuudiem_v.html */
+.badge-mini.success { background: #ecfdf5; color: #10b981; border: 1px solid #10b98133; }
+.badge-mini.danger { background: #fef2f2; color: #ef4444; border: 1px solid #ef444433; }
+.badge-mini.warning { background: #fffbeb; color: #f59e0b; border: 1px solid #f59e0b33; }
+.badge-mini.primary { background: #eff6ff; color: #3b82f6; border: 1px solid #3b82f633; }
+
+.animate-row:hover {
+    background: #f8fafc !important;
+    transform: scale(1.002);
+}
+
+.auto-tracuudiem-v-001 { padding: 1rem 1.25rem; border-radius: 16px; margin-bottom: 1.25rem; border: 1.5px solid #dbeafe; background: linear-gradient(135deg, #eff6ff, #f8fafc); }
+.auto-tracuudiem-v-002 { display:flex; justify-content:space-between; gap:16px; align-items:flex-start; flex-wrap:wrap; }
+.auto-tracuudiem-v-003 { font-size:0.72rem; font-weight:900; color:#1d4ed8; text-transform:uppercase; }
+.auto-tracuudiem-v-004 { margin-top:6px; font-size:0.86rem; font-weight:850; color:#1e293b; }
+.auto-tracuudiem-v-005 { display:flex; gap:8px; flex-wrap:wrap; }
+.auto-tracuudiem-v-006 { display:inline-flex; align-items:center; height:32px; padding:0 12px; border-radius:999px; background:#dbeafe; color:#1d4ed8; font-size:0.72rem; font-weight:900; }
+.auto-tracuudiem-v-007 { display:inline-flex; align-items:center; height:32px; padding:0 12px; border-radius:999px; background:#fee2e2; color:#b91c1c; font-size:0.72rem; font-weight:900; }
+.auto-tracuudiem-v-008 { background: var(--luxury-gradient); padding: 1.25rem 2rem; border-radius: 18px; color: white; margin-bottom: 1.5rem; position: relative; overflow: hidden; box-shadow: var(--shadow-premium); }
+.auto-tracuudiem-v-009 { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; }
+.auto-tracuudiem-v-010 { display: flex; align-items: center; gap: 10px; margin-bottom: 0.4rem; }
+.auto-tracuudiem-v-011 { width: 34px; height: 34px; border-radius: 10px; background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; color: white; border: 1px solid rgba(255,255,255,0.1); }
+.auto-tracuudiem-v-012 { font-size: 20px; }
+.auto-tracuudiem-v-013 { font-size: 1.3rem; font-weight: 950; margin: 0; letter-spacing: -0.5px; }
+.auto-tracuudiem-v-014 { font-size: 0.8rem; opacity: 0.85; font-weight: 600; max-width: 600px; margin: 0; }
+.auto-tracuudiem-v-015 { text-align: right; }
+.auto-tracuudiem-v-016 { font-size: 0.65rem; font-weight: 950; opacity: 0.7; text-transform: uppercase; margin-bottom: 3px; letter-spacing: 1px; }
+.auto-tracuudiem-v-017 { font-size: 1.4rem; font-weight: 950; text-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.auto-tracuudiem-v-018 { position: absolute; right: -30px; top: -30px; opacity: 0.08; }
+.auto-tracuudiem-v-019 { font-size: 120px; }
+.auto-tracuudiem-v-020 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.auto-tracuudiem-v-021 { background: white; border-radius: 14px; }
+.auto-tracuudiem-v-022 { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; }
+.auto-tracuudiem-v-023 { width: 42px; height: 42px; border-radius: 12px; background: #ecfdf5; color: #10b981; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiem-v-024 { font-size: 0.65rem; font-weight: 950; color: #10b981; background: #d1fae5; padding: 4px 10px; border-radius: 100px; }
+.auto-tracuudiem-v-025 { margin: 0; font-size: 1.8rem; font-weight: 950; color: var(--secondary); letter-spacing: -1px; }
+.auto-tracuudiem-v-026 { margin: 4px 0 0; font-size: 0.75rem; color: #94a3b8; font-weight: 700; }
+.auto-tracuudiem-v-027 { width: 42px; height: 42px; border-radius: 12px; background: #eff6ff; color: #3b82f6; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiem-v-028 { font-size: 0.65rem; font-weight: 950; color: #3b82f6; background: #dbeafe; padding: 4px 10px; border-radius: 100px; }
+.auto-tracuudiem-v-029 { width: 42px; height: 42px; border-radius: 12px; background: #fdf2f8; color: #db2777; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiem-v-030 { font-size: 0.65rem; font-weight: 950; color: #db2777; background: #fce7f3; padding: 4px 10px; border-radius: 100px; }
+.auto-tracuudiem-v-031 { margin: 0; font-size: 1.25rem; font-weight: 950; color: var(--secondary); letter-spacing: -0.4px; }
+.auto-tracuudiem-v-032 { padding: 1.25rem 1.5rem; border-radius: 16px; margin-bottom: 1.25rem; border: 1.5px solid var(--border); background: white; }
+.auto-tracuudiem-v-033 { display: grid; grid-template-columns: 1.2fr 1.3fr auto auto; gap: 10px; align-items: end; }
+.auto-tracuudiem-v-034 { display:block; margin-bottom:6px; font-size:0.72rem; font-weight:900; color:#64748b; text-transform: uppercase; }
+.auto-tracuudiem-v-035 { height: 42px; border-radius: 10px; width: 100%; }
+.auto-tracuudiem-v-036 { height:42px; border-radius:10px; font-weight: 900; }
+.auto-tracuudiem-v-037 { font-size:18px; }
+.auto-tracuudiem-v-038 { height:42px; border-radius:10px; font-weight: 900; border: 1.5px solid #e2e8f0; color:#64748b; }
+.auto-tracuudiem-v-039 { padding: 0; overflow: hidden; border-radius: 24px; box-shadow: var(--shadow-premium); border: 1.5px solid var(--border); background: white; }
+.auto-tracuudiem-v-040 { padding: 1.5rem 2.5rem; border-bottom: 1.5px solid #f8fafc; background: #fcfcfc; display: flex; justify-content: space-between; align-items: center; }
+.auto-tracuudiem-v-041 { display: flex; align-items: center; gap: 12px; }
+.auto-tracuudiem-v-042 { width: 32px; height: 32px; border-radius: 8px; background: #f1f5f9; color: var(--secondary); display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiem-v-043 { font-size: 20px; }
+.auto-tracuudiem-v-044 { margin:0; font-size: 0.95rem; font-weight: 950; color: var(--secondary); }
+.auto-tracuudiem-v-045 { display: flex; gap: 10px; }
+.auto-tracuudiem-v-046 { border-radius: 10px; font-weight: 900; background: white; border: 1.5px solid #e2e8f0; color: #64748b; }
+.auto-tracuudiem-v-047 { font-size: 18px; }
+.auto-tracuudiem-v-048 { border: none; }
+.auto-tracuudiem-v-049 { width: 50px; text-align: center; }
+.auto-tracuudiem-v-050 { width: 130px; }
+.auto-tracuudiem-v-051 { width: 190px; }
+.auto-tracuudiem-v-052 { width: 80px; text-align: center; }
+.auto-tracuudiem-v-053 { width: 100px; text-align: center; }
+.auto-tracuudiem-v-054 { width: 180px; text-align: center; }
+.auto-tracuudiem-v-055 { width: 150px; text-align: center; }
+.auto-tracuudiem-v-056 { padding: 5rem; text-align: center; }
+.auto-tracuudiem-v-057 { display: flex; flex-direction: column; align-items: center; gap: 15px; }
+.auto-tracuudiem-v-058 { width: 60px; height: 60px; border-radius: 50%; background: #f8fafc; display: flex; align-items: center; justify-content: center; color: #cbd5e1; }
+.auto-tracuudiem-v-059 { font-size: 32px; }
+.auto-tracuudiem-v-060 { margin:0; font-size: 0.85rem; font-weight: 900; color: #94a3b8; }
+.auto-tracuudiem-v-061 { position:fixed; inset:0; background:rgba(15,23,42,0.65); display:none; align-items:center; justify-content:center; z-index:9999; }
+.auto-tracuudiem-v-062 { width:min(560px, calc(100vw - 32px)); background:white; border-radius:20px; padding:1.4rem; box-shadow:0 20px 40px rgba(15,23,42,0.25); }
+.auto-tracuudiem-v-063 { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:1rem; }
+.auto-tracuudiem-v-064 { font-size:1rem; font-weight:950; color:var(--secondary); }
+.auto-tracuudiem-v-065 { font-size:0.78rem; color:#64748b; font-weight:700; margin-top:4px; }
+.auto-tracuudiem-v-066 { border:none; background:none; color:#64748b; cursor:pointer; }
+.auto-tracuudiem-v-067 { display:block; font-size:0.75rem; font-weight:900; color:#64748b; margin-bottom:8px; }
+.auto-tracuudiem-v-068 { width:100%; min-height:120px; border:1px solid #e2e8f0; border-radius:12px; padding:12px; font-size:0.82rem; font-weight:600; color:#334155; }
+.auto-tracuudiem-v-069 { display:flex; justify-content:flex-end; gap:8px; margin-top:1rem; }
+.auto-tracuudiem-v-070 { height:38px; border-radius:10px; font-weight:900; }

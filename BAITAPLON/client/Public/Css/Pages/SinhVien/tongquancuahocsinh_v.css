@@ -1,0 +1,117 @@
+/* Auto-extracted from SinhVien/tongquancuahocsinh_v.html */
+.dash-action-v2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem;
+    background: #fcfcfc;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    text-decoration: none;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dash-action-v2 span {
+    width: 45px;
+    height: 45px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+.dash-action-v2 {
+    font-size: 0.7rem;
+    font-weight: 950;
+    color: var(--secondary);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+.dash-action-v2:hover {
+    transform: none;
+    background: white;
+    border-color: var(--primary);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.06);
+}
+
+.auto-tongquancuahocsinh-v-001 { background: var(--luxury-gradient); padding: 1.5rem 2rem; border-radius: 18px; color: white; margin-bottom: 1.5rem; position: relative; overflow: hidden; box-shadow: var(--shadow-premium); }
+.auto-tongquancuahocsinh-v-002 { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; }
+.auto-tongquancuahocsinh-v-003 { display: flex; align-items: center; gap: 10px; margin-bottom: 0.5rem; }
+.auto-tongquancuahocsinh-v-004 { width: 34px; height: 34px; border-radius: 10px; background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; color: white; border: 1px solid rgba(255,255,255,0.1); }
+.auto-tongquancuahocsinh-v-005 { font-size: 20px; }
+.auto-tongquancuahocsinh-v-006 { font-size: 1.3rem; font-weight: 950; margin: 0; letter-spacing: -0.5px; }
+.auto-tongquancuahocsinh-v-007 { font-size: 0.82rem; opacity: 0.85; font-weight: 600; max-width: 600px; margin: 0; }
+.auto-tongquancuahocsinh-v-008 { color: #6ee7b7; font-weight: 900; background: rgba(0,0,0,0.2); padding: 2px 8px; border-radius: 6px; }
+.auto-tongquancuahocsinh-v-009 { text-align: right; }
+.auto-tongquancuahocsinh-v-010 { padding: 8px 16px; font-size: 0.72rem; background: rgba(255,255,255,0.15); }
+.auto-tongquancuahocsinh-v-011 { font-size: 14px; }
+.auto-tongquancuahocsinh-v-012 { position: absolute; right: -20px; top: -20px; opacity: 0.08; }
+.auto-tongquancuahocsinh-v-013 { font-size: 120px; }
+.auto-tongquancuahocsinh-v-014 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.auto-tongquancuahocsinh-v-015 { background: white; }
+.auto-tongquancuahocsinh-v-016 { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.auto-tongquancuahocsinh-v-017 { width: 36px; height: 36px; border-radius: 10px; background: #ecfdf5; color: #10b981; display: flex; align-items: center; justify-content: center; }
+.auto-tongquancuahocsinh-v-018 { font-size: 0.62rem; font-weight: 950; color: #10b981; background: #d1fae5; padding: 3px 8px; border-radius: 100px; }
+.auto-tongquancuahocsinh-v-019 { margin: 0; font-size: 1.3rem; font-weight: 950; color: var(--secondary); }
+.auto-tongquancuahocsinh-v-020 { margin: 3px 0 0; font-size: 0.72rem; color: #94a3b8; font-weight: 700; }
+.auto-tongquancuahocsinh-v-021 { width: 36px; height: 36px; border-radius: 10px; background: #fffbeb; color: #f59e0b; display: flex; align-items: center; justify-content: center; }
+.auto-tongquancuahocsinh-v-022 { font-size: 0.62rem; font-weight: 950; color: #f59e0b; background: #fef3c7; padding: 3px 8px; border-radius: 100px; }
+.auto-tongquancuahocsinh-v-023 { width: 36px; height: 36px; border-radius: 10px; background: #eff6ff; color: #3b82f6; display: flex; align-items: center; justify-content: center; }
+.auto-tongquancuahocsinh-v-024 { font-size: 0.62rem; font-weight: 950; color: #3b82f6; background: #dbeafe; padding: 3px 8px; border-radius: 100px; }
+.auto-tongquancuahocsinh-v-025 { width: 36px; height: 36px; border-radius: 10px; background: #fdf2f8; color: #db2777; display: flex; align-items: center; justify-content: center; }
+.auto-tongquancuahocsinh-v-026 { font-size: 0.62rem; font-weight: 950; color: #db2777; background: #fce7f3; padding: 3px 8px; border-radius: 100px; }
+.auto-tongquancuahocsinh-v-027 { display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; align-items: stretch; }
+.auto-tongquancuahocsinh-v-028 { display: flex; flex-direction: column; gap: 2rem; }
+.auto-tongquancuahocsinh-v-029 { padding: 2.5rem; border-radius: 24px; box-shadow: var(--shadow-premium); border: 1.5px solid var(--border); background: white; }
+.auto-tongquancuahocsinh-v-030 { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.auto-tongquancuahocsinh-v-031 { display: flex; align-items: center; gap: 12px; }
+.auto-tongquancuahocsinh-v-032 { width: 32px; height: 32px; border-radius: 8px; background: #f8fafc; color: var(--primary); display: flex; align-items: center; justify-content: center; }
+.auto-tongquancuahocsinh-v-033 { font-size: 20px; }
+.auto-tongquancuahocsinh-v-034 { margin: 0; font-size: 0.95rem; font-weight: 950; color: var(--secondary); }
+.auto-tongquancuahocsinh-v-035 { font-size: 0.65rem; color: #94a3b8; font-weight: 850; background: #f1f5f9; padding: 5px 12px; border-radius: 8px; }
+.auto-tongquancuahocsinh-v-036 { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+.auto-tongquancuahocsinh-v-037 { text-align: center; }
+.auto-tongquancuahocsinh-v-038 { position: relative; width: 160px; height: 160px; margin: 0 auto 1.5rem; }
+.auto-tongquancuahocsinh-v-039 { width: 100%; height: 100%; transform: rotate(-90deg); }
+.auto-tongquancuahocsinh-v-040 { transition: stroke-dashoffset 1s ease-out; }
+.auto-tongquancuahocsinh-v-041 { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; }
+.auto-tongquancuahocsinh-v-042 { display: block; font-size: 1.8rem; font-weight: 950; color: var(--secondary); }
+.auto-tongquancuahocsinh-v-043 { display: block; font-size: 0.6rem; font-weight: 900; color: #94a3b8; text-transform: uppercase; }
+.auto-tongquancuahocsinh-v-044 { font-size: 0.85rem; font-weight: 950; color: var(--secondary); margin-bottom: 4px; }
+.auto-tongquancuahocsinh-v-045 { font-size: 2.2rem; font-weight: 950; color: var(--secondary); letter-spacing: -1px; }
+.auto-tongquancuahocsinh-v-046 { margin-top: 1rem; display: flex; align-items: center; gap: 8px; color: #059669; font-weight: 900; font-size: 0.75rem; background: #ecfdf5; padding: 6px 12px; border-radius: 8px; width: fit-content; }
+.auto-tongquancuahocsinh-v-047 { font-size: 18px; }
+.auto-tongquancuahocsinh-v-048 { margin-top: 1.25rem; font-size: 0.75rem; color: #64748b; font-weight: 600; line-height: 1.5; }
+.auto-tongquancuahocsinh-v-049 { padding: 2rem; border-radius: 20px; background: #fffbeb; border: 1.5px solid #fde68a; }
+.auto-tongquancuahocsinh-v-050 { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.auto-tongquancuahocsinh-v-051 { display: flex; align-items: center; gap: 10px; }
+.auto-tongquancuahocsinh-v-052 { width: 40px; height: 40px; border-radius: 12px; background: #fbbf24; color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 15px rgba(251, 191, 36, 0.3); }
+.auto-tongquancuahocsinh-v-053 { font-size: 22px; }
+.auto-tongquancuahocsinh-v-054 { margin: 0; font-size: 1rem; font-weight: 950; color: #92400e; }
+.auto-tongquancuahocsinh-v-055 { font-size: 0.65rem; font-weight: 900; color: #92400e; background: #fde68a; padding: 4px 10px; border-radius: 999px; }
+.auto-tongquancuahocsinh-v-056 { display: flex; flex-direction: column; gap: 10px; }
+.auto-tongquancuahocsinh-v-057 { margin: 0; font-size: 0.8rem; color: #b45309; font-weight: 700; }
+.auto-tongquancuahocsinh-v-058 { padding: 2rem; border-radius: 20px; background: white; border: 1.5px solid var(--border); }
+.auto-tongquancuahocsinh-v-059 { display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; }
+.auto-tongquancuahocsinh-v-060 { margin:0; font-size:0.95rem; font-weight:950; color:var(--secondary); }
+.auto-tongquancuahocsinh-v-061 { margin:4px 0 0; font-size:0.72rem; color:#64748b; font-weight:700; }
+.auto-tongquancuahocsinh-v-062 { font-size:0.72rem; font-weight:900; color:var(--primary); text-decoration:none; }
+.auto-tongquancuahocsinh-v-063 { display:flex; flex-direction:column; gap:10px; }
+.auto-tongquancuahocsinh-v-064 { padding:1rem; border:1px dashed #cbd5e1; border-radius:12px; font-size:0.78rem; color:#64748b; font-weight:700; }
+.auto-tongquancuahocsinh-v-065 { padding: 2rem; border-radius: 24px; box-shadow: var(--shadow-premium); border: 1.5px solid var(--border); background: white; }
+.auto-tongquancuahocsinh-v-066 { margin: 0 0 1.5rem; font-size: 0.9rem; font-weight: 950; color: var(--secondary); letter-spacing: -0.3px; }
+.auto-tongquancuahocsinh-v-067 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.auto-tongquancuahocsinh-v-068 { background: #ecfdf5; color: #10b981; }
+.auto-tongquancuahocsinh-v-069 { background: #fffbeb; color: #f59e0b; }
+.auto-tongquancuahocsinh-v-070 { background: #eff6ff; color: #3b82f6; }
+.auto-tongquancuahocsinh-v-071 { background: #fdf2f8; color: #db2777; }
+.auto-tongquancuahocsinh-v-072 { padding: 2.5rem; border-radius: 24px; background: var(--primary); color: white; position: relative; overflow: hidden; box-shadow: var(--shadow-premium); }
+.auto-tongquancuahocsinh-v-073 { position: relative; z-index: 2; }
+.auto-tongquancuahocsinh-v-074 { width: 42px; height: 42px; background: rgba(255,255,255,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.auto-tongquancuahocsinh-v-075 { font-size: 0.65rem; font-weight: 900; opacity: 0.7; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; }
+.auto-tongquancuahocsinh-v-076 { margin:0; font-size: 1.4rem; font-weight: 950; letter-spacing: -0.5px; }
+.auto-tongquancuahocsinh-v-077 { margin-top: 1.5rem; height: 2px; width: 40px; background: var(--primary); }
+.auto-tongquancuahocsinh-v-078 { margin-top: 1.5rem; font-size: 0.75rem; opacity: 0.8; font-weight: 500; line-height: 1.6; }
+.auto-tongquancuahocsinh-v-079 { position: absolute; right: -15px; bottom: -15px; opacity: 0.05; }
+.auto-tongquancuahocsinh-v-080 { font-size: 100px; }

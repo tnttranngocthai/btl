@@ -1,0 +1,158 @@
+<div class="container auto-login-v-001">
+    <!-- Left Side -->
+    <div class="left-side">
+        <div class="overlay">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA3oaxz-Tjbs58MX1rUWgYDRRiy1pHYeOThAhu2Y6qCWVR2v1TMm6RaBW18-8Ab8_5y7hYP8UT16GVnPp0bh_a7AiK3ijXWeNrcs-mTHYf3ZD5ipMAXJRbTgvU5b8JqqS0uE4rndcG9sWM2qO3CkNSYIsjAvrv27Ikw2bm9eIV130zrvzi_dE79yd7HK4SejW4dB3hWLWS8DLt4Ls8JIjd-1elfrBp4E4euzdkFJTOdVaD9ZOg-KCPiWpu5d7BlrFI-pLDcS-2aqkc"
+                 alt="UTT Campus" />
+            <div class="gradient"></div>
+        </div>
+        <div class="left-content">
+            <div class="logo">
+                <span class="material-symbols-outlined">school</span>
+                <h2>University Of Transport Technology</h2>
+            </div>
+            <h1>Hệ thống quản lý đào tạo trực tuyến</h1>
+            <p>Truy cập thông tin khóa học, lịch thi, và kết quả học tập mọi lúc mọi nơi. Nền tảng hỗ trợ sinh viên và giảng viên tối ưu hóa quy trình đào tạo.</p>
+            <div class="footer">
+                <span>© 2024 University Portal</span>
+                <span>•</span>
+                <a href="#" class="auto-login-v-002">Chính sách bảo mật</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right-side">
+        <div class="login-box auto-login-v-003">
+            <h1>Chào mừng trở lại</h1>
+            <p>Vui lòng đăng nhập để truy cập hệ thống.</p>
+
+            <!-- Login Form -->
+            <form id="login-form" method="POST" action="#">
+                <div>
+                    <label for="username">Tên đăng nhập / Mã SV</label>
+                    <div class="input-group">
+                        <span class="material-symbols-outlined">person</span>
+                        <input type="text" id="username" name="username" value="" placeholder="Nhập mã sinh viên hoặc email" required />
+                    </div>
+                </div>
+
+                <div>
+                    <label for="password">Mật khẩu</label>
+                    <div class="input-group">
+                        <span class="material-symbols-outlined">lock</span>
+                        <input type="password" id="password" name="password" placeholder="Nhập mật khẩu của bạn" required />
+                        <button type="button" id="togglePassword" class="toggle-btn" title="Hiện/Ẩn mật khẩu">
+                            <span class="material-symbols-outlined">visibility_off</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="options">
+                    <label>
+                        <input type="checkbox" name="remember"  />
+                        <span>Ghi nhớ đăng nhập</span>
+                    </label>
+                    <a href="/BAITAPLON/client/login/forgotPassword" class="forgot-link">Quên mật khẩu?</a>
+                </div>
+
+                <button type="submit" name="btnLogin" class="auto-login-v-004">Đăng nhập hệ thống</button>
+            </form>
+
+            <div class="divider">Hoặc hỗ trợ</div>
+
+            <div class="support">
+              <a href="javascript:void(0)" onclick="openModal('helpModal')"><span class="material-symbols-outlined">help</span> Hướng dẫn</a>
+              <a href="javascript:void(0)" onclick="openModal('contactModal')"><span class="material-symbols-outlined">contact_support</span> Liên hệ Admin</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modals -->
+<div id="helpModal" class="modal">
+    <div class="modal-content">
+        <button class="modal-close" onclick="closeModal('helpModal')"><span class="material-symbols-outlined">close</span></button>
+        <h2 class="auto-login-v-005">Hướng dẫn truy cập 📖</h2>
+        <div class="auto-login-v-006">
+            <p><b>1. Tài khoản mặc định:</b></p>
+            <ul class="auto-login-v-007">
+                <li>Mã sinh viên (Dành cho SV)</li>
+                <li>Mã giảng viên (Dành cho GV)</li>
+            </ul>
+            <p><b>2. Mật khẩu lần đầu:</b></p>
+            <p>Mặc định là ngày tháng năm sinh (ddmmyyyy) hoặc mật khẩu do Quản trị viên cấp.</p>
+            <p><b>3. Lưu ý bảo mật:</b></p>
+            <p>Vui lòng đổi mật khẩu định kỳ và không cung cấp tài khoản cho người khác.</p>
+        </div>
+        <button class="btn-primary auto-login-v-008" onclick="closeModal('helpModal')">Đã hiểu</button>
+    </div>
+</div>
+
+<div id="contactModal" class="modal">
+    <div class="modal-content">
+        <button class="modal-close" onclick="closeModal('contactModal')"><span class="material-symbols-outlined">close</span></button>
+        <h2 class="auto-login-v-005">Hỗ trợ Kỹ thuật 🎧</h2>
+        <div class="auto-login-v-009">
+            <div class="auto-login-v-010">
+                <div class="auto-login-v-011">
+                    <span class="material-symbols-outlined">mail</span>
+                </div>
+                <div>
+                    <p class="auto-login-v-012">Email hỗ trợ</p>
+                    <p class="auto-login-v-013">admin@utt.edu.vn</p>
+                </div>
+            </div>
+            <div class="auto-login-v-014">
+                <div class="auto-login-v-011">
+                    <span class="material-symbols-outlined">phone_iphone</span>
+                </div>
+                <div>
+                    <p class="auto-login-v-012">Hotline (24/7)</p>
+                    <p class="auto-login-v-013">024.333.666</p>
+                </div>
+            </div>
+        </div>
+        <p class="auto-login-v-015">Phòng Công nghệ thông tin - Tầng 2, Nhà A1</p>
+    </div>
+</div>
+
+<script>
+    // Password visibility toggle logic
+    const togglePassword = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+
+    if (togglePassword && passwordInput) {
+        togglePassword.addEventListener('click', function() {
+            const isPassword = passwordInput.type === 'password';
+            passwordInput.type = isPassword ? 'text' : 'password';
+            this.querySelector('span').textContent = isPassword ? 'visibility' : 'visibility_off';
+        });
+    }
+
+    // Modal triggers
+    function openModal(id) {
+        document.getElementById(id).classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(id) {
+        document.getElementById(id).classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    // Escape key to close modals
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            const activeModal = document.querySelector('.modal.active');
+            if (activeModal) closeModal(activeModal.id);
+        }
+    });
+
+    // Close on click outside content
+    window.onclick = function(event) {
+        if (event.target.classList.contains('modal')) {
+            closeModal(event.target.id);
+        }
+    }
+</script>

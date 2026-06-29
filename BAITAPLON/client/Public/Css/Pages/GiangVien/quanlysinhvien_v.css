@@ -1,0 +1,29 @@
+/* Auto-extracted from GiangVien/quanlysinhvien_v.html */
+@media (max-width: 1200px) {
+    .teacher-class-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+.auto-quanlysinhvien-v-001 { margin-bottom: 2rem; }
+.auto-quanlysinhvien-v-002 { display: flex; align-items: center; gap: 12px; margin-bottom: 0.5rem; }
+.auto-quanlysinhvien-v-003 { width: 38px; height: 38px; border-radius: 10px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2); }
+.auto-quanlysinhvien-v-004 { font-size: 22px; }
+.auto-quanlysinhvien-v-005 { margin: 0; font-size: 1.4rem; }
+.auto-quanlysinhvien-v-006 { font-size: 0.85rem; }
+.auto-quanlysinhvien-v-007 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.3rem; }
+.auto-quanlysinhvien-v-008 { padding: 0.85rem 1rem; border-radius: 14px; border: 1.5px solid var(--border); }
+.auto-quanlysinhvien-v-009 { margin: 0; font-size: 0.66rem; font-weight: 900; text-transform: uppercase; color: #64748b; }
+.auto-quanlysinhvien-v-010 { margin: 6px 0 0; font-size: 1.2rem; font-weight: 950; color: var(--secondary); }
+.auto-quanlysinhvien-v-011 { margin: 6px 0 0; font-size: 1rem; font-weight: 900; color: var(--secondary); }
+.auto-quanlysinhvien-v-012 { grid-template-columns: 1.5fr 1fr 150px; }
+.auto-quanlysinhvien-v-013 { height: 44px; width: 100%; border-radius: 12px; font-weight: 900; }
+.auto-quanlysinhvien-v-014 { margin-top: 1rem; padding: 0; overflow: hidden; border-radius: 16px; border: 1.5px solid var(--border); }
+.auto-quanlysinhvien-v-015 { border: none; }
+.auto-quanlysinhvien-v-016 { width: 50px; text-align: center; }
+.auto-quanlysinhvien-v-017 { width: 120px; }
+.auto-quanlysinhvien-v-018 { width: 220px; }
+.auto-quanlysinhvien-v-019 { width: 120px; text-align: center; }
+.auto-quanlysinhvien-v-020 { width: 100px; text-align: right; }
+.auto-quanlysinhvien-v-021 { text-align: center; padding: 4rem; color: var(--text-muted); }
+.auto-quanlysinhvien-v-022 { font-size: 3rem; opacity: 0.1; display: block; margin-bottom: 1rem; }

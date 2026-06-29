@@ -1,0 +1,245 @@
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<div class="header-main page-title-bar">
+    <div class="page-title-layout">
+        <div class="page-title-icon">
+            <span class="material-symbols-outlined">query_stats</span>
+        </div>
+        <div class="page-title-copy">
+            <h2 class="title-main">Phân tích &amp; Thống kê Giảng dạy</h2>
+            <p class="subtitle-main">Phân tích phổ điểm, tỷ lệ đạt/trượt và theo dõi yêu cầu phúc khảo theo học phần.</p>
+        </div>
+    </div>
+</div>
+
+<div class="premium-filter-card auto-thongke-v-006">
+    <form id="teacher-dashboard-form" method="POST" action="#">
+        <label class="filter-label-premium auto-thongke-v-007">LỰA CHỌN HỌC PHẦN CẦN PHÂN TÍCH</label>
+        <div class="auto-thongke-v-008">
+            <div class="filter-input-group auto-thongke-v-009">
+                <span class="material-symbols-outlined filter-icon-premium">analytics</span>
+                <select id="teacher-dashboard-course" name="ddlcourse" class="premium-select auto-thongke-v-010">
+                    <option value="">-- Tất cả học phần bạn đang phụ trách --</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary auto-thongke-v-011">
+                TRA CỨU
+            </button>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-thongke-v-012">
+    <div class="auto-thongke-v-013">
+        <div>
+            <div class="auto-thongke-v-014">PHÊ DUYỆT YÊU CẦU SỬA ĐIỂM CỦA GIẢNG VIÊN</div>
+            <div class="auto-thongke-v-015">Dành cho trưởng bộ môn: xem giảng viên nào gửi, học phần nào, lý do gì rồi duyệt chuyển lên admin hoặc từ chối.</div>
+        </div>
+        <span id="teacher-dashboard-department-correction-count" class="auto-thongke-v-016">0 yêu cầu đang chờ</span>
+    </div>
+    <div class="table-container auto-thongke-v-017">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Giảng viên gửi</th>
+                    <th>Sinh viên</th>
+                    <th>Học phần</th>
+                    <th>Lý do</th>
+                    <th class="auto-thongke-v-018">Duyệt bộ môn</th>
+                </tr>
+            </thead>
+            <tbody id="teacher-dashboard-department-correction-tbody">
+                <tr><td colspan="5" class="auto-thongke-v-019">Đang tải yêu cầu sửa điểm...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="card auto-thongke-v-012">
+    <div class="auto-thongke-v-013">
+        <div>
+            <div class="auto-thongke-v-014">THEO DÕI YÊU CẦU XIN SỬA ĐIỂM CỦA BẠN</div>
+            <div class="auto-thongke-v-015">Đơn đã được admin duyệt sẽ vẫn nằm ở đây cho đến khi bạn bấm vào và sửa điểm xong.</div>
+        </div>
+        <span id="teacher-dashboard-own-correction-count" class="auto-thongke-v-016">0 yêu cầu</span>
+    </div>
+    <div class="table-container auto-thongke-v-017">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Sinh viên</th>
+                    <th>Học phần</th>
+                    <th>Lý do</th>
+                    <th class="auto-thongke-v-018">Trạng thái</th>
+                    <th class="auto-thongke-v-018">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody id="teacher-dashboard-own-correction-tbody">
+                <tr><td colspan="5" class="auto-thongke-v-019">Đang tải yêu cầu xin sửa điểm...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="card auto-thongke-v-012">
+    <div class="auto-thongke-v-013">
+        <div>
+            <div class="auto-thongke-v-014">KHU RÀ SOÁT PHÚC KHẢO</div>
+            <div class="auto-thongke-v-015">Nếu có thông báo phúc khảo, xử lý trực tiếp ngay ở bảng bên dưới rồi gửi lại cho admin chốt.</div>
+        </div>
+        <span id="teacher-dashboard-review-count" class="auto-thongke-v-016">0 yêu cầu đang chờ</span>
+    </div>
+    <div class="table-container auto-thongke-v-017">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Sinh viên</th>
+                    <th>Học phần</th>
+                    <th>Điểm hiện tại</th>
+                    <th>Lý do / Ghi chú admin</th>
+                    <th class="auto-thongke-v-018">Rà soát và gửi lại admin</th>
+                </tr>
+            </thead>
+            <tbody id="teacher-dashboard-assigned-review-tbody">
+                <tr><td colspan="5" class="auto-thongke-v-019">Đang tải dữ liệu phúc khảo...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="grid col-2 gap-2 auto-thongke-v-020">
+    <div class="card auto-thongke-v-021">
+        <div class="auto-thongke-v-022">
+            <div class="auto-thongke-v-023">
+                <div class="auto-thongke-v-024">
+                    <span class="material-symbols-outlined auto-thongke-v-025">leaderboard</span>
+                </div>
+                <h3 class="auto-thongke-v-026">PHỔ ĐIỂM TỔNG KẾT</h3>
+            </div>
+            <span class="auto-thongke-v-027">Theo hệ 10</span>
+        </div>
+        <div class="auto-thongke-v-028">
+            <canvas id="gradeDistributionChart"></canvas>
+        </div>
+    </div>
+
+    <div class="auto-thongke-v-029">
+        <div class="card auto-thongke-v-030">
+            <h3 class="auto-thongke-v-031">
+                <span class="material-symbols-outlined auto-thongke-v-032">donut_large</span>
+                TỶ LỆ HOÀN THÀNH MÔN HỌC
+            </h3>
+            <div class="auto-thongke-v-033">Hệ thống tự tính tỷ lệ đạt và chưa đạt theo học phần đang chọn.</div>
+            <div class="auto-thongke-v-034">
+                <div>
+                    <div class="auto-thongke-v-035">
+                        <span class="auto-thongke-v-036">ĐẠT (PASS)</span>
+                        <span id="teacher-dashboard-rate-pass" class="auto-thongke-v-037">0%</span>
+                    </div>
+                    <div class="auto-thongke-v-038">
+                        <div id="teacher-dashboard-rate-pass-bar" class="auto-thongke-v-039"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="auto-thongke-v-035">
+                        <span class="auto-thongke-v-040">HỌC LẠI (FAIL)</span>
+                        <span id="teacher-dashboard-rate-fail" class="auto-thongke-v-037">0%</span>
+                    </div>
+                    <div class="auto-thongke-v-038">
+                        <div id="teacher-dashboard-rate-fail-bar" class="auto-thongke-v-041"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="auto-thongke-v-042">
+                <p class="auto-thongke-v-043">
+                    <span class="material-symbols-outlined auto-thongke-v-044">verified</span>
+                    Tỷ lệ này phản ánh hiệu quả giảng dạy và khả năng tiếp thu của sinh viên trong khóa học này.
+                </p>
+            </div>
+        </div>
+
+        <div class="card auto-thongke-v-045">
+            <div class="auto-thongke-v-046">
+                <span class="material-symbols-outlined auto-thongke-v-047">auto_awesome</span>
+                <span class="auto-thongke-v-048">Nhận xét hệ thống</span>
+            </div>
+            <p id="teacher-dashboard-summary-text" class="auto-thongke-v-049">Hệ thống đang phân tích dữ liệu lớp học.</p>
+        </div>
+    </div>
+</div>
+
+<div class="card auto-thongke-v-050">
+    <div class="auto-thongke-v-051">
+        <div class="auto-thongke-v-023">
+            <div class="auto-thongke-v-052"></div>
+            <h3 class="auto-thongke-v-053">DANH SÁCH SINH VIÊN CHƯA ĐẠT (RETREAT)</h3>
+        </div>
+        <span class="auto-thongke-v-054">CHÚ Ý THEO DÕI</span>
+    </div>
+    <div class="table-container auto-thongke-v-055">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-thongke-v-056">Mã SV</th>
+                    <th>Họ và tên sinh viên</th>
+                    <th>Lớp học phần</th>
+                    <th class="auto-thongke-v-057">Điểm TK (Hệ 10)</th>
+                    <th class="auto-thongke-v-058">Kết quả học tập</th>
+                </tr>
+            </thead>
+            <tbody id="teacher-dashboard-retake-tbody">
+                <tr><td colspan="5" class="auto-thongke-v-059">Đang tải danh sách sinh viên chưa đạt...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="card auto-thongke-v-060">
+    <div class="auto-thongke-v-051">
+        <div class="auto-thongke-v-023">
+            <div class="auto-thongke-v-061"></div>
+            <h3 class="auto-thongke-v-053">LỊCH SỬ XIN SỬA ĐIỂM</h3>
+        </div>
+    </div>
+    <div class="table-container auto-thongke-v-055">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Sinh viên</th>
+                    <th>Học phần</th>
+                    <th>Từ điểm cũ -> điểm mới</th>
+                    <th class="auto-thongke-v-058">Kết quả</th>
+                    <th class="auto-thongke-v-064">Thời gian sửa</th>
+                </tr>
+            </thead>
+            <tbody id="teacher-dashboard-correction-history-tbody">
+                <tr><td colspan="5" class="auto-thongke-v-067">Đang tải lịch sử xin sửa điểm...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="card auto-thongke-v-060">
+    <div class="auto-thongke-v-051">
+        <div class="auto-thongke-v-023">
+            <div class="auto-thongke-v-066"></div>
+            <h3 class="auto-thongke-v-053">LỊCH SỬ PHÚC KHẢO</h3>
+        </div>
+    </div>
+    <div class="table-container auto-thongke-v-055">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Sinh viên</th>
+                    <th>Học phần</th>
+                    <th>Rà soát của giảng viên</th>
+                    <th class="auto-thongke-v-058">Trạng thái</th>
+                    <th class="auto-thongke-v-064">Thời gian</th>
+                </tr>
+            </thead>
+            <tbody id="teacher-dashboard-review-history-tbody">
+                <tr><td colspan="5" class="auto-thongke-v-067">Đang tải lịch sử phúc khảo...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>

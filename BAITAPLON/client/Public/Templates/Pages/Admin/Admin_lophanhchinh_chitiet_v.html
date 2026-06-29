@@ -1,0 +1,95 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_DetailLayout_v.css">
+
+<div id="admin-class-detail-page" data-class-id="" class="nav-header auto-admin-lophanhchinh-chitiet-v-001">
+    <a href="/BAITAPLON/client/Admin_Lop" class="back-btn auto-admin-lophanhchinh-chitiet-v-002">
+        <span class="material-symbols-outlined auto-admin-lophanhchinh-chitiet-v-003">arrow_back</span> 
+        QUẢN LÝ LỚP HÀNH CHÍNH
+    </a>
+</div>
+
+<div class="detail-hero-mini auto-admin-lophanhchinh-chitiet-v-004">
+    <div class="auto-admin-lophanhchinh-chitiet-v-005">
+        <div class="auto-admin-lophanhchinh-chitiet-v-006">
+            <span class="material-symbols-outlined auto-admin-lophanhchinh-chitiet-v-007">database</span>
+            Thông số lớp hành chính
+        </div>
+        <div class="auto-admin-lophanhchinh-chitiet-v-008">
+            <h1 id="admin-class-title" class="auto-admin-lophanhchinh-chitiet-v-009">--</h1>
+            <span id="admin-class-code" class="auto-admin-lophanhchinh-chitiet-v-010">#--</span>
+        </div>
+        
+        <div class="auto-admin-lophanhchinh-chitiet-v-011">
+            <div id="admin-class-faculty-chip" class="hero-chip">
+                <span class="material-symbols-outlined">account_balance</span>
+                --
+            </div>
+            <div id="admin-class-major-chip" class="hero-chip">
+                <span class="material-symbols-outlined">auto_stories</span>
+                --
+            </div>
+        </div>
+    </div>
+    <div class="auto-admin-lophanhchinh-chitiet-v-012">
+        <span class="material-symbols-outlined auto-admin-lophanhchinh-chitiet-v-013">school</span>
+    </div>
+</div>
+
+<div class="card compact-card auto-admin-lophanhchinh-chitiet-v-014">
+    <div class="auto-admin-lophanhchinh-chitiet-v-015">
+        <div>
+            <div class="auto-admin-lophanhchinh-chitiet-v-016">Giáo viên chủ nhiệm</div>
+            <div id="admin-class-homeroom-name" class="auto-admin-lophanhchinh-chitiet-v-017">
+                Chưa phân công
+            </div>
+            <div id="admin-class-homeroom-code" class="auto-admin-lophanhchinh-chitiet-v-018">
+                Sau khi phân công, giáo viên chủ nhiệm sẽ nhập điểm rèn luyện cho lớp này.
+            </div>
+        </div>
+        <form id="admin-class-homeroom-form" method="POST" action="#" class="auto-admin-lophanhchinh-chitiet-v-019">
+            <select id="admin-class-homeroom-teacher" name="homeroom_teacher_id" class="form-control-sm auto-admin-lophanhchinh-chitiet-v-020" required>
+                <option value="">-- Chọn giáo viên chủ nhiệm --</option>
+            </select>
+            <button type="submit" class="btn btn-primary btn-sm auto-admin-lophanhchinh-chitiet-v-021">PHÂN CÔNG CHỦ NHIỆM</button>
+        </form>
+    </div>
+</div>
+
+<div class="card compact-card auto-admin-lophanhchinh-chitiet-v-022">
+    <div class="auto-admin-lophanhchinh-chitiet-v-023">
+        <div class="auto-admin-lophanhchinh-chitiet-v-024">
+            <div class="auto-admin-lophanhchinh-chitiet-v-025">
+                <span class="material-symbols-outlined auto-admin-lophanhchinh-chitiet-v-026">calendar_month</span>
+            </div>
+            <h3 class="auto-admin-lophanhchinh-chitiet-v-027">Kế hoạch đào tạo</h3>
+        </div>
+        <div class="form-group-mini auto-admin-lophanhchinh-chitiet-v-028">
+            <select id="admin-class-term-filter" class="form-control-sm auto-admin-lophanhchinh-chitiet-v-029">
+                <option value="">-- Tất cả học kỳ --</option>
+            </select>
+        </div>
+    </div>
+</div>
+
+<div class="card auto-admin-lophanhchinh-chitiet-v-030">
+    <div class="table-container auto-admin-lophanhchinh-chitiet-v-031">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-admin-lophanhchinh-chitiet-v-032">Học kỳ</th>
+                    <th>Học phần & Lớp phối hợp</th>
+                    <th>Giảng viên phụ trách</th>
+                    <th class="auto-admin-lophanhchinh-chitiet-v-033">Sĩ số</th>
+                    <th class="auto-admin-lophanhchinh-chitiet-v-034">Tác vụ</th>
+                </tr>
+            </thead>
+            <tbody id="admin-class-offerings-tbody">
+                <tr>
+                    <td colspan="5" class="auto-admin-lophanhchinh-chitiet-v-035">
+                        <span class="material-symbols-outlined auto-admin-lophanhchinh-chitiet-v-036">event_busy</span>
+                        <p class="auto-admin-lophanhchinh-chitiet-v-037">Lớp hành chính này chưa có học phần.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

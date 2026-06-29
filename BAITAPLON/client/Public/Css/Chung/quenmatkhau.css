@@ -1,0 +1,147 @@
+/* Reset & base */
+body {
+  margin: 0;
+  font-family: 'Lexend', sans-serif;
+  background: #f6f7f8;
+  color: #111418;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 100%;
+  padding: 1rem;
+}
+
+/* Card */
+.card {
+  max-width: 480px;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  padding: 2rem;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+/* Logo */
+.logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #eef6ff;
+  color: #3eb489;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 1rem;
+  box-shadow: 0 2px 6px rgba(62,180,137,0.25);
+}
+
+/* Heading */
+.heading h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #111418;
+}
+.heading p {
+  font-size: 0.95rem;
+  color: #617589;
+  line-height: 1.5;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+.form label {
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111418;
+}
+
+/* Input group */
+.input-group {
+  position: relative;
+}
+.input-group .icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: none;
+  color: #617589;
+  font-size: 1rem;
+}
+.input-group input {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem 0.75rem 0.75rem 2.8rem;
+  border: 1px solid #dbe0e6;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+.input-group input::placeholder {
+  color: #9aaebf;
+}
+.input-group input:focus {
+  outline: none;
+  border-color: #3eb489;
+  box-shadow: 0 0 0 3px rgba(62,180,137,0.2);
+}
+
+/* Button */
+.btn-primary {
+  background: #3eb489;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.9rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 10px rgba(62,180,137,0.25);
+}
+.btn-primary:hover {
+  background: #349e78;
+  ;
+}
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* Back link */
+.back-link {
+  margin-top: 0.5rem;
+}
+.back-link a {
+  font-size: 0.9rem;
+  color: #617589;
+  text-decoration: none;
+  transition: color 0.2s, text-decoration 0.2s;
+}
+.back-link a:hover {
+  color: #3eb489;
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: #9aaebf;
+}

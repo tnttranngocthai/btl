@@ -1,0 +1,122 @@
+/* Course Registration (LopHP) Styles */
+
+.registration-layout {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.setup-card {
+    width: 380px;
+    flex-shrink: 0;
+}
+
+.table-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+}
+
+.footer-stats {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background: var(--primary-light);
+    border-radius: var(--radius-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-credits {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.total-credits .label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--secondary);
+}
+
+.total-credits .value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.validation-msg {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.validation-msg.error { color: var(--danger); }
+.validation-msg.success { color: var(--success); }
+
+.credit-badge {
+    padding: 4px 10px;
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+.btn-remove {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: 0.2s;
+    padding: 4px;
+}
+
+.btn-remove:hover {
+    color: var(--danger);
+}
+/* Auto-extracted from Admin/Admin_LopHP_v.html */
+.mini-badge { font-size: 0.65rem; font-weight: 900; padding: 2px 8px; border-radius: 4px; }
+.btn-remove { 
+    width: 28px; height: 28px; border-radius: 6px; background: #fef2f2; color: #ef4444; 
+    border: none; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: 0.3s;
+}
+.btn-remove:hover { background: #ef4444; color: white; }
+.credit-badge { background: var(--primary-light); color: var(--primary); font-size: 0.7rem; font-weight: 900; padding: 2px 8px; border-radius: 4px; }
+
+.auto-admin-lophp-v-001 { margin-bottom: 2rem; }
+.auto-admin-lophp-v-002 { display: flex; align-items: center; gap: 12px; margin-bottom: 0.5rem; }
+.auto-admin-lophp-v-003 { width: 38px; height: 38px; border-radius: 10px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; }
+.auto-admin-lophp-v-004 { font-size: 22px; }
+.auto-admin-lophp-v-005 { margin: 0; font-size: 1.4rem; }
+.auto-admin-lophp-v-006 { font-size: 0.85rem; }
+.auto-admin-lophp-v-007 { display: grid; grid-template-columns: 280px 1fr; gap: 1.5rem; }
+.auto-admin-lophp-v-008 { border-top: 4px solid var(--primary); height: fit-content; }
+.auto-admin-lophp-v-009 { font-size: 0.9rem; margin-bottom: 1rem; color: var(--secondary); font-weight: 900; }
+.auto-admin-lophp-v-010 { margin: 1rem 0; height: 1px; border-top: 1px dashed var(--border); }
+.auto-admin-lophp-v-011 { width: 100%; margin-top: 0.5rem; }
+.auto-admin-lophp-v-012 { padding: 0; overflow: hidden; display: flex; flex-direction: column; border-top: 4px solid var(--secondary); }
+.auto-admin-lophp-v-013 { padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); }
+.auto-admin-lophp-v-014 { font-size: 0.9rem; margin: 0; color: var(--secondary); font-weight: 900; }
+.auto-admin-lophp-v-015 { background: var(--bg-body); border: 1px solid var(--border); color: var(--text-muted); }
+.auto-admin-lophp-v-016 { border: none; flex: 1; }
+.auto-admin-lophp-v-017 { text-align: center; width: 130px; }
+.auto-admin-lophp-v-018 { text-align: center; width: 100px; }
+.auto-admin-lophp-v-019 { text-align: center; width: 80px; }
+.auto-admin-lophp-v-020 { padding: 1rem 1.5rem; background: #f8fafc; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+.auto-admin-lophp-v-021 { font-size: 0.85rem; font-weight: 900; color: var(--secondary); }
+.auto-admin-lophp-v-022 { color: var(--primary); font-size: 1.1rem; }
+.auto-admin-lophp-v-023 { font-size: 0.7rem; font-weight: 900; margin-top: 2px; }

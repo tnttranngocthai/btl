@@ -1,0 +1,75 @@
+<div class="teacher-courses-page">
+    <div class="header-main page-title-bar">
+        <div class="page-title-layout">
+            <div class="page-title-icon">
+                <span class="material-symbols-outlined">menu_book</span>
+            </div>
+            <div class="page-title-copy">
+                <h2 class="title-main">Môn học phụ trách</h2>
+                <p class="subtitle-main">Danh sách lớp học phần được phân công giảng dạy trong học kỳ hiện tại.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="teacher-courses-stats">
+        <div class="teacher-courses-stat card">
+            <p>Môn/lớp đang mở</p>
+            <strong id="teacher-courses-open-count">0</strong>
+        </div>
+        <div class="teacher-courses-stat card">
+            <p>Tổng lớp kỳ hiện tại</p>
+            <strong id="teacher-courses-total-count">0</strong>
+        </div>
+        <div class="teacher-courses-stat card">
+            <p>Trạng thái</p>
+            <strong class="teacher-courses-status">Sẵn sàng giảng dạy</strong>
+        </div>
+    </div>
+
+    <div class="teacher-courses-filter card">
+        <form id="teacher-courses-form" method="POST" action="#">
+            <div class="teacher-courses-filter-grid">
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Tìm kiếm</label>
+                    <input id="teacher-courses-keyword" type="text" name="txtsearch" class="premium-input" placeholder="Mã lớp HP hoặc tên môn học" value="">
+                </div>
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Học kỳ</label>
+                    <select id="teacher-courses-term" name="ddlterm" class="premium-select">
+                        <option value="">Tất cả các kỳ</option>
+                    </select>
+                </div>
+                <div class="filter-item-premium teacher-courses-filter-action">
+                    <button type="submit" class="btn btn-primary">Lọc</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class="teacher-courses-table card">
+        <div class="teacher-courses-table-head">
+            <h3>Danh sách lớp học phần</h3>
+        </div>
+        <div class="table-container">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Mã môn</th>
+                        <th>Tên môn học & lớp HP</th>
+                        <th>Tín chỉ</th>
+                        <th>Học viên</th>
+                        <th>Trạng thái</th>
+                        <th class="teacher-courses-action-col">Quản lý</th>
+                    </tr>
+                </thead>
+                <tbody id="teacher-courses-tbody">
+                    <tr>
+                        <td colspan="6" class="teacher-courses-empty">
+                            Chưa có dữ liệu lớp học phần.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,71 @@
+/* Academic Warning Styles */
+
+.warning-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    gap: 1rem;
+    align-items: flex-end;
+}
+
+.badge-danger { background: #fee2e2; color: #991b1b; }
+.badge-warning { background: #fef3c7; color: #92400e; }
+
+.reason-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.reason-item {
+    font-size: 0.7rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+    border: 1px solid transparent;
+}
+
+.reason-item.active {
+    background: #fff1f2;
+    color: var(--danger);
+    border-color: #fecaca;
+}
+
+.details-box {
+    padding: 10px;
+    background: #F8FAFC;
+    border-left: 3px solid var(--danger);
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    color: #475569;
+}
+
+.details-box strong {
+    color: var(--danger);
+}
+/* Auto-extracted from Admin/Admin_CanhBao_v.html */
+.badge-mini { font-size: 0.62rem; font-weight: 950; padding: 2px 8px; border-radius: 4px; }
+.badge-danger-mini { background: #fee2e2; color: #ef4444; }
+.badge-warning-mini { background: #fef3c7; color: #d97706; }
+
+.auto-admin-canhbao-v-001 { margin-bottom: 2rem; }
+.auto-admin-canhbao-v-002 { display: flex; align-items: center; gap: 12px; margin-bottom: 0.5rem; }
+.auto-admin-canhbao-v-003 { width: 38px; height: 38px; border-radius: 10px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(62, 180, 137, 0.2); }
+.auto-admin-canhbao-v-004 { font-size: 22px; }
+.auto-admin-canhbao-v-005 { margin: 0; font-size: 1.4rem; }
+.auto-admin-canhbao-v-006 { font-size: 0.85rem; }
+.auto-admin-canhbao-v-007 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.auto-admin-canhbao-v-008 { grid-template-columns: 1fr 1fr; }
+.auto-admin-canhbao-v-009 { font-size: 0.7rem; color: var(--text-muted); font-weight: 700; margin: 0; }
+.auto-admin-canhbao-v-010 { min-width: 250px; height: 38px; border-radius: 12px; }
+.auto-admin-canhbao-v-011 { font-size: 18px; }
+.auto-admin-canhbao-v-012 { padding: 0; overflow: hidden; border-radius: 12px; }
+.auto-admin-canhbao-v-013 { border: none; }
+.auto-admin-canhbao-v-014 { text-align: center; width: 80px; }
+.auto-admin-canhbao-v-015 { text-align: center; width: 60px; }
+.auto-admin-canhbao-v-016 { text-align: center; width: 100px; }
+.auto-admin-canhbao-v-017 { text-align: center; width: 120px; }
+.auto-admin-canhbao-v-018 { text-align: left; }
+.auto-admin-canhbao-v-019 { text-align: center; padding: 6rem 1rem; color: var(--text-muted); font-size: 0.85rem; }

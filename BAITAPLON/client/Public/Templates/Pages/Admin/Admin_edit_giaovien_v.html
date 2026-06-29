@@ -1,0 +1,119 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Forms_v.css">
+
+<div class="form-layout-mini" id="admin-teacher-edit-page" data-teacher-id="">
+    <div class="form-sidebar-mini">
+        <div class="auto-admin-edit-giaovien-v-001">
+            <span class="material-symbols-outlined auto-admin-edit-giaovien-v-002">edit_square</span>
+            QUẢN TRỊ HỆ THỐNG
+        </div>
+        <h2 class="auto-admin-edit-giaovien-v-003">Hồ sơ Giảng viên</h2>
+        <p class="auto-admin-edit-giaovien-v-004">Cập nhật thông tin định danh và chuyên môn của giảng viên.</p>
+
+        <div class="auto-admin-edit-giaovien-v-005">
+            <div id="admin-teacher-avatar-preview" class="auto-admin-edit-giaovien-v-006"></div>
+            <div class="auto-admin-edit-giaovien-v-007">
+                <label for="admin-teacher-avatar-input" class="btn btn-sm auto-admin-edit-giaovien-v-008">
+                    Cập nhật avatar
+                </label>
+                <button type="button" id="admin-teacher-avatar-delete" class="btn btn-sm auto-admin-edit-giaovien-v-009">
+                    Gỡ ảnh
+                </button>
+            </div>
+            <input type="file" id="admin-teacher-avatar-input" accept="image/png,image/jpeg,image/webp" class="auto-admin-edit-giaovien-v-010">
+        </div>
+        
+        <div class="auto-admin-edit-giaovien-v-011">
+            <div class="auto-admin-edit-giaovien-v-012">
+                <div class="auto-admin-edit-giaovien-v-013">
+                    <span class="material-symbols-outlined auto-admin-edit-giaovien-v-014">fingerprint</span>
+                </div>
+                <div>
+                    <div class="auto-admin-edit-giaovien-v-015">ID Hệ thống</div>
+                    <div id="admin-teacher-edit-code" class="auto-admin-edit-giaovien-v-016">#--</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="form-main-mini">
+        <div class="auto-admin-edit-giaovien-v-017">
+            <a href="/BAITAPLON/client/Admin_Giaovien" class="btn-form-cancel auto-admin-edit-giaovien-v-018">
+                <span class="material-symbols-outlined auto-admin-edit-giaovien-v-019">arrow_back</span> DANH SÁCH
+            </a>
+        </div>
+
+        <form action="#" method="POST" id="admin-teacher-edit-form">
+            <div class="form-section-title-mini auto-admin-edit-giaovien-v-020">
+                <span class="material-symbols-outlined auto-admin-edit-giaovien-v-002">badge</span>
+                1. Thông tin chuyên môn
+            </div>
+            
+            <div class="grid col-2 gap-1">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Mã giảng viên</label>
+                    <input type="text" id="admin-teacher-edit-user-id-display" value="" readonly class="form-control-sm auto-admin-edit-giaovien-v-021">
+                    <input type="hidden" name="user_id" value="">
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Họ và tên</label>
+                    <input type="text" name="name" value="" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Khoa trực thuộc</label>
+                    <select name="faculty_id" class="form-control-sm" required>
+                        <option value="">-- Chọn khoa --</option>
+                    </select>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Học vị</label>
+                    <input type="text" name="degree" value="" class="form-control-sm">
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Bộ môn phụ trách</label>
+                    <select name="department_id" class="form-control-sm">
+                        <option value="">-- Chọn bộ môn --</option>
+                    </select>
+                </div>
+                <div class="form-group-mini auto-admin-edit-giaovien-v-022">
+                    <label class="form-label-mini auto-admin-edit-giaovien-v-023">
+                        <input type="checkbox" name="is_department_head" value="1">
+                        <span>Giữ vai trò trưởng bộ môn</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-section-title-mini auto-admin-edit-giaovien-v-024">
+                <span class="material-symbols-outlined auto-admin-edit-giaovien-v-002">contact_phone</span>
+                2. Liên lạc & Trạng thái
+            </div>
+            
+            <div class="grid col-2 gap-1">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Số điện thoại</label>
+                    <input type="text" name="phone" value="" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Trạng thái công tác</label>
+                    <select name="work_status" class="form-control-sm">
+                        <option value="Đang công tác">Đang công tác</option>
+                        <option value="Nghỉ phép">Nghỉ phép</option>
+                        <option value="Đã thôi việc">Đã thôi việc</option>
+                    </select>
+                </div>
+            </div>
+
+            <input type="hidden" name="email" value="">
+            <input type="hidden" name="teacher_code" value="">
+            <input type="hidden" name="gender" value="Nam">
+            <input type="hidden" name="birthday" value="">
+            <input type="hidden" name="address" value="">
+
+            <div class="auto-admin-edit-giaovien-v-025">
+                <button type="submit" name="btnLuuEdit" class="btn btn-primary btn-sm auto-admin-edit-giaovien-v-026">
+                    CẬP NHẬT HỒ SƠ
+                </button>
+                <a href="/BAITAPLON/client/Admin_Giaovien" class="btn btn-outline btn-sm auto-admin-edit-giaovien-v-027">HỦY BỎ</a>
+            </div>
+        </form>
+    </div>
+</div>

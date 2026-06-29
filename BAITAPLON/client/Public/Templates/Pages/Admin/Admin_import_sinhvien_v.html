@@ -1,0 +1,68 @@
+
+
+<div class="import-container">
+    <div class="import-card">
+        <a href="/BAITAPLON/client/Admin_Sinhvien/Get_data" class="close-btn">
+            <span class="material-symbols-outlined">close</span>
+        </a>
+
+        <div class="import-header">
+            <h2>Nhập dữ liệu sinh viên</h2>
+            <p>Tải lên tệp Excel (.xlsx, .xls) để nhập hàng loạt</p>
+        </div>
+
+        <form method="POST" action="#" id="admin-student-import-form" enctype="multipart/form-data" data-confirm="Xác nhận nhập dữ liệu sinh viên từ tệp Excel này?">
+            <div class="dropzone-area" id="dropzone">
+                <input type="file" name="txtfile" id="fileInput" accept=".xlsx, .xls" required>
+                
+                <div id="statusContent">
+                    <div class="upload-icon">
+                        <span class="material-symbols-outlined auto-admin-import-sinhvien-v-001">cloud_upload</span>
+                    </div>
+                    <div id="fileName">Nhấn để chọn hoặc kéo thả file</div>
+                    <div class="auto-admin-import-sinhvien-v-002">Hỗ trợ tệp tối đa 10MB</div>
+                </div>
+            </div>
+
+            <button type="submit" name="btnUpload" class="submit-btn">
+                Bắt đầu nhập dữ liệu
+            </button>
+        </form>
+
+        <div class="footer-note">
+            <strong>Lưu ý:</strong> Hệ thống sẽ tự động đối chiếu và bỏ qua các Mã sinh viên đã tồn tại để tránh trùng lặp.
+        </div>
+    </div>
+</div>
+
+<script>
+    const fileInput = document.getElementById('fileInput');
+    const dropzone = document.getElementById('dropzone');
+    const fileNameDisplay = document.getElementById('fileName');
+
+    fileInput.addEventListener('change', function() {
+        if (this.files[0]) {
+            fileNameDisplay.innerText = this.files[0].name;
+            fileNameDisplay.style.color = '#3eb489';
+            dropzone.style.borderColor = '#3b82f6';
+            dropzone.style.background = '#eff6ff';
+        }
+    });
+
+    // Thêm hiệu ứng kéo thả trực quan
+    ['dragenter', 'dragover'].forEach(eventName => {
+        fileInput.addEventListener(eventName, () => {
+            dropzone.style.borderColor = '#3b82f6';
+            dropzone.style.background = '#eff6ff';
+        });
+    });
+
+    ['dragleave', 'drop'].forEach(eventName => {
+        fileInput.addEventListener(eventName, () => {
+            if(!fileInput.files[0]) {
+                dropzone.style.borderColor = '#e2e8f0';
+                dropzone.style.background = '#f4fdfa';
+            }
+        });
+    });
+</script>

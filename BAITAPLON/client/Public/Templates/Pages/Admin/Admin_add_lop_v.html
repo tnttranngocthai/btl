@@ -1,0 +1,73 @@
+
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Forms_v.css">
+
+<div class="form-layout-mini">
+    <div class="form-sidebar-mini">
+        <div class="auto-admin-add-lop-v-001">
+            <span class="material-symbols-outlined auto-admin-add-lop-v-002">domain_add</span>
+            QUẢN TRỊ HỆ THỐNG
+        </div>
+        <h2 class="auto-admin-add-lop-v-003">Thêm Lớp học mới</h2>
+        <p class="auto-admin-add-lop-v-004">Khởi tạo lớp hành chính mới. Hệ thống sẽ tự động liên kết với Khoa/Viện và Ngành đào tạo trực thuộc.</p>
+        
+        <div class="auto-admin-add-lop-v-005">
+            <div class="auto-admin-add-lop-v-006">
+                <span class="material-symbols-outlined auto-admin-add-lop-v-007">help</span>
+            </div>
+            <div class="auto-admin-add-lop-v-008">Vui lòng kiểm tra mã lớp chính xác theo định dạng của phòng đào tạo.</div>
+        </div>
+    </div>
+    
+    <div class="form-main-mini">
+        <div class="auto-admin-add-lop-v-009">
+            <a href="/BAITAPLON/client/Admin_Lop" class="btn-form-cancel auto-admin-add-lop-v-010">
+                <span class="material-symbols-outlined auto-admin-add-lop-v-011">arrow_back</span> QUAY LẠI DANH SÁCH
+            </a>
+        </div>
+
+        <form method="POST" action="#" id="admin-class-create-form" data-confirm="Xác nhận thêm lớp mới?">
+            <div class="form-section-title-mini auto-admin-add-lop-v-012">
+                <div class="auto-admin-add-lop-v-013"></div>
+                1. Phân cấp quản lý
+            </div>
+            
+            <div class="grid col-2 gap-1 auto-admin-add-lop-v-014">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Khoa / Viện trực thuộc *</label>
+                    <select name="faculty_id" id="faculty_id" required class="form-control-sm">
+                        <option value="">-- Chọn Khoa --</option>
+                    </select>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Ngành đào tạo *</label>
+                    <select name="id_nganh" id="id_nganh" required class="form-control-sm">
+                        <option value="">-- Chọn Ngành --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-section-title-mini auto-admin-add-lop-v-012">
+                <div class="auto-admin-add-lop-v-013"></div>
+                2. Thông tin định danh lớp
+            </div>
+
+            <div class="grid col-2 gap-1">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Mã lớp hành chính *</label>
+                    <input type="text" name="class_id" class="form-control-sm" placeholder="VD: 74DCTT23" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Tên lớp hành chính *</label>
+                    <input type="text" name="class_name" class="form-control-sm" placeholder="VD: Công nghệ thông tin 1" required>
+                </div>
+            </div>
+
+            <div class="auto-admin-add-lop-v-015">
+                <button type="submit" name="btnLuuLop" class="btn btn-primary btn-sm auto-admin-add-lop-v-016">
+                    XÁC NHẬN THÊM LỚP MỚI
+                </button>
+                <a href="/BAITAPLON/client/Admin_Lop" class="btn btn-outline btn-sm auto-admin-add-lop-v-017">HỦY BỎ</a>
+            </div>
+        </form>
+    </div>
+</div>

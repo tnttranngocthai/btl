@@ -1,0 +1,101 @@
+<div class="header-main auto-admin-sinhvien-v-001">
+    <div class="auto-admin-sinhvien-v-002">
+        <div class="auto-admin-sinhvien-v-003">
+            <span class="material-symbols-outlined auto-admin-sinhvien-v-004">groups</span>
+        </div>
+        <h2 class="title-main auto-admin-sinhvien-v-005">Quản lý Sinh viên</h2>
+    </div>
+    <p class="subtitle-main auto-admin-sinhvien-v-006">Danh sách sinh viên hệ chính quy toàn trường.</p>
+</div>
+
+<div class="premium-filter-card">
+    <form method="POST" action="#" id="admin-students-form">
+        <div class="filter-grid-mini auto-admin-sinhvien-v-007">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Tìm kiếm sinh viên</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">search</span>
+                    <input type="text" name="txtSearch" id="admin-students-keyword" class="premium-input" 
+                           value="" 
+                           placeholder="Tên, mã SV hoặc email...">
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khoa / Viện đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">account_balance</span>
+                    <select name="slFaculty" id="admin-students-faculty" class="premium-select">
+                        <option value="">-- Tất cả Khoa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Ngành đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">school</span>
+                    <select name="slNganh" id="admin-students-major" class="premium-select" disabled>
+                        <option value="">-- Tất cả Ngành --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Lớp hành chính</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">groups</span>
+                    <select name="slClass" id="admin-students-class" class="premium-select" disabled>
+                        <option value="">-- Tất cả Lớp --</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-action-box">
+            <div class="auto-admin-sinhvien-v-008">
+                <a href="/BAITAPLON/client/Admin_Sinhvien/ImportExcel" id="admin-students-import-link" class="btn btn-outline btn-sm auto-admin-sinhvien-v-009">
+                    <span class="material-symbols-outlined auto-admin-sinhvien-v-010">cloud_upload</span> NHẬP (XLSX)
+                </a>
+                <button type="submit" name="btnExportSV" id="admin-students-export" class="btn btn-outline btn-sm auto-admin-sinhvien-v-011">
+                    <span class="material-symbols-outlined auto-admin-sinhvien-v-010">cloud_download</span> XUẤT (XLSX)
+                </button>
+            </div>
+            <a href="/BAITAPLON/client/Admin_Sinhvien/Add_sinhvien" id="admin-students-add" class="btn btn-primary btn-sm auto-admin-sinhvien-v-012">
+                <span class="material-symbols-outlined auto-admin-sinhvien-v-010">person_add</span> THÊM SINH VIÊN MỚI
+            </a>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-sinhvien-v-013">
+    <div class="table-container auto-admin-sinhvien-v-014">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-admin-sinhvien-v-015">Mã SV</th>
+                    <th>Sinh viên</th>
+                    <th>Lớp & Ngành</th>
+                    <th>Khoa / Viện</th>
+                    <th class="auto-admin-sinhvien-v-016">Khóa</th>
+                    <th class="auto-admin-sinhvien-v-017">Trạng thái</th>
+                    <th class="auto-admin-sinhvien-v-018">Tác vụ</th>
+                </tr>
+            </thead>
+            <tbody id="admin-students-tbody">
+                <tr><td colspan="7" class="auto-admin-sinhvien-v-019">Không tìm thấy dữ liệu sinh viên.</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="auto-admin-sinhvien-v-020">
+    <p id="admin-students-total" class="auto-admin-sinhvien-v-021">
+        Tổng cộng: <span class="auto-admin-sinhvien-v-022">0</span> sinh viên
+    </p>
+    <div class="auto-admin-sinhvien-v-023">
+        <button class="btn btn-outline btn-sm auto-admin-sinhvien-v-024" disabled>TRƯỚC</button>
+        <button class="btn btn-primary btn-sm auto-admin-sinhvien-v-025">1</button>
+        <button class="btn btn-outline btn-sm auto-admin-sinhvien-v-024">SAU</button>
+    </div>
+</div>

@@ -1,0 +1,222 @@
+<div id="teacher-grade-entry-page">
+    <div class="header-main auto-nhapdiemgv-header">
+        <div class="auto-nhapdiemgv-header-inner">
+            <div class="auto-nhapdiemgv-header-icon">
+                <span class="material-symbols-outlined">fact_check</span>
+            </div>
+            <div>
+                <h2 class="title-main" style="margin:0;">Nhập điểm học phần</h2>
+                <p class="subtitle-main" style="margin:0;">Hệ thống ghi nhận điểm thành phần và điểm tổng kết tự động theo quy chế đào tạo.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="teacher-grade-window-banner" class="auto-nhapdiemsinhvien-v-008">
+        Đang tải trạng thái đợt nhập điểm...
+    </div>
+
+    <div id="teacher-grade-policy-banner" class="auto-nhapdiemsinhvien-v-009">
+        Đang tải chính sách tính điểm...
+    </div>
+
+    <div id="teacher-grade-term-warning" class="auto-nhapdiemsinhvien-v-010"></div>
+
+    <div id="teacher-grade-approved-card" class="card auto-nhapdiemsinhvien-v-011">
+        <div class="auto-nhapdiemsinhvien-v-012">YÊU CẦU NHẬP LẠI ĐIỂM ĐÃ ĐƯỢC ADMIN PHÊ DUYỆT</div>
+        <div class="table-container auto-nhapdiemsinhvien-v-013">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Sinh viên</th>
+                        <th>Học phần</th>
+                        <th>Lớp HP</th>
+                        <th>Hạn sửa</th>
+                        <th class="auto-nhapdiemsinhvien-v-016">Mở sửa</th>
+                    </tr>
+                </thead>
+                <tbody id="teacher-grade-approved-corrections"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="teacher-grade-pending-card" class="card auto-nhapdiemsinhvien-v-014">
+        <div class="auto-nhapdiemsinhvien-v-015">YÊU CẦU NHẬP LẠI ĐIỂM ĐANG CHỜ DUYỆT</div>
+        <div class="table-container auto-nhapdiemsinhvien-v-013">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Sinh viên</th>
+                        <th>Học phần</th>
+                        <th>Lớp HP</th>
+                        <th>Lý do</th>
+                        <th class="auto-nhapdiemsinhvien-v-016">Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody id="teacher-grade-pending-corrections"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="teacher-grade-department-card" class="card auto-nhapdiemsinhvien-v-017">
+        <div class="auto-nhapdiemsinhvien-v-018">TRƯỞNG BỘ MÔN DUYỆT YÊU CẦU NHẬP LẠI ĐIỂM</div>
+        <div class="table-container auto-nhapdiemsinhvien-v-013">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Giảng viên gửi</th>
+                        <th>Sinh viên</th>
+                        <th>Học phần</th>
+                        <th>Lý do</th>
+                        <th class="auto-nhapdiemsinhvien-v-019">Xử lý</th>
+                    </tr>
+                </thead>
+                <tbody id="teacher-grade-department-corrections"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="premium-filter-card animate-slide-up auto-nhapdiemsinhvien-v-023">
+        <form id="teacher-grade-entry-form" method="POST" action="#">
+            <div class="filter-grid-mini auto-nhapdiemsinhvien-v-024">
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Học kỳ đào tạo</label>
+                    <div class="filter-input-group">
+                        <span class="material-symbols-outlined filter-icon-premium">calendar_month</span>
+                        <select id="teacher-grade-entry-term" name="ddlterm" class="premium-select">
+                            <option value="">-- Chọn học kỳ --</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Môn học phụ trách</label>
+                    <div class="filter-input-group">
+                        <span class="material-symbols-outlined filter-icon-premium">auto_stories</span>
+                        <select id="teacher-grade-entry-course" name="ddlcourse" class="premium-select">
+                            <option value="">-- Chọn môn học --</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Lớp học phần</label>
+                    <div class="filter-input-group">
+                        <select id="teacher-grade-entry-class" name="ddlclass" class="premium-select">
+                            <option value="">-- Chọn lớp học phần --</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filter-item-premium auto-nhapdiemsinhvien-v-025">
+                    <button class="btn btn-primary auto-nhapdiemsinhvien-v-026" type="submit">LỌC LỚP</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class="teacher-mini-stats auto-nhapdiemsinhvien-v-027">
+        <div class="card auto-nhapdiemsinhvien-v-028">
+            <p class="auto-nhapdiemsinhvien-v-029">Số sinh viên hiển thị</p>
+            <p id="teacher-grade-stat-count" class="auto-nhapdiemsinhvien-v-030">0</p>
+        </div>
+        <div class="card auto-nhapdiemsinhvien-v-028">
+            <p class="auto-nhapdiemsinhvien-v-029">Học kỳ đang thao tác</p>
+            <p id="teacher-grade-stat-term" class="auto-nhapdiemsinhvien-v-031">--</p>
+        </div>
+        <div class="card auto-nhapdiemsinhvien-v-028">
+            <p class="auto-nhapdiemsinhvien-v-029">Lớp học phần</p>
+            <p id="teacher-grade-stat-class" class="auto-nhapdiemsinhvien-v-031">--</p>
+        </div>
+        <div class="card auto-nhapdiemsinhvien-v-028">
+            <p class="auto-nhapdiemsinhvien-v-029">Trạng thái nhập điểm</p>
+            <p id="teacher-grade-stat-status" class="auto-nhapdiemsinhvien-v-032">--</p>
+        </div>
+    </div>
+
+    <div class="card animate-fade-in auto-nhapdiemsinhvien-v-033">
+        <div class="auto-nhapdiemsinhvien-v-034">
+            <div class="auto-nhapdiemsinhvien-v-035">
+                <div class="auto-nhapdiemsinhvien-v-036"></div>
+                <h3 class="auto-nhapdiemsinhvien-v-037">BẢNG GHI ĐIỂM CHI TIẾT</h3>
+            </div>
+            <div class="auto-nhapdiemsinhvien-v-038">
+                <form id="teacher-grade-import-form" method="POST" enctype="multipart/form-data" class="auto-nhapdiemsinhvien-v-039">
+                    <input type="file" name="fileExcel" id="excelFile" accept=".csv" class="auto-nhapdiemsinhvien-v-040">
+                    <button id="teacher-grade-import-button" type="button" class="btn btn-secondary btn-sm auto-nhapdiemsinhvien-v-041"
+                        onclick="document.getElementById('excelFile').click()"
+                       >
+                        <span class="material-symbols-outlined auto-nhapdiemsinhvien-v-042">upload</span> Nhập điểm nhanh CSV
+                    </button>
+                </form>
+                <button id="teacher-grade-batch-correction-button" type="button" class="btn btn-outline btn-sm auto-nhapdiemsinhvien-v-041">
+                    <span class="material-symbols-outlined auto-nhapdiemsinhvien-v-042">group</span> Xin sửa cho cả lớp
+                </button>
+            </div>
+        </div>
+
+        <div class="table-container auto-nhapdiemsinhvien-v-043">
+            <table class="table-sm" id="gradeTable">
+                <thead>
+                    <tr>
+                        <th class="auto-nhapdiemsinhvien-v-044">STT</th>
+                        <th class="auto-nhapdiemsinhvien-v-045">Họ tên và Mã sinh viên</th>
+                        <th id="teacher-grade-attendance-header" class="auto-nhapdiemsinhvien-v-046">Chuyên cần</th>
+                        <th id="teacher-grade-midterm-header" class="auto-nhapdiemsinhvien-v-046">Giữa kỳ</th>
+                        <th id="teacher-grade-final-header" class="auto-nhapdiemsinhvien-v-046">Cuối kỳ</th>
+                        <th class="auto-nhapdiemsinhvien-v-047">Tổng kết</th>
+                        <th class="auto-nhapdiemsinhvien-v-047">Xếp loại</th>
+                        <th class="auto-nhapdiemsinhvien-v-048">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody id="teacher-grade-table-body">
+                    <tr>
+                        <td colspan="8" class="auto-nhapdiemsinhvien-v-049">
+                            <span class="material-symbols-outlined auto-nhapdiemsinhvien-v-050">school_picker</span>
+                            <div class="auto-nhapdiemsinhvien-v-051">Đang tải dữ liệu lớp học</div>
+                            <p class="auto-nhapdiemsinhvien-v-052">Vui lòng chờ hệ thống tải dữ liệu từ REST API.</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div id="correctionModal">
+    <div class="modal-content-premium">
+        <div class="auto-nhapdiemsinhvien-v-053">
+            <h2 class="auto-nhapdiemsinhvien-v-054">Yêu cầu sửa điểm</h2>
+            <button type="button" onclick="closeCorrectionModal()"
+                class="auto-nhapdiemsinhvien-v-055">
+                <span class="material-symbols-outlined auto-nhapdiemsinhvien-v-056">close</span>
+            </button>
+        </div>
+
+        <div class="auto-nhapdiemsinhvien-v-057">
+            <div class="auto-nhapdiemsinhvien-v-058">
+                <span class="auto-nhapdiemsinhvien-v-059">SINH VIÊN:</span>
+                <span id="modalStudentName" class="auto-nhapdiemsinhvien-v-060"></span>
+            </div>
+            <div class="auto-nhapdiemsinhvien-v-061">
+                <span class="auto-nhapdiemsinhvien-v-059">MÃ SỐ:</span>
+                <span id="modalStudentId" class="auto-nhapdiemsinhvien-v-062"></span>
+            </div>
+        </div>
+
+        <form id="teacher-correction-request-form" method="POST" action="#">
+            <input type="hidden" name="request_scope" id="formRequestScope" value="single">
+            <input type="hidden" name="student_id" id="formStudentId">
+            <input type="hidden" name="offering_id" id="formOfferingId">
+
+            <label class="auto-nhapdiemsinhvien-v-063">Lý do cần điều chỉnh điểm:</label>
+            <textarea name="reason" rows="4" required
+                placeholder="Ghi rõ lý do (ví dụ: Chấm sót bài, Nhập nhầm cột điểm...)"
+                class="auto-nhapdiemsinhvien-v-064"></textarea>
+
+            <button type="submit" class="btn btn-primary auto-nhapdiemsinhvien-v-065"
+               >
+                GỬI YÊU CẦU QUA TRƯỞNG BỘ MÔN
+            </button>
+        </form>
+    </div>
+</div>

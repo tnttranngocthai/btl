@@ -1,0 +1,91 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Forms_v.css">
+
+<div class="form-layout-mini" id="admin-student-edit-page" data-student-id="">
+    <div class="form-sidebar-mini">
+        <div class="auto-admin-edit-sinhvien-v-001">
+            <span class="material-symbols-outlined auto-admin-edit-sinhvien-v-002">manage_accounts</span>
+            QUẢN TRỊ VIÊN
+        </div>
+        <h2 class="auto-admin-edit-sinhvien-v-003">Chỉnh sửa Hồ sơ</h2>
+        <p class="auto-admin-edit-sinhvien-v-004">Cập nhật thông tin định danh và liên lạc của sinh viên. Mọi thay đổi sẽ được lưu vết vào hệ thống.</p>
+
+        <div class="auto-admin-edit-sinhvien-v-005">
+            <div id="admin-student-avatar-preview" class="auto-admin-edit-sinhvien-v-006"></div>
+            <div class="auto-admin-edit-sinhvien-v-007">
+                <label for="admin-student-avatar-input" class="btn btn-sm auto-admin-edit-sinhvien-v-008">
+                    Cập nhật avatar
+                </label>
+                <button type="button" id="admin-student-avatar-delete" class="btn btn-sm auto-admin-edit-sinhvien-v-009">
+                    Gỡ ảnh
+                </button>
+            </div>
+            <input type="file" id="admin-student-avatar-input" accept="image/png,image/jpeg,image/webp" class="auto-admin-edit-sinhvien-v-010">
+        </div>
+        
+        <div class="auto-admin-edit-sinhvien-v-011">
+            <div class="auto-admin-edit-sinhvien-v-012">
+                <span class="material-symbols-outlined auto-admin-edit-sinhvien-v-013">info</span>
+            </div>
+            <div class="auto-admin-edit-sinhvien-v-014">Các trường mã số sẽ không thể thay đổi sau khi khởi tạo.</div>
+        </div>
+    </div>
+    
+    <div class="form-main-mini">
+        <div class="auto-admin-edit-sinhvien-v-015">
+            <a href="/BAITAPLON/client/Admin_Sinhvien" class="btn-form-cancel auto-admin-edit-sinhvien-v-016">
+                <span class="material-symbols-outlined auto-admin-edit-sinhvien-v-017">arrow_back</span> QUAY LẠI DANH SÁCH
+            </a>
+        </div>
+
+        <form action="#" method="POST" id="admin-student-edit-form" data-confirm="Xác nhận lưu thay đổi hồ sơ sinh viên?">
+            <input type="hidden" name="txtUserId" value="">
+
+            <div class="form-section-title-mini auto-admin-edit-sinhvien-v-018">
+                <div class="auto-admin-edit-sinhvien-v-019"></div>
+                Dữ liệu định danh (ReadOnly)
+            </div>
+            
+            <div class="grid col-2 gap-1 auto-admin-edit-sinhvien-v-020">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Mã sinh viên</label>
+                    <input type="text" id="admin-student-edit-code" class="form-control-sm auto-admin-edit-sinhvien-v-021" value="" readonly>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Họ và tên</label>
+                    <input type="text" id="admin-student-edit-name" class="form-control-sm auto-admin-edit-sinhvien-v-022" value="" readonly>
+                </div>
+                <div class="form-group-mini auto-admin-edit-sinhvien-v-023">
+                    <label class="form-label-mini">Lớp - Khoa quản lý</label>
+                    <input type="text" id="admin-student-edit-class" class="form-control-sm auto-admin-edit-sinhvien-v-022" value="" readonly>
+                </div>
+            </div>
+
+            <div class="form-section-title-mini auto-admin-edit-sinhvien-v-018">
+                <div class="auto-admin-edit-sinhvien-v-019"></div>
+                Thông tin cập nhật
+            </div>
+            
+            <div class="grid col-2 gap-1">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Địa chỉ Email *</label>
+                    <input type="email" name="txtEmail" class="form-control-sm" value="" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Số điện thoại *</label>
+                    <input type="text" name="txtPhone" class="form-control-sm" value="" required>
+                </div>
+                <div class="form-group-mini auto-admin-edit-sinhvien-v-023">
+                    <label class="form-label-mini">Địa chỉ thường trú</label>
+                    <textarea name="txtAddress" rows="3" class="form-control-sm auto-admin-edit-sinhvien-v-024"></textarea>
+                </div>
+            </div>
+
+            <div class="auto-admin-edit-sinhvien-v-025">
+                <button type="submit" name="btnSave" class="btn btn-primary btn-sm auto-admin-edit-sinhvien-v-026">
+                    CẬP NHẬT HỒ SƠ
+                </button>
+                <button type="reset" class="btn btn-outline btn-sm auto-admin-edit-sinhvien-v-027">KHÔI PHỤC</button>
+            </div>
+        </form>
+    </div>
+</div>

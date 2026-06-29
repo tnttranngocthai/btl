@@ -1,0 +1,53 @@
+<div class="header-main auto-suasinhvien-v-001">
+    <div class="auto-suasinhvien-v-002">
+        <div class="auto-suasinhvien-v-003">
+            <span class="material-symbols-outlined auto-suasinhvien-v-004">edit_note</span>
+        </div>
+        <h2 class="title-main auto-suasinhvien-v-005">Cập nhật thông tin sinh viên</h2>
+    </div>
+    <p class="subtitle-main auto-suasinhvien-v-006">Chỉnh sửa thông tin học tập của sinh viên trong lớp học phần.</p>
+</div>
+
+<div class="card auto-suasinhvien-v-007">
+    <form id="teacher-edit-student-form" method="POST" action="#" data-student-id="" data-offering-id="">
+        <div class="auto-suasinhvien-v-008">
+            <div class="form-group-mini">
+                <label class="form-label-mini">Mã sinh viên (Hệ thống)</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">badge</span>
+                    <input type="text" name="txtcode" class="premium-input auto-suasinhvien-v-009" value="" readonly>
+                </div>
+            </div>
+
+            <div class="form-group-mini">
+                <label class="form-label-mini">Lớp học phần cần chuyển tới</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">class</span>
+                    <select id="teacher-edit-student-class" name="ddlclass" class="premium-select" required>
+                        <option value="">-- Chọn lớp học phần --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group-mini">
+                <label class="form-label-mini">Trạng thái hiện tại</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">verified</span>
+                    <select id="teacher-edit-student-status" name="trang_thai" class="premium-select" required>
+                        <option value="Enrolled">Đang theo học (Enrolled)</option>
+                        <option value="Not Enrolled">Chưa đăng ký (Not Enrolled)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="auto-suasinhvien-v-010">
+                <button type="submit" class="btn btn-primary auto-suasinhvien-v-011">
+                    CẬP NHẬT THAY ĐỔI
+                </button>
+                <a href="/BAITAPLON/client/quanlysinhvien" class="btn btn-outline auto-suasinhvien-v-012">
+                    QUAY LẠI
+                </a>
+            </div>
+        </div>
+    </form>
+</div>

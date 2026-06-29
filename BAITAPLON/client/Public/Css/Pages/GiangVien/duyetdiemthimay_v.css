@@ -1,0 +1,41 @@
+/* Auto-extracted from GiangVien/duyetdiemthimay_v.html */
+
+.auto-duyetthimay-v-001 { margin-bottom: 2rem; }
+.auto-duyetthimay-v-002 { display: flex; align-items: center; gap: 12px; margin-bottom: 0.5rem; }
+.auto-duyetthimay-v-005 { margin: 0; font-size: 1.4rem; color: var(--secondary); }
+.auto-duyetthimay-v-006 { font-size: 0.85rem; color: var(--text-muted); }
+
+.auto-duyetthimay-v-007 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.3rem; }
+.auto-duyetthimay-v-008 { padding: 1.15rem; border-radius: 14px; border: 1.5px solid var(--border); background: white; display: flex; gap: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.02); }
+.auto-duyetthimay-v-009 { width: 38px; height: 38px; border-radius: 10px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 950; font-size: 0.85rem; flex: 0 0 auto; box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2); }
+.auto-duyetthimay-v-010 { margin: 0; color: #1e293b; font-size: 0.88rem; font-weight: 950; }
+.auto-duyetthimay-v-011 { margin: 6px 0 0; color: #64748b; font-size: 0.75rem; font-weight: 750; line-height: 1.5; }
+
+.auto-duyetthimay-v-012 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.3rem; }
+.auto-duyetthimay-v-013 { min-height: 90px; border-radius: 14px; padding: 1rem 1.15rem; display: flex; align-items: center; gap: 14px; border: 1.5px solid var(--border); box-shadow: 0 4px 10px rgba(0,0,0,0.02); background: white; }
+.auto-duyetthimay-v-014 { margin: 0; color: #64748b; font-size: 0.66rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em; }
+.auto-duyetthimay-v-015 { margin: 6px 0 0; color: var(--secondary); font-size: 1.8rem; font-weight: 950; line-height: 1; }
+
+.auto-duyetthimay-v-016 { margin-top: 1rem; padding: 0; overflow: hidden; border-radius: 16px; border: 1.5px solid var(--border); }
+.auto-duyetthimay-v-017 { padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 12px; background: white; }
+.auto-duyetthimay-v-018 { margin: 0; font-size: 0.95rem; font-weight: 950; color: var(--secondary); }
+.auto-duyetthimay-v-019 { margin: 4px 0 0; font-size: 0.72rem; color: #64748b; font-weight: 700; }
+.auto-duyetthimay-v-020 { height: 34px; border-radius: 9px; font-weight: 900; }
+.auto-duyetthimay-v-021 { border: none; }
+.auto-duyetthimay-v-022 { text-align: right; }
+.auto-duyetthimay-v-023 { text-align: center; padding: 3rem 1rem; color: var(--text-muted); }
+.auto-duyetthimay-v-024 { margin-bottom: 1rem; }
+
+.auto-duyetthimay-filter-grid { grid-template-columns: repeat(5, minmax(140px, 1fr)); }
+.auto-duyetthimay-filter-btn-container { display: flex; align-items: flex-end; }
+.auto-duyetthimay-filter-btn { height: 50px; width: 100%; border-radius: 12px; font-weight: 950; }
+
+@media (max-width: 1100px) {
+  .auto-duyetthimay-v-007,
+  .auto-duyetthimay-v-012 {
+    grid-template-columns: 1fr;
+  }
+  .auto-duyetthimay-filter-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,111 @@
+<div class="header-main auto-admin-lophp-v-001">
+    <div class="auto-admin-lophp-v-002">
+        <div class="auto-admin-lophp-v-003">
+            <span class="material-symbols-outlined auto-admin-lophp-v-004">settings_suggest</span>
+        </div>
+        <h2 class="title-main auto-admin-lophp-v-005">Thiết lập Lớp Học Phần</h2>
+    </div>
+    <p class="subtitle-main auto-admin-lophp-v-006">Quản lý đăng ký môn học và ghi danh sinh viên tự động.</p>
+</div>
+
+<div id="admin-course-offering-setup" class="registration-layout-mini auto-admin-lophp-v-007" data-current-term="">
+    <!-- Setup Card -->
+    <div class="card compact-card auto-admin-lophp-v-008">
+        <h3 class="auto-admin-lophp-v-009">CẤU HÌNH GHI DANH</h3>
+        
+        <div class="form-group-mini">
+            <label class="form-label-mini">Khoa đào tạo</label>
+            <select class="form-control-sm" id="cbKhoa">
+                <option value="">-- Chọn Khoa --</option>
+            </select>
+        </div>
+
+        <div class="form-group-mini">
+            <label class="form-label-mini">Ngành học</label>
+            <select class="form-control-sm" id="cbNganh">
+                <option value="">-- Chọn Ngành --</option>
+            </select>
+        </div>
+
+        <div class="form-group-mini">
+            <label class="form-label-mini">Lớp hành chính</label>
+            <select class="form-control-sm" id="cbLop">
+                <option value="">-- Chọn Lớp --</option>
+            </select>
+        </div>
+
+        <div class="auto-admin-lophp-v-010"></div>
+
+        <div class="form-group-mini">
+            <label class="form-label-mini">Học kỳ đăng ký</label>
+            <select class="form-control-sm" id="cbKy">
+                <option value="">-- Chọn Kỳ --</option>
+            </select>
+        </div>
+
+        <div class="form-group-mini">
+            <label class="form-label-mini">Học phần môn học</label>
+            <select class="form-control-sm" id="cbMon">
+                <option value="">-- Chọn Môn --</option>
+            </select>
+        </div>
+
+        <div class="form-group-mini">
+            <label class="form-label-mini">Giảng viên phụ trách</label>
+            <select class="form-control-sm" id="cbGV">
+                <option value="">-- Chọn Giảng viên --</option>
+            </select>
+        </div>
+
+        <div class="form-group-mini">
+            <label class="form-label-mini">Hình thức thi</label>
+            <select class="form-control-sm" id="cbExamMode">
+                <option value="standard">Môn thường</option>
+                <option value="computer_exam">Thi trên máy</option>
+            </select>
+        </div>
+
+        <button id="admin-course-offering-add" type="button" class="btn btn-primary btn-sm auto-admin-lophp-v-011">
+             THÊM VÀO GIỎ CHỜ
+        </button>
+    </div>
+
+    <!-- Display Card -->
+    <div class="card auto-admin-lophp-v-012">
+        <div class="auto-admin-lophp-v-013">
+            <h3 class="auto-admin-lophp-v-014">HỌC PHẦN CHỜ XỬ LÝ</h3>
+            <span class="mini-badge auto-admin-lophp-v-015">BẢNG NHÁP</span>
+        </div>
+        
+        <div class="table-container auto-admin-lophp-v-016">
+            <table id="tblTam" class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Lớp Hành Chính</th>
+                        <th>Học Phần Môn</th>
+                        <th class="auto-admin-lophp-v-017">Hình thức thi</th>
+                        <th class="auto-admin-lophp-v-018">Tín Chỉ</th>
+                        <th class="auto-admin-lophp-v-019">Tác vụ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- JS population -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="auto-admin-lophp-v-020">
+            <div>
+                <div class="auto-admin-lophp-v-021">
+                    Tổng: <span id="lblTong" class="auto-admin-lophp-v-022">0</span> tín chỉ
+                </div>
+                <div id="credit-warn" class="auto-admin-lophp-v-023">
+                     YÊU CẦU 10 - 17 TÍN CHỈ
+                </div>
+            </div>
+            <button id="btnLuu" type="button" disabled class="btn btn-secondary btn-sm">
+                XÁC NHẬN LƯU HỆ THỐNG
+            </button>
+        </div>
+    </div>
+</div>

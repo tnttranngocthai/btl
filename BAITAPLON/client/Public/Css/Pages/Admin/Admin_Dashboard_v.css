@@ -1,0 +1,179 @@
+/* Dashboard Styles */
+
+.welcome-banner {
+    background: linear-gradient(135deg, var(--primary) 0%, #349E78 100%);
+    padding: 2.5rem;
+    border-radius: var(--radius-lg);
+    color: white;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 10px 25px rgba(62, 180, 137, 0.2);
+}
+
+.welcome-banner h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-banner p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.stat-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stat-info span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.stat-info h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--secondary);
+    margin: 0;
+}
+
+.card-header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.chart-container {
+    height: 400px;
+    position: relative;
+}
+/* Auto-extracted from Admin/Admin_Dashboard_v.html */
+.glass-tag {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.stat-card-mini {
+    background: white;
+    padding: 1.25rem;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    border: 1px solid var(--border);
+}
+.stat-icon-mini {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.stat-icon-mini span { font-size: 20px; }
+.stat-label { font-size: 0.65rem; font-weight: 850; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+.stat-value { font-size: 1.2rem; font-weight: 950; margin: 2px 0 0; color: var(--secondary); letter-spacing: -0.5px; }
+
+.btn-icon-toggle {
+    width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border);
+    background: white; color: var(--text-muted); cursor: pointer; transition: 0.3s;
+}
+.btn-icon-toggle.active { background: var(--primary-light); color: var(--primary); border-color: var(--primary); }
+.btn-icon-toggle span { font-size: 18px; }
+
+.progress-mini { height: 6px; background: #e2e8f0; border-radius: 10px; overflow: hidden; }
+.progress-mini div { height: 100%; transition: width 0.5s ease; }
+
+.dash-shortcut {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 8px; padding: 12px; background: white; border-radius: 14px;
+    border: 1px solid var(--border); text-decoration: none; color: var(--secondary);
+    font-size: 0.7rem; font-weight: 850; transition: 0.3s;
+}
+.dash-shortcut span { font-size: 20px; color: var(--primary); opacity: 0.8; }
+.dash-shortcut:hover {
+    transform: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.auto-admin-dashboard-v-001 { background: var(--luxury-gradient); padding: 1.25rem 1.75rem; border-radius: 18px; color: white; margin-bottom: 1.5rem; position: relative; overflow: hidden; box-shadow: var(--shadow-hover); }
+.auto-admin-dashboard-v-002 { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; }
+.auto-admin-dashboard-v-003 { font-size: 1.4rem; font-weight: 950; margin: 0; letter-spacing: -0.8px; }
+.auto-admin-dashboard-v-004 { font-size: 0.8rem; opacity: 0.7; margin-top: 2px; font-weight: 600; }
+.auto-admin-dashboard-v-005 { display: flex; gap: 8px; }
+.auto-admin-dashboard-v-006 { font-size: 14px; }
+.auto-admin-dashboard-v-007 { position: absolute; right: -15px; top: -15px; opacity: 0.05; }
+.auto-admin-dashboard-v-008 { font-size: 100px; }
+.auto-admin-dashboard-v-009 { display:none; margin-bottom: 1rem; padding: 0.85rem 1rem; border-radius: 12px; border-left: 4px solid transparent; }
+.auto-admin-dashboard-v-010 { margin: 0; font-size: 0.8rem; font-weight: 800; }
+.auto-admin-dashboard-v-011 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.auto-admin-dashboard-v-012 { background: var(--primary-light); color: var(--primary); }
+.auto-admin-dashboard-v-013 { background: rgba(52, 152, 219, 0.1); color: #3498db; }
+.auto-admin-dashboard-v-014 { background: rgba(243, 156, 18, 0.1); color: #f39c12; }
+.auto-admin-dashboard-v-015 { background: rgba(155, 89, 182, 0.1); color: #9b59b6; }
+.auto-admin-dashboard-v-016 { display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; }
+.auto-admin-dashboard-v-017 { padding: 1.25rem; border-radius: 18px; }
+.auto-admin-dashboard-v-018 { margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+.auto-admin-dashboard-v-019 { display: flex; align-items: center; gap: 10px; }
+.auto-admin-dashboard-v-020 { width: 32px; height: 32px; border-radius: 10px; background: #f8fafc; color: var(--primary); display: flex; align-items: center; justify-content: center; }
+.auto-admin-dashboard-v-021 { font-size: 20px; }
+.auto-admin-dashboard-v-022 { margin:0; font-size: 0.95rem; font-weight: 950; color: var(--secondary); }
+.auto-admin-dashboard-v-023 { height: 300px; position: relative; }
+.auto-admin-dashboard-v-024 { display: flex; flex-direction: column; gap: 1.5rem; }
+.auto-admin-dashboard-v-025 { padding: 1.25rem; border-radius: 18px; border-left: 4px solid var(--primary); }
+.auto-admin-dashboard-v-026 { margin: 0 0 1.25rem; font-size: 0.85rem; font-weight: 950; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.5px; }
+.auto-admin-dashboard-v-027 { display: flex; flex-direction: column; gap: 1rem; }
+.auto-admin-dashboard-v-028 { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.auto-admin-dashboard-v-029 { font-size: 0.75rem; font-weight: 700; color: var(--text-muted); }
+.auto-admin-dashboard-v-030 { font-size: 0.75rem; font-weight: 950; color: var(--primary); }
+.auto-admin-dashboard-v-031 { width: 85%; background: var(--primary); }
+.auto-admin-dashboard-v-032 { font-size: 0.75rem; font-weight: 950; color: var(--warning); }
+.auto-admin-dashboard-v-033 { width: 62%; background: var(--warning); }
+.auto-admin-dashboard-v-034 { padding: 1.25rem; border-radius: 18px; background: #f8fafc; border: 1.5px dashed var(--border); }
+.auto-admin-dashboard-v-035 { margin: 0 0 1rem; font-size: 0.85rem; font-weight: 950; color: var(--secondary); }
+.auto-admin-dashboard-v-036 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.auto-admin-dashboard-v-037 { padding: 1.25rem; border-radius: 18px; border: 1px solid var(--border); }
+.auto-admin-dashboard-v-038 { margin: 0 0 0.9rem; font-size: 0.85rem; font-weight: 950; color: var(--secondary); }
+.auto-admin-dashboard-v-039 { display: flex; flex-direction: column; gap: 8px; }
+.auto-admin-dashboard-v-040 { height: 36px; border: 1px solid #e2e8f0; border-radius: 8px; padding: 0 10px; font-size: 0.75rem; font-weight: 700; }
+.auto-admin-dashboard-v-041 { border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; font-size: 0.75rem; font-weight: 700; resize: vertical; }
+.auto-admin-dashboard-v-042 { height: 36px; border: none; border-radius: 8px; background: var(--primary); color: white; font-size: 0.75rem; font-weight: 900; cursor: pointer; }
+.auto-admin-dashboard-v-043 { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.auto-admin-dashboard-v-044 { margin: 0; font-size: 0.85rem; font-weight: 950; color: var(--secondary); }
+.auto-admin-dashboard-v-045 { font-size: 0.65rem; font-weight: 800; color: var(--primary); background: var(--primary-light); padding: 2px 8px; border-radius: 6px; }
+.auto-admin-dashboard-v-046 { display: flex; flex-direction: column; gap: 12px; }
+.auto-admin-dashboard-v-047 { margin: 0; font-size: 0.72rem; color: #94a3b8; font-weight: 700; }

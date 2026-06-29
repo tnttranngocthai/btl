@@ -1,0 +1,208 @@
+
+<div class="profile-container-ultra animate-fade-in auto-profile-v-001">
+    <div class="welcome-banner-luxury auto-profile-v-002">
+        <div class="auto-profile-v-003">
+            <div class="auto-profile-v-004">
+                <div class="auto-profile-v-005">
+                    <span class="material-symbols-outlined auto-profile-v-006">verified_user</span>
+                </div>
+                <h2 class="auto-profile-v-007">Hồ sơ cá nhân</h2>
+            </div>
+            <p class="auto-profile-v-008">Quản lý thông tin tài khoản và ảnh đại diện.</p>
+        </div>
+
+        <div class="auto-profile-v-009">
+            <div class="glass-tag-gold auto-profile-v-010">
+                <span class="material-symbols-outlined auto-profile-v-011">military_tech</span>
+                Tài khoản hệ thống
+            </div>
+        </div>
+
+        <div class="auto-profile-v-012">
+            <span class="material-symbols-outlined auto-profile-v-013">lock_person</span>
+        </div>
+    </div>
+
+    <div class="profile-layout-flexible auto-profile-v-014">
+        <div class="profile-left-col auto-profile-v-015">
+            <div class="card premium-card-luxury auto-profile-v-016">
+                <div class="avatar-engine-wrapper auto-profile-v-017">
+                    <form id="avatarForm" method="POST" action="#" enctype="multipart/form-data">
+                        <input type="file" name="avatar" id="avatarInput" accept="image/png,image/jpeg,image/webp" class="auto-profile-v-018">
+                        <div class="avatar-circle-elite animate-float auto-profile-v-019" id="bigAvatar">
+                            <img id="bigAvatarImage" class="auto-profile-v-019b" src="/BAITAPLON/client/Public/Picture/avatar/default.png" alt="Ảnh đại diện">
+                        </div>
+                        <div class="edit-trigger auto-profile-v-020" onclick="document.getElementById('avatarInput').click()">
+                            <span class="material-symbols-outlined auto-profile-v-021">edit_document</span>
+                        </div>
+
+                        <div class="elite-dropdown-mini auto-profile-v-022" id="avatarMenu">
+                            <button type="button" class="elite-menu-item auto-profile-v-023" onclick="document.getElementById('avatarInput').click()">
+                                <span class="material-symbols-outlined auto-profile-v-024">upload_file</span> Cập nhật ảnh đại diện
+                            </button>
+                            <button type="button" id="profile-delete-avatar" class="auto-profile-v-025">
+                                <span class="material-symbols-outlined auto-profile-v-026">delete</span> Gỡ bỏ hiện tại
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <h3 id="profile-display-name" class="auto-profile-v-027">Đang tải...</h3>
+                <div class="auto-profile-v-028">
+                    <span id="profile-role-badge" class="auto-profile-v-029">
+                        student                    </span>
+                </div>
+
+                <div class="auto-profile-v-030">
+                    <div class="auto-profile-v-031">
+                        <div class="auto-profile-v-032">
+                             <span class="material-symbols-outlined auto-profile-v-021">badge</span>
+                        </div>
+                        <div class="auto-profile-v-033">
+                            <p class="auto-profile-v-034">Mã người dùng</p>
+                            <p id="profile-user-id" class="auto-profile-v-035">--</p>
+                        </div>
+                    </div>
+
+                    <div class="auto-profile-v-031">
+                        <div class="auto-profile-v-036">
+                             <span class="material-symbols-outlined auto-profile-v-021">apartment</span>
+                        </div>
+                        <div class="auto-profile-v-033">
+                            <p class="auto-profile-v-034">Khoa / Bộ môn</p>
+                            <p id="profile-faculty-name" class="auto-profile-v-037">--</p>
+                        </div>
+                    </div>
+
+                    <div data-profile-section="teacher-head" class="auto-profile-v-038">
+                        <div class="auto-profile-v-039">
+                             <span class="material-symbols-outlined auto-profile-v-021">supervisor_account</span>
+                        </div>
+                        <div class="auto-profile-v-033">
+                            <p class="auto-profile-v-034">Trưởng bộ môn</p>
+                            <p id="profile-department-head-name" class="auto-profile-v-037">--</p>
+                            <p id="profile-department-head-id" class="auto-profile-v-040">--</p>
+                        </div>
+                    </div>
+
+                    <div data-profile-section="student-class" class="auto-profile-v-038">
+                        <div class="auto-profile-v-041">
+                             <span class="material-symbols-outlined auto-profile-v-021">school</span>
+                        </div>
+                        <div class="auto-profile-v-033">
+                            <p class="auto-profile-v-034">Lớp hành chính</p>
+                            <p id="profile-class-name" class="auto-profile-v-042">--</p>
+                        </div>
+                    </div>
+
+                    <div data-profile-section="student-homeroom" class="auto-profile-v-038">
+                        <div class="auto-profile-v-043">
+                             <span class="material-symbols-outlined auto-profile-v-021">supervisor_account</span>
+                        </div>
+                        <div class="auto-profile-v-033">
+                            <p class="auto-profile-v-034">Giáo viên chủ nhiệm</p>
+                            <p id="profile-homeroom-teacher-name" class="auto-profile-v-037">--</p>
+                            <p id="profile-homeroom-teacher-id" class="auto-profile-v-040">--</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-right-col auto-profile-v-044">
+            <div class="card premium-card-luxury auto-profile-v-045">
+                <div class="auto-profile-v-046">
+                    <div class="auto-profile-v-047">
+                        <div class="auto-profile-v-048">
+                            <span class="material-symbols-outlined auto-profile-v-006">app_registration</span>
+                        </div>
+                        <h3 class="auto-profile-v-049">Thông tin định danh chi tiết</h3>
+                    </div>
+                    <div class="glass-tag auto-profile-v-050">
+                        <span id="profile-sync-time">Cập nhật</span>
+                    </div>
+                </div>
+
+                <form action="#" method="POST" id="profile-update-form">
+                    <div class="auto-profile-v-051">
+                        <div class="form-group-mini">
+                            <label class="form-label-mini auto-profile-v-052">Họ tên đầy đủ</label>
+                            <input type="text" name="txtName" class="form-control-sm auto-profile-v-053" value="">
+                        </div>
+
+                        <div class="form-group-mini">
+                            <label class="form-label-mini auto-profile-v-052">Ngày sinh</label>
+                            <input type="date" name="txtBirthday" class="form-control-sm auto-profile-v-053" value="">
+                        </div>
+
+                        <div class="form-group-mini">
+                            <label class="form-label-mini auto-profile-v-052">Giới tính</label>
+                            <select name="txtGender" class="form-control-sm auto-profile-v-053">
+                                <option value="Nam">Nam</option>
+                                <option value="Nữ">Nữ</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group-mini">
+                            <label class="form-label-mini auto-profile-v-052">Số điện thoại</label>
+                            <input type="text" name="txtPhone" class="form-control-sm auto-profile-v-053" value="">
+                        </div>
+
+                        <div class="form-group-mini auto-profile-v-054">
+                            <label class="form-label-mini auto-profile-v-052">Địa chỉ cư trú</label>
+                            <input type="text" name="txtAddress" class="form-control-sm auto-profile-v-053" value="">
+                        </div>
+
+                        <div class="form-group-mini auto-profile-v-054">
+                            <label class="form-label-mini auto-profile-v-052">Email định danh (Hệ thống)</label>
+                            <input type="email" name="txtEmail" class="form-control-sm auto-profile-v-055" value="" readonly>
+                        </div>
+                    </div>
+
+                    <div class="auto-profile-v-056">
+                        <button type="submit" name="btnChangeProfile" class="btn btn-primary auto-profile-v-057">
+                            <span class="material-symbols-outlined auto-profile-v-058">new_releases</span> XÁC NHẬN CẬP NHẬT
+                        </button>
+
+                        <div id="profile-feedback" class="auto-profile-v-059">
+                            <span class="material-symbols-outlined auto-profile-v-060" id="profile-feedback-icon">info</span>
+                            <span data-feedback-text>--</span>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="auto-profile-v-061">
+                    <div class="auto-profile-v-062">
+                        <div class="auto-profile-v-063">
+                            <span class="material-symbols-outlined auto-profile-v-064">table_chart</span>
+                        </div>
+                        <div>
+                            <h4 class="auto-profile-v-065">Cập nhật từ Excel</h4>
+                            <p class="auto-profile-v-066">Nhập nhanh dữ liệu hồ sơ bằng tệp .xlsx của hệ thống.</p>
+                        </div>
+                    </div>
+                    <form method="POST" action="#" enctype="multipart/form-data" id="profile-import-form">
+                        <input type="file" name="txtfile" id="excelProfile" accept=".xlsx,.xls" class="auto-profile-v-018">
+                        <button type="button" class="btn btn-outline auto-profile-v-067" onclick="document.getElementById('excelProfile').click()">CHỌN FILE EXCEL</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+(function () {
+    const avatar = document.getElementById('bigAvatar');
+    const menu = document.getElementById('avatarMenu');
+    if (avatar && menu) {
+        avatar.onclick = function (e) {
+            e.stopPropagation();
+            menu.classList.toggle('show');
+        };
+    }
+    document.onclick = function () {
+        if (menu) menu.classList.remove('show');
+    };
+})();
+</script>

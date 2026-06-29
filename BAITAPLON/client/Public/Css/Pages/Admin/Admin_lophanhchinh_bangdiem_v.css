@@ -1,0 +1,28 @@
+/* Auto-extracted from Admin/Admin_lophanhchinh_bangdiem_v.html */
+.grade-badge-mini {
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 950;
+    font-size: 0.7rem;
+}
+.grade-badge-mini.pass { background: #d1fae5; color: #059669; }
+.grade-badge-mini.fail { background: #fef2f2; color: #ef4444; }
+
+.auto-admin-lophanhchinh-bangdiem-v-001 { margin-bottom: 1.5rem; }
+.auto-admin-lophanhchinh-bangdiem-v-002 { display: flex; align-items: center; gap: 6px; color: var(--text-muted); font-size: 0.75rem; font-weight: 850; text-decoration: none; }
+.auto-admin-lophanhchinh-bangdiem-v-003 { font-size: 16px; }
+.auto-admin-lophanhchinh-bangdiem-v-004 { margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; }
+.auto-admin-lophanhchinh-bangdiem-v-005 { display: flex; align-items: center; gap: 10px; margin-bottom: 0.5rem; }
+.auto-admin-lophanhchinh-bangdiem-v-006 { width: 32px; height: 32px; border-radius: 8px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; }
+.auto-admin-lophanhchinh-bangdiem-v-007 { font-size: 18px; }
+.auto-admin-lophanhchinh-bangdiem-v-008 { margin: 0; font-size: 1.2rem; }
+.auto-admin-lophanhchinh-bangdiem-v-009 { font-size: 0.8rem; opacity: 0.8; font-weight: 600; }
+.auto-admin-lophanhchinh-bangdiem-v-010 { color: var(--primary); font-weight: 950; }
+.auto-admin-lophanhchinh-bangdiem-v-011 { height: 38px; border-radius: 10px; font-weight: 900; background: white; }
+.auto-admin-lophanhchinh-bangdiem-v-012 { padding: 0; overflow: hidden; border-radius: 12px; border: 1.5px solid var(--border); }
+.auto-admin-lophanhchinh-bangdiem-v-013 { border: none; }
+.auto-admin-lophanhchinh-bangdiem-v-014 { width: 100px; text-align: center; }
+.auto-admin-lophanhchinh-bangdiem-v-015 { text-align:center; width:60px; }
+.auto-admin-lophanhchinh-bangdiem-v-016 { text-align:center; width:90px; }
+.auto-admin-lophanhchinh-bangdiem-v-017 { text-align:center; width:80px; }
+.auto-admin-lophanhchinh-bangdiem-v-018 { text-align:center; padding:5rem 1rem; color:var(--text-muted); font-size: 0.8rem; }

@@ -1,0 +1,114 @@
+<div class="header-main page-title-bar">
+    <div class="page-title-layout">
+        <div class="page-title-icon">
+            <span class="material-symbols-outlined">computer</span>
+        </div>
+        <div class="page-title-copy">
+            <h2 class="title-main">Duyệt điểm thi máy</h2>
+            <p class="subtitle-main">Trang riêng cho trưởng bộ môn duyệt GK/CK được import từ hệ thống thi máy.</p>
+        </div>
+    </div>
+</div>
+
+
+<div class="premium-filter-card">
+    <div class="auto-duyetthimay-v-024">
+        <div>
+            <h3 class="auto-duyetthimay-v-018">Bộ lọc xử lý</h3>
+            <p class="auto-duyetthimay-v-019">Lọc theo học kỳ, học phần, lớp và trạng thái duyệt.</p>
+        </div>
+    </div>
+    <form id="computer-exam-approval-form" method="GET" action="#">
+        <div class="filter-grid-mini auto-duyetthimay-filter-grid">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Học kỳ</label>
+                <div class="filter-input-group">
+                    <select id="computer-exam-term" class="premium-select">
+                        <option value="">Tất cả học kỳ</option>
+                    </select>
+                </div>
+            </div>
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Học phần</label>
+                <div class="filter-input-group">
+                    <select id="computer-exam-course" class="premium-select">
+                        <option value="">Tất cả học phần</option>
+                    </select>
+                </div>
+            </div>
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Lớp</label>
+                <div class="filter-input-group">
+                    <select id="computer-exam-class" class="premium-select">
+                        <option value="">Tất cả lớp</option>
+                    </select>
+                </div>
+            </div>
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Trạng thái</label>
+                <div class="filter-input-group">
+                    <select id="computer-exam-status" class="premium-select">
+                        <option value="pending_head">Chờ duyệt</option>
+                        <option value="approved_head">Đã duyệt</option>
+                        <option value="rejected_head">Đã từ chối</option>
+                        <option value="all">Tất cả</option>
+                    </select>
+                </div>
+            </div>
+            <div class="filter-item-premium auto-duyetthimay-filter-btn-container">
+                <button type="submit" class="btn btn-primary btn-sm auto-duyetthimay-filter-btn">TẢI DANH SÁCH</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="auto-duyetthimay-v-012">
+    <div class="auto-duyetthimay-v-013">
+        <div>
+            <p class="auto-duyetthimay-v-014">Tổng dòng import</p>
+            <h3 id="computer-exam-total" class="auto-duyetthimay-v-015">0</h3>
+        </div>
+    </div>
+    <div class="auto-duyetthimay-v-013">
+        <div>
+            <p class="auto-duyetthimay-v-014">Chờ duyệt</p>
+            <h3 id="computer-exam-pending" class="auto-duyetthimay-v-015">0</h3>
+        </div>
+    </div>
+    <div class="auto-duyetthimay-v-013">
+        <div>
+            <p class="auto-duyetthimay-v-014">Đã xử lý</p>
+            <h3 id="computer-exam-processed" class="auto-duyetthimay-v-015">0</h3>
+        </div>
+    </div>
+</div>
+
+<div class="card auto-duyetthimay-v-016">
+    <div class="auto-duyetthimay-v-017">
+        <div>
+            <h3 class="auto-duyetthimay-v-018">Danh sách điểm thi máy</h3>
+            <p class="auto-duyetthimay-v-019">Chỉ trưởng bộ môn của học phần mới nhìn thấy và xử lý các dòng này.</p>
+        </div>
+        <button type="button" id="computer-exam-refresh" class="btn btn-outline btn-sm auto-duyetthimay-v-020">LÀM
+            MỚI</button>
+    </div>
+    <div class="table-container auto-duyetthimay-v-021">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Sinh viên</th>
+                    <th>Học phần</th>
+                    <th>Điểm hiện tại</th>
+                    <th>Điểm từ hệ thống thi</th>
+                    <th>Trạng thái</th>
+                    <th class="auto-duyetthimay-v-022">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody id="computer-exam-approval-tbody">
+                <tr>
+                    <td colspan="6" class="auto-duyetthimay-v-023">Đang tải dữ liệu...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

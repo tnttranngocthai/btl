@@ -1,0 +1,30 @@
+/* Auto-extracted from SinhVien/LoTrinhHocTap_v.html */
+.course-roadmap-item { background: #f8fafc; border: 1px solid transparent; }
+.course-roadmap-item.passed { background: #f0fdf4; border-color: #dcfce7; }
+.course-roadmap-item.failed { background: #fef2f2; border-color: #fee2e2; }
+
+.status-tag-mini.pending { color: #64748b; background: #e2e8f0; }
+.status-tag-mini.passed { color: #10b981; background: #d1fae5; }
+.status-tag-mini.failed { color: #ef4444; background: #fecaca; }
+
+.course-roadmap-item:hover { transform: translateX(5px); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+
+.auto-lotrinhhoctap-v-001 { background: var(--luxury-gradient); padding: 2.5rem; border-radius: 24px; color: white; margin-bottom: 2rem; position: relative; overflow: hidden; box-shadow: var(--shadow-premium); }
+.auto-lotrinhhoctap-v-002 { position: relative; z-index: 2; }
+.auto-lotrinhhoctap-v-003 { display: flex; align-items: center; gap: 15px; margin-bottom: 0.5rem; }
+.auto-lotrinhhoctap-v-004 { width: 42px; height: 42px; border-radius: 12px; background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.1); }
+.auto-lotrinhhoctap-v-005 { font-size: 24px; }
+.auto-lotrinhhoctap-v-006 { font-size: 1.6rem; font-weight: 950; margin: 0; letter-spacing: -0.5px; }
+.auto-lotrinhhoctap-v-007 { font-size: 0.9rem; opacity: 0.85; font-weight: 600; }
+.auto-lotrinhhoctap-v-008 { position: absolute; right: -20px; top: -20px; opacity: 0.1; }
+.auto-lotrinhhoctap-v-009 { font-size: 150px; }
+.auto-lotrinhhoctap-v-010 { padding:1rem 1.25rem; margin-bottom:1.5rem; border-radius:18px; border:1.5px solid #dbeafe; background:linear-gradient(135deg, #eff6ff, #f8fafc); }
+.auto-lotrinhhoctap-v-011 { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; }
+.auto-lotrinhhoctap-v-012 { font-size:0.72rem; font-weight:900; color:#1d4ed8; text-transform:uppercase; }
+.auto-lotrinhhoctap-v-013 { margin-top:6px; font-size:0.84rem; color:#1e293b; font-weight:850; }
+.auto-lotrinhhoctap-v-014 { display:flex; gap:8px; flex-wrap:wrap; }
+.auto-lotrinhhoctap-v-015 { display:inline-flex; align-items:center; height:32px; padding:0 12px; border-radius:999px; background:#dbeafe; color:#1d4ed8; font-size:0.72rem; font-weight:900; }
+.auto-lotrinhhoctap-v-016 { display:inline-flex; align-items:center; height:32px; padding:0 12px; border-radius:999px; background:#fee2e2; color:#b91c1c; font-size:0.72rem; font-weight:900; }
+.auto-lotrinhhoctap-v-017 { display: flex; flex-direction: column; gap: 3rem; }
+.auto-lotrinhhoctap-v-018 { padding: 2rem; text-align:center; border-radius: 20px; border: 1.5px solid var(--border); }
+.auto-lotrinhhoctap-v-019 { margin:0; color:#64748b; font-size:0.9rem; font-weight:700; }

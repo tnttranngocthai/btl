@@ -1,0 +1,15 @@
+Options -Indexes
+RewriteEngine On
+
+# Preserve Authorization header for Bearer token API calls
+RewriteCond %{HTTP:Authorization} .
+RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Public backend surface is only server/api/.
+# Other backend source folders are blocked from direct browser access.
+RewriteRule ^(config|controllers|repositories|models|routes|scripts|var|logs)(/|$) - [F,L,NC]
+RewriteRule ^Public/Classes(/|$) - [F,L,NC]
+
+<FilesMatch "^(README|.*\.md|.*\.sql|.*\.env|composer\.(json|lock))$">
+    Require all denied
+</FilesMatch>

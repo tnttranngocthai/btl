@@ -1,0 +1,83 @@
+/* Auto-extracted from SinhVien/tracuudiemrenluyen_v.html */
+.animate-row {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.animate-row:hover {
+    transform: translateX(8px);
+}
+
+.auto-tracuudiemrenluyen-v-001 { background: var(--luxury-gradient); padding: 1.25rem 2rem; border-radius: 18px; color: white; margin-bottom: 1.5rem; position: relative; overflow: hidden; box-shadow: var(--shadow-premium); }
+.auto-tracuudiemrenluyen-v-002 { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; }
+.auto-tracuudiemrenluyen-v-003 { display: flex; align-items: center; gap: 10px; margin-bottom: 0.4rem; }
+.auto-tracuudiemrenluyen-v-004 { width: 34px; height: 34px; border-radius: 10px; background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; color: white; border: 1px solid rgba(255,255,255,0.1); }
+.auto-tracuudiemrenluyen-v-005 { font-size: 20px; }
+.auto-tracuudiemrenluyen-v-006 { font-size: 1.3rem; font-weight: 950; margin: 0; letter-spacing: -0.5px; }
+.auto-tracuudiemrenluyen-v-007 { font-size: 0.8rem; opacity: 0.85; font-weight: 600; max-width: 600px; margin: 0; }
+.auto-tracuudiemrenluyen-v-008 { text-align: right; }
+.auto-tracuudiemrenluyen-v-009 { font-size: 0.65rem; font-weight: 950; opacity: 0.7; text-transform: uppercase; margin-bottom: 3px; letter-spacing: 1px; }
+.auto-tracuudiemrenluyen-v-010 { font-size: 1.4rem; font-weight: 950; text-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.auto-tracuudiemrenluyen-v-011 { position: absolute; right: -20px; top: -20px; opacity: 0.08; }
+.auto-tracuudiemrenluyen-v-012 { font-size: 120px; }
+.auto-tracuudiemrenluyen-v-013 { padding: 1.1rem 1.5rem; border-radius: 14px; margin-bottom: 1.5rem; border: 1.5px solid var(--border); box-shadow: var(--shadow-premium); background: white; }
+.auto-tracuudiemrenluyen-v-014 { display: flex; gap: 1rem; align-items: flex-end; }
+.auto-tracuudiemrenluyen-v-015 { flex: 2; }
+.auto-tracuudiemrenluyen-v-016 { font-weight: 900; color: #64748b; margin-bottom: 10px; }
+.auto-tracuudiemrenluyen-v-017 { position: relative; }
+.auto-tracuudiemrenluyen-v-018 { position: absolute; left: 1rem; top: 50%; transform: none; color: #94a3b8; font-size: 20px; }
+.auto-tracuudiemrenluyen-v-019 { height: 52px; padding: 0 1rem 0 3rem; border-radius: 14px; font-weight: 800; }
+.auto-tracuudiemrenluyen-v-020 { height: 52px; padding: 0 1.5rem; border-radius: 14px; font-weight: 950; border: 2px solid #f1f5f9; color: #64748b; }
+.auto-tracuudiemrenluyen-v-021 { font-size: 22px; }
+.auto-tracuudiemrenluyen-v-022 { display: grid; grid-template-columns: 1.6fr 1fr; gap: 2rem; align-items: flex-start; }
+.auto-tracuudiemrenluyen-v-023 { padding: 0; overflow: hidden; border-radius: 24px; box-shadow: var(--shadow-premium); border: 1.5px solid var(--border); background: white; }
+.auto-tracuudiemrenluyen-v-024 { padding: 1.5rem 2.5rem; border-bottom: 1.5px solid #f8fafc; background: #fcfcfc; display: flex; justify-content: space-between; align-items: center; }
+.auto-tracuudiemrenluyen-v-025 { display: flex; align-items: center; gap: 12px; }
+.auto-tracuudiemrenluyen-v-026 { width: 32px; height: 32px; border-radius: 8px; background: #f1f5f9; color: var(--secondary); display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiemrenluyen-v-027 { font-size: 20px; }
+.auto-tracuudiemrenluyen-v-028 { margin:0; font-size: 0.95rem; font-weight: 950; color: var(--secondary); }
+.auto-tracuudiemrenluyen-v-029 { font-size: 0.65rem; color: #94a3b8; font-weight: 850; background: #f1f5f9; padding: 5px 12px; border-radius: 8px; }
+.auto-tracuudiemrenluyen-v-030 { padding: 2rem 2.5rem; }
+.auto-tracuudiemrenluyen-v-031 { margin-bottom: 2rem; }
+.auto-tracuudiemrenluyen-v-032 { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.auto-tracuudiemrenluyen-v-033 { width: 36px; height: 36px; border-radius: 10px; background: #3b82f615; color: #3b82f6; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiemrenluyen-v-034 { font-size: 0.85rem; font-weight: 900; color: var(--secondary); }
+.auto-tracuudiemrenluyen-v-035 { font-size: 1rem; font-weight: 950; color: #3b82f6; }
+.auto-tracuudiemrenluyen-v-036 { font-size: 0.7rem; color: #94a3b8; font-weight: 700; }
+.auto-tracuudiemrenluyen-v-037 { width: 100%; height: 8px; background: #f1f5f9; border-radius: 4px; overflow: hidden; padding: 1px; }
+.auto-tracuudiemrenluyen-v-038 { width: 0%; height: 100%; background: #3b82f6; border-radius: 4px; transition: width 1s cubic-bezier(0.16, 1, 0.3, 1); }
+.auto-tracuudiemrenluyen-v-039 { width: 36px; height: 36px; border-radius: 10px; background: #ef444415; color: #ef4444; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiemrenluyen-v-040 { font-size: 1rem; font-weight: 950; color: #ef4444; }
+.auto-tracuudiemrenluyen-v-041 { width: 0%; height: 100%; background: #ef4444; border-radius: 4px; transition: width 1s cubic-bezier(0.16, 1, 0.3, 1); }
+.auto-tracuudiemrenluyen-v-042 { width: 36px; height: 36px; border-radius: 10px; background: #10b98115; color: #10b981; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiemrenluyen-v-043 { font-size: 1rem; font-weight: 950; color: #10b981; }
+.auto-tracuudiemrenluyen-v-044 { width: 0%; height: 100%; background: #10b981; border-radius: 4px; transition: width 1s cubic-bezier(0.16, 1, 0.3, 1); }
+.auto-tracuudiemrenluyen-v-045 { width: 36px; height: 36px; border-radius: 10px; background: #f59e0b15; color: #f59e0b; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiemrenluyen-v-046 { font-size: 1rem; font-weight: 950; color: #f59e0b; }
+.auto-tracuudiemrenluyen-v-047 { width: 0%; height: 100%; background: #f59e0b; border-radius: 4px; transition: width 1s cubic-bezier(0.16, 1, 0.3, 1); }
+.auto-tracuudiemrenluyen-v-048 { width: 36px; height: 36px; border-radius: 10px; background: #8b5cf615; color: #8b5cf6; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiemrenluyen-v-049 { font-size: 1rem; font-weight: 950; color: #8b5cf6; }
+.auto-tracuudiemrenluyen-v-050 { width: 0%; height: 100%; background: #8b5cf6; border-radius: 4px; transition: width 1s cubic-bezier(0.16, 1, 0.3, 1); }
+.auto-tracuudiemrenluyen-v-051 { padding: 2rem 2.5rem; background: #fcfcfc; border-top: 1.5px solid #f8fafc; display: flex; justify-content: space-between; align-items: center; }
+.auto-tracuudiemrenluyen-v-052 { display: flex; align-items: center; gap: 10px; color: var(--secondary); font-weight: 950; font-size: 1rem; }
+.auto-tracuudiemrenluyen-v-053 { font-size: 24px; color: var(--primary); }
+.auto-tracuudiemrenluyen-v-054 { display: flex; align-items: baseline; gap: 5px; }
+.auto-tracuudiemrenluyen-v-055 { font-size: 2.5rem; font-weight: 950; color: var(--secondary); letter-spacing: -2px; }
+.auto-tracuudiemrenluyen-v-056 { font-size: 1rem; font-weight: 850; color: #94a3b8; }
+.auto-tracuudiemrenluyen-v-057 { display: flex; flex-direction: column; gap: 2rem; }
+.auto-tracuudiemrenluyen-v-058 { padding: 2.5rem; border-radius: 28px; box-shadow: var(--shadow-premium); border: 1.5px solid var(--border); background: white; }
+.auto-tracuudiemrenluyen-v-059 { display: flex; align-items: center; gap: 12px; margin-bottom: 2rem; }
+.auto-tracuudiemrenluyen-v-060 { width: 32px; height: 32px; border-radius: 8px; background: #fef2f2; color: #ef4444; display: flex; align-items: center; justify-content: center; }
+.auto-tracuudiemrenluyen-v-061 { margin: 0; font-size: 0.9rem; font-weight: 950; color: var(--secondary); }
+.auto-tracuudiemrenluyen-v-062 { background: #ecfdf5; border: 2px dashed #10b98133; padding: 2.5rem 1.5rem; border-radius: 24px; text-align: center; }
+.auto-tracuudiemrenluyen-v-063 { width: 50px; height: 50px; background: white; color: #10b981; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; box-shadow: 0 5px 15px rgba(16, 185, 129, 0.1); }
+.auto-tracuudiemrenluyen-v-064 { font-size: 28px; }
+.auto-tracuudiemrenluyen-v-065 { margin: 0; font-size: 0.9rem; font-weight: 950; color: #065f46; }
+.auto-tracuudiemrenluyen-v-066 { margin: 8px 0 0; font-size: 0.75rem; color: #047857; font-weight: 600; line-height: 1.5; }
+.auto-tracuudiemrenluyen-v-067 { padding: 2.5rem; border-radius: 28px; background: var(--primary); color: white; position: relative; overflow: hidden; box-shadow: var(--shadow-premium); }
+.auto-tracuudiemrenluyen-v-068 { position: relative; z-index: 2; }
+.auto-tracuudiemrenluyen-v-069 { display: flex; align-items: center; gap: 10px; margin-bottom: 1.5rem; color: #34d399; }
+.auto-tracuudiemrenluyen-v-070 { margin: 0; font-size: 0.8rem; font-weight: 950; text-transform: uppercase; letter-spacing: 0.5px; }
+.auto-tracuudiemrenluyen-v-071 { font-size: 0.8rem; line-height: 1.8; opacity: 0.85; font-weight: 500; margin: 0; }
+.auto-tracuudiemrenluyen-v-072 { color: #6ee7b7; font-weight: 900; }
+.auto-tracuudiemrenluyen-v-073 { margin-top: 2rem; height: 3px; width: 40px; background: var(--primary); }
+.auto-tracuudiemrenluyen-v-074 { position: absolute; right: -15px; bottom: -15px; opacity: 0.05; }
+.auto-tracuudiemrenluyen-v-075 { font-size: 100px; }

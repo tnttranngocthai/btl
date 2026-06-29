@@ -1,0 +1,167 @@
+<div id="department-final-entry-page">
+    <div class="header-main page-title-bar">
+        <div class="page-title-layout">
+            <div class="page-title-icon">
+                <span class="material-symbols-outlined">playlist_add_check</span>
+            </div>
+            <div class="page-title-copy">
+                <h2 class="title-main">Nhập điểm cuối kỳ bộ môn</h2>
+                <p class="subtitle-main">Trưởng bộ môn nhập điểm cuối kỳ cho các lớp môn thường do giảng viên khác phụ
+                    trách.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="department-final-window-banner" class="department-final-banner">
+        Đang tải trạng thái đợt nhập điểm...
+    </div>
+
+
+    <div class="premium-filter-card department-final-filter">
+        <form id="department-final-filter-form" method="GET" action="#">
+            <div class="filter-grid-mini department-final-filter-grid">
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Học kỳ</label>
+                    <div class="filter-input-group">
+                        <select id="department-final-term" class="premium-select">
+                            <option value="">Tất cả học kỳ</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Học phần</label>
+                    <div class="filter-input-group">
+                        <select id="department-final-course" class="premium-select">
+                            <option value="">Tất cả học phần</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Giảng viên phụ trách</label>
+                    <div class="filter-input-group">
+                        <select id="department-final-teacher" class="premium-select">
+                            <option value="">Tất cả giảng viên</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Lớp học phần</label>
+                    <div class="filter-input-group">
+                        <select id="department-final-class" class="premium-select">
+                            <option value="">Tất cả lớp</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-item-premium department-final-filter-action">
+                    <button type="submit" class="btn btn-primary">LỌC DANH SÁCH</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class="department-final-stats">
+        <div class="card department-final-stat">
+            <p>Lớp cần theo dõi</p>
+            <strong id="department-final-total-offerings">0</strong>
+        </div>
+        <div class="card department-final-stat">
+            <p>Đang chờ gửi duyệt</p>
+            <strong id="department-final-pending-offerings">0</strong>
+        </div>
+        <div class="card department-final-stat">
+            <p>Lớp đã khóa</p>
+            <strong id="department-final-locked-offerings">0</strong>
+        </div>
+        <div class="card department-final-stat">
+            <p>Sinh viên lớp đang chọn</p>
+            <strong id="department-final-student-count">0</strong>
+        </div>
+    </div>
+
+    <div class="card department-final-offerings-card">
+        <div class="department-final-section-head">
+            <div>
+                <h3>Danh sách lớp trưởng bộ môn nhập CK</h3>
+                <p>Chỉ hiển thị môn thường của giảng viên khác trong bộ môn mà bạn phụ trách.</p>
+            </div>
+        </div>
+        <div class="table-container">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Học phần</th>
+                        <th>Lớp học phần</th>
+                        <th>Giảng viên phụ trách</th>
+                        <th>Học kỳ</th>
+                        <th>Sĩ số</th>
+                        <th>Trạng thái</th>
+                        <th class="department-final-action-col">Mở bảng CK</th>
+                    </tr>
+                </thead>
+                <tbody id="department-final-offerings-tbody">
+                    <tr>
+                        <td colspan="7" class="department-final-placeholder">Đang tải danh sách lớp...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="department-final-selected-card" class="card department-final-selected-card">
+        <div class="department-final-section-head">
+            <div>
+                <h3>Thông tin lớp đang nhập CK</h3>
+                <p id="department-final-selected-subtitle">Chưa chọn lớp học phần.</p>
+            </div>
+        </div>
+        <div class="department-final-selected-grid">
+            <div class="department-final-selected-item">
+                <span>Giảng viên phụ trách</span>
+                <strong id="department-final-selected-teacher">--</strong>
+            </div>
+            <div class="department-final-selected-item">
+                <span>Lớp học phần</span>
+                <strong id="department-final-selected-class">--</strong>
+            </div>
+            <div class="department-final-selected-item">
+                <span>Học kỳ</span>
+                <strong id="department-final-selected-term">--</strong>
+            </div>
+            <div class="department-final-selected-item">
+                <span>Workflow</span>
+                <strong id="department-final-selected-status">--</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="card department-final-grade-card">
+        <div class="department-final-section-head">
+            <div>
+                <h3>Bảng nhập điểm cuối kỳ</h3>
+                <p>Chỉ ô CK được phép chỉnh sửa trên màn này. CC/GK được giữ theo giảng viên phụ trách.</p>
+            </div>
+        </div>
+        <div class="table-container">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th class="department-final-col-stt">STT</th>
+                        <th>Sinh viên</th>
+                        <th class="department-final-col-score">CC</th>
+                        <th class="department-final-col-score">GK</th>
+                        <th class="department-final-col-score">CK</th>
+                        <th class="department-final-col-score">TK dự kiến</th>
+                        <th class="department-final-col-score">Điểm chữ</th>
+                        <th class="department-final-action-col">Lưu</th>
+                    </tr>
+                </thead>
+                <tbody id="department-final-grade-tbody">
+                    <tr>
+                        <td colspan="8" class="department-final-placeholder">Chọn một lớp ở bảng trên để nhập điểm cuối
+                            kỳ.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

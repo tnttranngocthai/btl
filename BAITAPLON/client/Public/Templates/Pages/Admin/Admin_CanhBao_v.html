@@ -1,0 +1,109 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Academic_v.css">
+
+<div class="header-main auto-admin-canhbao-v-001">
+    <div class="auto-admin-canhbao-v-002">
+        <div class="auto-admin-canhbao-v-003">
+            <span class="material-symbols-outlined auto-admin-canhbao-v-004">error</span>
+        </div>
+        <h2 class="title-main auto-admin-canhbao-v-005">Hệ thống Cảnh báo Học vụ</h2>
+    </div>
+    <p class="subtitle-main auto-admin-canhbao-v-006">Phát hiện sinh viên vi phạm tiêu chí đào tạo, đồng thời tách rõ số học phần phải thi lại và học lại theo khóa.</p>
+</div>
+
+<div class="academic-stats-mini auto-admin-canhbao-v-007">
+    <div class="stat-mini primary">
+        <span class="mini-label"><span class="material-symbols-outlined">group</span> Tổng vi phạm</span>
+        <div id="admin-warnings-total" class="mini-value">0</div>
+    </div>
+    <div class="stat-mini danger">
+        <span class="mini-label"><span class="material-symbols-outlined">priority_high</span> Thôi học (Cđ 2)</span>
+        <div id="admin-warnings-high-risk" class="mini-value">0</div>
+    </div>
+    <div class="stat-mini warning">
+        <span class="mini-label"><span class="material-symbols-outlined">info</span> Nhắc nhở (Cđ 1)</span>
+        <div id="admin-warnings-low-risk" class="mini-value">0</div>
+    </div>
+    <div class="stat-mini primary">
+        <span class="mini-label"><span class="material-symbols-outlined">calendar_month</span> Học kỳ rà soát</span>
+        <div id="admin-warnings-term-label" class="mini-value-small">---</div>
+    </div>
+</div>
+
+<div class="premium-filter-card">
+    <form id="admin-warnings-form" action="#" method="POST">
+        <div class="filter-grid-mini auto-admin-canhbao-v-008">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Học kỳ xét duyệt</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">calendar_today</span>
+                    <select id="admin-warnings-term" name="slTerm" class="premium-select">
+                        <option value="">-- Kỳ xét --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khoa / Viện đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">account_balance</span>
+                    <select id="admin-warnings-faculty" name="slFaculty" class="premium-select">
+                        <option value="">-- Tất cả khoa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Ngành học đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">school</span>
+                    <select id="admin-warnings-major" name="slNganh" class="premium-select">
+                        <option value="">-- Tất cả ngành --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Lớp hành chính</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">groups</span>
+                    <select id="admin-warnings-class" name="slClass" class="premium-select">
+                        <option value="">-- Tất cả lớp --</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        
+        <div class="filter-action-box">
+            <p class="auto-admin-canhbao-v-009">* Khóa 74 trượt thì thi lại. Từ khóa 75 trở đi trượt thì học lại.</p>
+                <button type="submit" id="admin-warnings-submit" name="btnSubmit" class="btn btn-primary btn-sm auto-admin-canhbao-v-010">
+                <span class="material-symbols-outlined auto-admin-canhbao-v-011">analytics</span> THỰC HIỆN RÀ SOÁT
+            </button>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-canhbao-v-012">
+    <div class="table-container auto-admin-canhbao-v-013">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Sinh Viên Vi Phạm</th>
+                    <th class="auto-admin-canhbao-v-014">GPA</th>
+                    <th class="auto-admin-canhbao-v-015">ĐRL</th>
+                    <th class="auto-admin-canhbao-v-016">Nợ Môn</th>
+                    <th class="auto-admin-canhbao-v-014">Thi lại</th>
+                    <th class="auto-admin-canhbao-v-014">Học lại</th>
+                    <th class="auto-admin-canhbao-v-017">Cấp độ</th>
+                    <th class="auto-admin-canhbao-v-018">Lý do chi tiết</th>
+                </tr>
+            </thead>
+            <tbody id="admin-warnings-tbody">
+                <tr>
+                    <td colspan="8" class="auto-admin-canhbao-v-019">
+                        Chưa có dữ liệu rà soát.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

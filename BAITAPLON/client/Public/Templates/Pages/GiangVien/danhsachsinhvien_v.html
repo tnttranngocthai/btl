@@ -1,0 +1,60 @@
+<div class="header-main auto-danhsachsinhvien-v-001">
+    <div class="auto-danhsachsinhvien-v-002">
+        <div class="auto-danhsachsinhvien-v-003">
+            <span class="material-symbols-outlined auto-danhsachsinhvien-v-004">list_alt</span>
+        </div>
+        <h2 class="title-main auto-danhsachsinhvien-v-005">Danh sách sinh viên lớp HP</h2>
+    </div>
+    <p class="subtitle-main auto-danhsachsinhvien-v-006">Chi tiết danh sách sinh viên đăng ký tham gia học phần hiện tại.</p>
+</div>
+
+<div class="premium-filter-card">
+    <form id="teacher-roster-form" method="POST" action="#">
+        <input id="teacher-roster-offering" type="hidden" name="offering_id" value="">
+        <div class="filter-grid-mini auto-danhsachsinhvien-v-007">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Tìm kiếm sinh viên</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">search</span>
+                    <input id="teacher-roster-keyword" type="text" name="txtname" class="premium-input" placeholder="Mã SV hoặc tên sinh viên..." value="">
+                </div>
+            </div>
+            <div class="filter-item-premium auto-danhsachsinhvien-v-008">
+                <button type="submit" class="btn btn-primary auto-danhsachsinhvien-v-009">
+                    TÌM KIẾM
+                </button>
+            </div>
+            <div class="filter-item-premium auto-danhsachsinhvien-v-010">
+                <button id="teacher-roster-export" type="submit" class="btn btn-outline auto-danhsachsinhvien-v-011" name="btnXuatexcel">
+                    <span class="material-symbols-outlined auto-danhsachsinhvien-v-012">download</span> EXCEL
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+  <!-- TABLE -->
+<div class="card auto-danhsachsinhvien-v-013">
+    <div class="table-container auto-danhsachsinhvien-v-014">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-danhsachsinhvien-v-015">STT</th>
+                    <th class="auto-danhsachsinhvien-v-016">Mã số SV</th>
+                    <th>Họ và tên</th>
+                    <th class="auto-danhsachsinhvien-v-016">Ngày sinh</th>
+                    <th class="auto-danhsachsinhvien-v-017">Giới tính</th>
+                    <th>Email liên hệ</th>
+                    <th class="auto-danhsachsinhvien-v-018">Trạng thái</th>
+                </tr>
+            </thead>
+            <tbody id="teacher-roster-tbody">
+                <tr>
+                    <td colspan="7" class="auto-danhsachsinhvien-v-019">
+                        Đang tải danh sách sinh viên...
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

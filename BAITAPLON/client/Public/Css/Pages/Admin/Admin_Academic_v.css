@@ -1,0 +1,126 @@
+/* Refined Academic Management (Scholarship, Warning, Retake) CSS - Compact & Cute */
+
+/* Stats Section Mini */
+.academic-stats-mini {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stat-mini {
+    background: white;
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    transition: all 0.3s;
+    position: relative;
+    border-left: 4px solid var(--primary);
+}
+
+.stat-mini:hover {
+    transform: none;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.05);
+}
+
+.stat-mini.primary { border-left-color: var(--primary); }
+.stat-mini.success { border-left-color: #10b981; }
+.stat-mini.warning { border-left-color: #f59e0b; }
+.stat-mini.danger { border-left-color: #ef4444; }
+
+.mini-label {
+    font-size: 0.65rem;
+    font-weight: 850;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+.mini-label .material-symbols-outlined {
+    font-size: 14px;
+    color: var(--primary);
+}
+
+.mini-value {
+    font-size: 1.5rem;
+    font-weight: 950;
+    color: var(--secondary);
+    line-height: 1;
+}
+
+/* Ranking Tags Mini */
+.rank-tag-mini {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: 900;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.rank-XS { background: #fef3c7; color: #d97706; }
+.rank-Giỏi { background: #d1fae5; color: #059669; }
+.rank-Khá { background: #dbeafe; color: #2563eb; }
+
+/* Table Adjustments */
+.table-sm th { padding: 10px 15px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 1.5px solid var(--border); }
+.table-sm td { padding: 10px 15px; font-size: 0.8rem; border-bottom: 1px solid #f8fafc; }
+
+/* Reason Tags Mini */
+.reason-tags-mini {
+    display: flex;
+    gap: 4px;
+}
+
+.mini-tag {
+    font-size: 0.6rem;
+    font-weight: 900;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.mini-tag.danger { background: #fee2e2; color: #ef4444; }
+
+/* Form Controls Mini */
+.form-group-mini { margin-bottom: 0.75rem; }
+.form-label-mini { font-size: 0.7rem; font-weight: 900; color: var(--secondary); margin-bottom: 2px; display: block; text-transform: uppercase; }
+.form-control-sm {
+    height: 40px !important;
+    padding: 0 16px !important;
+    font-size: 0.82rem !important;
+    border-radius: 12px !important;
+    border: 1.5px solid var(--border) !important;
+    background: #f8fafc !important;
+    transition: all 0.3s ease !important;
+}
+
+.form-control-sm:focus {
+    border-color: var(--primary) !important;
+    background: white !important;
+    box-shadow: 0 0 0 4px rgba(62, 180, 137, 0.1) !important;
+}
+
+.btn-sm {
+    padding: 10px 20px !important;
+    font-size: 0.78rem !important;
+    border-radius: 12px !important;
+    font-weight: 900 !important;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+@keyframes slideUpCompact {
+    from { opacity: 0; transform: none; }
+    to { opacity: 1; transform: none; }
+}
+
+.card, .academic-stats-mini {
+    animation: slideUpCompact 0.4s cubic-bezier(0.23, 1, 0.32, 1) backwards;
+}

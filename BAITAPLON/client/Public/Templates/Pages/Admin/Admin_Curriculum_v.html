@@ -1,0 +1,59 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Academic_v.css">
+
+<div class="header-main auto-admin-curriculum-v-001">
+    <div class="auto-admin-curriculum-v-002">
+        <div class="auto-admin-curriculum-v-003">
+            <span class="material-symbols-outlined auto-admin-curriculum-v-004">account_tree</span>
+        </div>
+        <h2 class="title-main auto-admin-curriculum-v-005">Quản lý chương trình đào tạo</h2>
+    </div>
+    <p class="subtitle-main auto-admin-curriculum-v-006">Thiết lập lộ trình học tập theo Năm học và Học kỳ cho từng chuyên ngành.</p>
+</div>
+
+<div class="premium-filter-card auto-admin-curriculum-v-007">
+    <form action="#" method="POST" id="admin-curriculum-form">
+        <div class="filter-grid-mini auto-admin-curriculum-v-008">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khoa quản lý</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">account_balance</span>
+                    <select id="admin-curriculum-faculty" name="slFaculty" class="premium-select">
+                        <option value="">-- Chọn khoa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Ngành đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">school</span>
+                    <select id="admin-curriculum-major" name="slNganh" class="premium-select">
+                        <option value="">-- Chọn ngành --</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div id="admin-curriculum-table-card" class="card auto-admin-curriculum-v-009">
+    <div class="table-container auto-admin-curriculum-v-010">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-admin-curriculum-v-011">Mã môn</th>
+                    <th>Tên môn học</th>
+                    <th class="auto-admin-curriculum-v-012">Tín chỉ</th>
+                    <th class="auto-admin-curriculum-v-013">Năm học đề xuất</th>
+                    <th class="auto-admin-curriculum-v-013">Kỳ học đề xuất</th>
+                    <th class="auto-admin-curriculum-v-014">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody id="admin-curriculum-tbody">
+            </tbody>
+        </table>
+    </div>
+</div>
+<div id="admin-curriculum-empty" class="card auto-admin-curriculum-v-015">
+    <p>Vui lòng chọn Khoa và Ngành để quản lý chương trình học.</p>
+</div>

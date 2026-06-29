@@ -1,0 +1,107 @@
+<div class="header-main page-title-bar">
+    <div class="page-title-layout">
+        <div class="page-title-icon">
+            <span class="material-symbols-outlined">menu_book</span>
+        </div>
+        <div class="page-title-copy">
+            <h2 class="title-main">Chương trình học</h2>
+            <p id="student-program-headline" class="subtitle-main">-- | -- | --</p>
+            <div class="page-title-meta">
+                <span id="student-program-credit-progress" class="page-title-chip">0/0 TC</span>
+                <span id="student-program-course-progress" class="page-title-chip">0/0 môn đã hoàn thành</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card auto-tracuumon-v-014">
+    <div class="auto-tracuumon-v-015">
+        <div>
+            <div id="student-program-policy-class" class="auto-tracuumon-v-016">Quy chế của lớp --</div>
+            <div id="student-program-policy-text" class="auto-tracuumon-v-017">Đang tải quy chế áp dụng cho lớp của bạn.</div>
+        </div>
+        <div class="auto-tracuumon-v-018">
+            <span id="student-program-formula-label" class="auto-tracuumon-v-019">Công thức: --</span>
+            <span id="student-program-retake-label" class="auto-tracuumon-v-020">Trượt: --</span>
+        </div>
+    </div>
+</div>
+
+<div class="auto-tracuumon-v-021">
+    <div class="card auto-tracuumon-v-022">
+        <div class="auto-tracuumon-v-023">Tổng học phần</div>
+        <div id="student-program-total-courses" class="auto-tracuumon-v-024">0</div>
+    </div>
+    <div class="card auto-tracuumon-v-022">
+        <div class="auto-tracuumon-v-023">Đã đạt</div>
+        <div id="student-program-completed-courses" class="auto-tracuumon-v-025">0</div>
+    </div>
+    <div class="card auto-tracuumon-v-022">
+        <div class="auto-tracuumon-v-023">Chưa học</div>
+        <div id="student-program-pending-courses" class="auto-tracuumon-v-026">0</div>
+    </div>
+    <div class="card auto-tracuumon-v-022">
+        <div class="auto-tracuumon-v-023">Chưa đạt</div>
+        <div id="student-program-failed-courses" class="auto-tracuumon-v-027">0</div>
+    </div>
+</div>
+
+<div class="card auto-tracuumon-v-028">
+    <form id="student-program-filter-form" method="POST" action="#" class="auto-tracuumon-v-029">
+        <div>
+            <label class="auto-tracuumon-v-030">Từ khóa</label>
+            <input id="student-program-keyword" type="text" name="keyword" class="form-control-sm auto-tracuumon-v-031" placeholder="Mã môn hoặc tên học phần" value="">
+        </div>
+        <div>
+            <label class="auto-tracuumon-v-030">Năm học</label>
+            <select id="student-program-year" name="year" class="premium-select auto-tracuumon-v-032">
+                <option value="">Tất cả</option>
+            </select>
+        </div>
+        <div>
+            <label class="auto-tracuumon-v-030">Học kỳ</label>
+            <select id="student-program-semester" name="semester" class="premium-select auto-tracuumon-v-032">
+                <option value="">Tất cả</option>
+            </select>
+        </div>
+        <div>
+            <label class="auto-tracuumon-v-030">Trạng thái</label>
+            <select id="student-program-status" name="status" class="premium-select auto-tracuumon-v-032">
+                <option value="">Tất cả</option>
+                <option value="passed">Đã đạt</option>
+                <option value="failed">Chưa đạt</option>
+                <option value="not_started">Chưa học</option>
+            </select>
+        </div>
+        <button id="student-program-filter-button" type="submit" class="btn btn-primary auto-tracuumon-v-033">LỌC</button>
+    </form>
+</div>
+
+<div class="card auto-tracuumon-v-034">
+    <div class="auto-tracuumon-v-035">
+        <h3 class="auto-tracuumon-v-036">DANH SÁCH HỌC PHẦN THEO CHƯƠNG TRÌNH</h3>
+        <span id="student-program-course-count" class="auto-tracuumon-v-037">0 học phần</span>
+    </div>
+    <div class="table-container auto-tracuumon-v-038">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-tracuumon-v-039">STT</th>
+                    <th class="auto-tracuumon-v-040">Mã môn</th>
+                    <th>Tên học phần</th>
+                    <th class="auto-tracuumon-v-041">Giảng viên phụ trách</th>
+                    <th class="auto-tracuumon-v-042">Gợi ý</th>
+                    <th class="auto-tracuumon-v-043">Tín chỉ</th>
+                    <th class="auto-tracuumon-v-044">Trạng thái</th>
+                    <th class="auto-tracuumon-v-045">Điểm</th>
+                    <th class="auto-tracuumon-v-046">Học kỳ đã học</th>
+                </tr>
+            </thead>
+            <tbody id="student-program-tbody">
+                <tr>
+                    <td colspan="9" class="auto-tracuumon-v-047">Không có học phần phù hợp với bộ lọc hiện tại.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

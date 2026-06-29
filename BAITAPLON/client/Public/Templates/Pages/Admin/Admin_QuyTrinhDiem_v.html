@@ -1,0 +1,204 @@
+<div id="admin-workflow-page">
+    <div class="header-main auto-admin-quytrinhdiem-v-001">
+        <div class="auto-admin-quytrinhdiem-v-002">
+            <div class="auto-admin-quytrinhdiem-v-003">
+                <span class="material-symbols-outlined">rule</span>
+            </div>
+            <h2 class="title-main auto-admin-quytrinhdiem-v-004">Quy trình nhập điểm theo trạng thái</h2>
+        </div>
+        <p class="subtitle-main auto-admin-quytrinhdiem-v-005">Luồng chuẩn: Nhập nháp -> Chờ duyệt -> Đã chốt -> Mở lại.</p>
+    </div>
+
+    <div class="auto-admin-quytrinhdiem-v-006">
+        Hướng dẫn nhanh:
+        <span class="auto-admin-quytrinhdiem-v-007">Nhập nháp/Mở lại</span> là đang <span class="auto-admin-quytrinhdiem-v-008">mở đợt nhập điểm</span>.
+        <span class="auto-admin-quytrinhdiem-v-009">Đã chốt</span> là khóa sửa điểm.
+        Khi giảng viên xin mở lại, Admin thao tác tại cột <span class="auto-admin-quytrinhdiem-v-007">Tác vụ Admin</span>.
+    </div>
+
+    <div class="card auto-admin-quytrinhdiem-v-010">
+        <div class="auto-admin-quytrinhdiem-v-011">Đơn vị admin đang phụ trách</div>
+        <div id="admin-workflow-departments" class="auto-admin-quytrinhdiem-v-012">
+            <span class="auto-admin-quytrinhdiem-v-013">Đang tải...</span>
+        </div>
+    </div>
+
+    <div class="card auto-admin-quytrinhdiem-v-010">
+        <div class="auto-admin-quytrinhdiem-v-014">
+            <div>
+                <div class="auto-admin-quytrinhdiem-v-015">Đợt nhập điểm toàn hệ thống</div>
+                <div id="admin-workflow-window-status" class="auto-admin-quytrinhdiem-v-016">ĐANG TẢI</div>
+                <div class="auto-admin-quytrinhdiem-v-017">Học kỳ hiện tại: <span id="admin-workflow-current-term">--</span></div>
+                <div class="auto-admin-quytrinhdiem-v-018">Deadline hiện tại: <span id="admin-workflow-window-deadline">--</span></div>
+                <div class="auto-admin-quytrinhdiem-v-019">Hết deadline hệ thống sẽ tự động đóng đợt nhập điểm.</div>
+            </div>
+            <div class="auto-admin-quytrinhdiem-v-020">
+                <form id="admin-workflow-open-form" method="POST" action="#" data-rest-action="openWindow" class="auto-admin-quytrinhdiem-v-021">
+                    <input type="datetime-local" name="deadline_at" required class="auto-admin-quytrinhdiem-v-022">
+                    <input type="text" name="window_note" placeholder="Ghi chú mở đợt..." class="auto-admin-quytrinhdiem-v-023">
+                    <button type="submit" class="btn btn-primary btn-sm auto-admin-quytrinhdiem-v-024">MỞ NHẬP ĐIỂM</button>
+                </form>
+                <form id="admin-workflow-close-form" method="POST" action="#" data-rest-action="closeWindow" class="auto-admin-quytrinhdiem-v-021">
+                    <input type="text" name="window_note" placeholder="Lý do chốt đợt..." class="auto-admin-quytrinhdiem-v-025">
+                    <button type="submit" class="btn btn-outline btn-sm auto-admin-quytrinhdiem-v-024">CHỐT NHẬP ĐIỂM</button>
+                </form>
+                <form id="admin-workflow-remind-form" method="POST" action="#" data-rest-action="remindWindow">
+                    <button type="submit" class="btn btn-secondary btn-sm auto-admin-quytrinhdiem-v-024">GỬI NHẮC HẠN 3 NGÀY</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="card auto-admin-quytrinhdiem-v-026">
+        <div class="auto-admin-quytrinhdiem-v-027">WORKFLOW 1: GIẢNG VIÊN XIN NHẬP LẠI ĐIỂM SAU KHI NHẬP NHẦM</div>
+        <div class="auto-admin-quytrinhdiem-v-019">Luồng: Giảng viên gửi -> Trưởng bộ môn duyệt -> Admin cấp quyền sửa theo từng sinh viên.</div>
+        <div class="table-container auto-admin-quytrinhdiem-v-028">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Giảng viên</th>
+                        <th>Sinh viên cần sửa</th>
+                        <th>Học phần / Lớp HP</th>
+                        <th>Lý do / Thời gian gửi</th>
+                        <th class="auto-admin-quytrinhdiem-v-029">Admin cấp quyền</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-workflow-pending-corrections">
+                    <tr><td colspan="5" class="auto-admin-quytrinhdiem-v-030">Đang tải...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card auto-admin-quytrinhdiem-v-026">
+        <div class="auto-admin-quytrinhdiem-v-027">WORKFLOW 2: PHÚC KHẢO SINH VIÊN</div>
+        <div class="auto-admin-quytrinhdiem-v-019">Luồng: Sinh viên gửi -> Giảng viên rà soát và nhập điểm đề xuất -> Admin duyệt cuối cùng.</div>
+        <div class="table-container auto-admin-quytrinhdiem-v-028">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Sinh viên</th>
+                        <th>Học phần</th>
+                        <th>Điểm hiện tại / Điểm giảng viên đề xuất</th>
+                        <th>Nhận xét giảng viên</th>
+                        <th class="auto-admin-quytrinhdiem-v-032">Chốt kết quả</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-workflow-responded-reviews">
+                    <tr><td colspan="5" class="auto-admin-quytrinhdiem-v-030">Đang tải...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card auto-admin-quytrinhdiem-v-026">
+        <div class="auto-admin-quytrinhdiem-v-027">LỊCH SỬ PHÚC KHẢO GẦN NHẤT</div>
+        <div class="table-container auto-admin-quytrinhdiem-v-028">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Sinh viên</th>
+                        <th>Học phần</th>
+                        <th>Người duyệt</th>
+                        <th>Kết luận</th>
+                        <th class="auto-admin-quytrinhdiem-v-033">Trạng thái</th>
+                        <th class="auto-admin-quytrinhdiem-v-034">Thời gian</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-workflow-closed-reviews">
+                    <tr><td colspan="6" class="auto-admin-quytrinhdiem-v-030">Đang tải...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card auto-admin-quytrinhdiem-v-026">
+        <div class="auto-admin-quytrinhdiem-v-027">LỊCH SỬ PHÊ DUYỆT GẦN NHẤT</div>
+        <div class="table-container auto-admin-quytrinhdiem-v-028">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Người xử lý</th>
+                        <th>Đơn vị</th>
+                        <th>Phụ trách</th>
+                        <th>Ghi chú</th>
+                        <th class="auto-admin-quytrinhdiem-v-035">Thời gian</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-workflow-approval-history">
+                    <tr><td colspan="5" class="auto-admin-quytrinhdiem-v-030">Đang tải...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card auto-admin-quytrinhdiem-v-036">
+        <div class="auto-admin-quytrinhdiem-v-027">LỊCH SỬ CHỈNH SỬA ĐIỂM GẦN NHẤT</div>
+        <div class="table-container auto-admin-quytrinhdiem-v-028">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Sinh viên / Học phần</th>
+                        <th>Thay đổi</th>
+                        <th>Người sửa</th>
+                        <th>Ghi chú</th>
+                        <th class="auto-admin-quytrinhdiem-v-037">Thời gian</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-workflow-grade-changes">
+                    <tr><td colspan="5" class="auto-admin-quytrinhdiem-v-030">Đang tải...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="premium-filter-card auto-admin-quytrinhdiem-v-038">
+        <form id="admin-workflow-filter-form" method="POST" action="#">
+            <div class="filter-grid-mini auto-admin-quytrinhdiem-v-039">
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Học kỳ</label>
+                    <div class="filter-input-group">
+                        <span class="material-symbols-outlined filter-icon-premium">calendar_month</span>
+                        <select id="admin-workflow-term-filter" name="slTerm" class="premium-select">
+                            <option value="">-- Tất cả học kỳ --</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filter-item-premium">
+                    <label class="filter-label-premium">Giảng viên</label>
+                    <div class="filter-input-group">
+                        <span class="material-symbols-outlined filter-icon-premium">person</span>
+                        <select id="admin-workflow-teacher-filter" name="slTeacher" class="premium-select">
+                            <option value="">-- Tất cả giảng viên --</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <button type="submit" class="btn btn-primary auto-admin-quytrinhdiem-v-040">LỌC DỮ LIỆU</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class="card auto-admin-quytrinhdiem-v-041">
+        <div class="table-container auto-admin-quytrinhdiem-v-028">
+            <table class="table-sm">
+                <thead>
+                    <tr>
+                        <th>Học phần</th>
+                        <th>Giảng viên</th>
+                        <th class="auto-admin-quytrinhdiem-v-042">Số SV</th>
+                        <th class="auto-admin-quytrinhdiem-v-043">Trạng thái</th>
+                        <th>Ghi chú mở lại</th>
+                        <th class="auto-admin-quytrinhdiem-v-044">Tác vụ Admin</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-workflow-list">
+                    <tr><td colspan="6" class="auto-admin-quytrinhdiem-v-030">Đang tải...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

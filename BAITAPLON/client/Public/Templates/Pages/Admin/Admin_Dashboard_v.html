@@ -1,0 +1,157 @@
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<div class="welcome-banner auto-admin-dashboard-v-001">
+    <div class="auto-admin-dashboard-v-002">
+        <div>
+            <h1 class="auto-admin-dashboard-v-003">Chào mừng trở lại, Admin! 👋</h1>
+            <p id="admin-dashboard-notif-today" class="auto-admin-dashboard-v-004">Đang tải dữ liệu dashboard...</p>
+        </div>
+        <div class="auto-admin-dashboard-v-005">
+            <div class="glass-tag">
+                <span class="material-symbols-outlined auto-admin-dashboard-v-006">cloud_done</span>
+                Hệ thống ổn định
+            </div>
+        </div>
+    </div>
+    <div class="auto-admin-dashboard-v-007">
+        <span class="material-symbols-outlined auto-admin-dashboard-v-008">analytics</span>
+    </div>
+</div>
+
+<div id="admin-dashboard-feedback" class="card auto-admin-dashboard-v-009">
+    <p data-feedback-text class="auto-admin-dashboard-v-010">--</p>
+</div>
+
+<div class="stat-grid auto-admin-dashboard-v-011">
+    <div class="stat-card-mini">
+        <div class="stat-icon-mini auto-admin-dashboard-v-012">
+            <span class="material-symbols-outlined">account_balance</span>
+        </div>
+        <div class="stat-content">
+            <span class="stat-label">Khoa / Viện</span>
+            <h3 id="admin-dashboard-stat-faculties" class="stat-value">0</h3>
+        </div>
+    </div>
+
+    <div class="stat-card-mini">
+        <div class="stat-icon-mini auto-admin-dashboard-v-013">
+            <span class="material-symbols-outlined">auto_stories</span>
+        </div>
+        <div class="stat-content">
+            <span class="stat-label">Ngành học</span>
+            <h3 id="admin-dashboard-stat-majors" class="stat-value">0</h3>
+        </div>
+    </div>
+
+    <div class="stat-card-mini">
+        <div class="stat-icon-mini auto-admin-dashboard-v-014">
+            <span class="material-symbols-outlined">groups</span>
+        </div>
+        <div class="stat-content">
+            <span class="stat-label">Sinh viên</span>
+            <h3 id="admin-dashboard-stat-students" class="stat-value">0</h3>
+        </div>
+    </div>
+
+    <div class="stat-card-mini">
+        <div class="stat-icon-mini auto-admin-dashboard-v-015">
+            <span class="material-symbols-outlined">badge</span>
+        </div>
+        <div class="stat-content">
+            <span class="stat-label">Giảng viên</span>
+            <h3 id="admin-dashboard-stat-lecturers" class="stat-value">0</h3>
+        </div>
+    </div>
+</div>
+
+<div class="auto-admin-dashboard-v-016">
+    <!-- Main Analytics Card -->
+    <div class="card auto-admin-dashboard-v-017">
+        <div class="card-header auto-admin-dashboard-v-018">
+            <div class="auto-admin-dashboard-v-019">
+                <div class="auto-admin-dashboard-v-020">
+                    <span class="material-symbols-outlined auto-admin-dashboard-v-021">leaderboard</span>
+                </div>
+                <h3 class="auto-admin-dashboard-v-022">Phân bổ sinh viên theo Khoa</h3>
+            </div>
+            <div class="chart-actions">
+                <button class="btn-icon-toggle active"><span class="material-symbols-outlined">bar_chart</span></button>
+                <button class="btn-icon-toggle"><span class="material-symbols-outlined">pie_chart</span></button>
+            </div>
+        </div>
+        <div class="auto-admin-dashboard-v-023">
+            <canvas id="studentChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Sidebar Cards -->
+    <div class="auto-admin-dashboard-v-024">
+        <!-- System Health -->
+        <div class="card auto-admin-dashboard-v-025">
+            <h3 class="auto-admin-dashboard-v-026">Trạng thái tài nguyên</h3>
+            <div class="auto-admin-dashboard-v-027">
+                <div class="health-item">
+                    <div class="auto-admin-dashboard-v-028">
+                        <span class="auto-admin-dashboard-v-029">Database Performance</span>
+                        <span class="auto-admin-dashboard-v-030">Normal</span>
+                    </div>
+                    <div class="progress-mini"><div class="auto-admin-dashboard-v-031"></div></div>
+                </div>
+                <div class="health-item">
+                    <div class="auto-admin-dashboard-v-028">
+                        <span class="auto-admin-dashboard-v-029">Storage Consumption</span>
+                        <span class="auto-admin-dashboard-v-032">62%</span>
+                    </div>
+                    <div class="progress-mini"><div class="auto-admin-dashboard-v-033"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Tasks -->
+        <div class="card auto-admin-dashboard-v-034">
+            <h3 class="auto-admin-dashboard-v-035">Lối tắt quản trị</h3>
+            <div class="auto-admin-dashboard-v-036">
+                <a href="/BAITAPLON/client/Admin_Lop" class="dash-shortcut">
+                    <span class="material-symbols-outlined">domain</span>
+                    Lớp & Khoa
+                </a>
+                <a href="/BAITAPLON/client/Admin_Giaovien" class="dash-shortcut">
+                    <span class="material-symbols-outlined">person_search</span>
+                    Giảng viên
+                </a>
+                <a href="/BAITAPLON/client/Admin_HocBong" class="dash-shortcut">
+                    <span class="material-symbols-outlined">workspace_premium</span>
+                    Học bổng
+                </a>
+                <a href="/BAITAPLON/client/Admin_CanhBao" class="dash-shortcut">
+                    <span class="material-symbols-outlined">report_problem</span>
+                    Cảnh báo
+                </a>
+            </div>
+        </div>
+
+        <div class="card auto-admin-dashboard-v-037">
+            <h3 class="auto-admin-dashboard-v-038">Gửi thông báo đến sinh viên</h3>
+                <form id="admin-dashboard-notification-form" method="POST" action="#" data-confirm="Xác nhận gửi thông báo này đến người nhận đã chọn?" class="auto-admin-dashboard-v-039">
+                <input type="text" name="title" maxlength="255" placeholder="Tiêu đề thông báo" required
+                       class="auto-admin-dashboard-v-040">
+                <textarea name="message" rows="3" placeholder="Nội dung gửi đến toàn bộ sinh viên" required
+                          class="auto-admin-dashboard-v-041"></textarea>
+                <button type="submit" class="auto-admin-dashboard-v-042">
+                    Gửi thông báo
+                </button>
+            </form>
+        </div>
+
+        <!-- System Notifications -->
+        <div class="card auto-admin-dashboard-v-017">
+            <div class="auto-admin-dashboard-v-043">
+                <h3 class="auto-admin-dashboard-v-044">Thông báo mới</h3>
+                <span id="admin-dashboard-notification-count" class="auto-admin-dashboard-v-045">0 MỚI</span>
+            </div>
+            <div id="admin-dashboard-notifications" class="auto-admin-dashboard-v-046">
+                <p class="auto-admin-dashboard-v-047">Đang tải thông báo...</p>
+            </div>
+        </div>
+    </div>
+</div>

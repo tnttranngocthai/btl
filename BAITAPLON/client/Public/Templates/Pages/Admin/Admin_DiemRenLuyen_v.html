@@ -1,0 +1,136 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Academic_v.css">
+<script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+
+<div class="header-main auto-admin-diemrenluyen-v-001">
+    <div class="auto-admin-diemrenluyen-v-002">
+        <div>
+            <div class="auto-admin-diemrenluyen-v-003">
+                <div class="auto-admin-diemrenluyen-v-004">
+                    <span class="material-symbols-outlined auto-admin-diemrenluyen-v-005">military_tech</span>
+                </div>
+                <h2 class="title-main auto-admin-diemrenluyen-v-006">Quản lý điểm rèn luyện</h2>
+            </div>
+            <p class="subtitle-main auto-admin-diemrenluyen-v-007">Cập nhật và theo dõi điểm rèn luyện sinh viên.</p>
+        </div>
+        <div class="auto-admin-diemrenluyen-v-008">
+            <strong id="statCount">0</strong> SINH VIÊN TRONG DANH SÁCH
+        </div>
+    </div>
+</div>
+
+<div id="admin-training-required-box" class="card auto-admin-diemrenluyen-v-009">
+    <div class="auto-admin-diemrenluyen-v-010">KIEM TRA DU HOC KY DIEM REN LUYEN THEO KHOA</div>
+    <div id="admin-training-required-terms" class="auto-admin-diemrenluyen-v-011"></div>
+    <div id="admin-training-required-sync" class="auto-admin-diemrenluyen-v-012"></div>
+    <div id="admin-training-required-missing" class="auto-admin-diemrenluyen-v-013"></div>
+</div>
+
+<div class="premium-filter-card">
+    <form id="admin-training-form" action="#" method="POST">
+        <div class="filter-grid-mini auto-admin-diemrenluyen-v-014">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khoa / Viện đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">account_balance</span>
+                    <select id="admin-training-faculty" name="slFaculty" class="premium-select">
+                        <option value="">-- Tất cả các Khoa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Ngành học đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">school</span>
+                    <select id="admin-training-major" name="slNganh" class="premium-select">
+                        <option value="">-- Tất cả các Ngành --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Lớp học hành chính</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">groups</span>
+                    <select id="admin-training-class" name="slClass" class="premium-select">
+                        <option value="">-- Tất cả các Lớp --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Học kỳ & Niên khóa đánh giá</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">calendar_month</span>
+                    <select name="slTerm" id="admin-training-term" class="premium-select">
+                        <option value="">-- Chọn Học kỳ đánh giá --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Người nhập điểm</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">badge</span>
+                    <select id="admin-training-handler" name="handler_assignment_id" class="premium-select">
+                        <option value="">-- Chọn người nhập --</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-action-box">
+            <div class="filter-input-group auto-admin-diemrenluyen-v-015">
+                <span class="material-symbols-outlined filter-icon-premium">person_search</span>
+                <input type="text" id="admin-training-search" placeholder="Tìm kiếm nhanh tên hoặc mã sinh viên..." class="premium-input">
+            </div>
+            <div class="auto-admin-diemrenluyen-v-016">
+                <button id="admin-training-import-trigger" type="button" class="btn btn-outline btn-sm auto-admin-diemrenluyen-v-017">
+                    <span class="material-symbols-outlined auto-admin-diemrenluyen-v-018">upload_file</span> NHẬP (XLSX)
+                </button>
+                <button id="admin-training-export" type="button" class="btn btn-outline btn-sm auto-admin-diemrenluyen-v-019">
+                    <span class="material-symbols-outlined auto-admin-diemrenluyen-v-018">description</span> XUẤT (XLSX)
+                </button>
+                <input type="file" id="admin-training-file" accept=".xlsx, .xls" class="auto-admin-diemrenluyen-v-020">
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-diemrenluyen-v-021">
+    <div class="table-container auto-admin-diemrenluyen-v-022">
+        <table id="tableDiem" class="table-sm auto-admin-diemrenluyen-v-023">
+            <colgroup>
+                <col class="auto-admin-diemrenluyen-v-024">
+                <col class="auto-admin-diemrenluyen-v-025">
+                <col class="auto-admin-diemrenluyen-v-026">
+                <col class="auto-admin-diemrenluyen-v-026">
+                <col class="auto-admin-diemrenluyen-v-026">
+                <col class="auto-admin-diemrenluyen-v-026">
+                <col class="auto-admin-diemrenluyen-v-026">
+                <col class="auto-admin-diemrenluyen-v-027">
+                <col class="auto-admin-diemrenluyen-v-028">
+                <col class="auto-admin-diemrenluyen-v-028">
+                <col class="auto-admin-diemrenluyen-v-035">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th class="auto-admin-diemrenluyen-v-029">MSV</th>
+                    <th>Sinh viên</th>
+                    <th class="auto-admin-diemrenluyen-v-030">S1</th>
+                    <th class="auto-admin-diemrenluyen-v-030">S2</th>
+                    <th class="auto-admin-diemrenluyen-v-030">S3</th>
+                    <th class="auto-admin-diemrenluyen-v-030">S4</th>
+                    <th class="auto-admin-diemrenluyen-v-030">S5</th>
+                    <th class="auto-admin-diemrenluyen-v-031">Tổng</th>
+                    <th class="auto-admin-diemrenluyen-v-032">Xếp loại</th>
+                    <th class="auto-admin-diemrenluyen-v-035">Người nhập</th>
+                    <th class="auto-admin-diemrenluyen-v-033">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody id="admin-training-tbody">
+                <tr><td colspan="11" class="auto-admin-diemrenluyen-v-034">Vui lòng chọn Học kỳ để tải dữ liệu.</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,95 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Forms_v.css">
+
+<div class="form-layout-mini">
+    <div class="form-sidebar-mini">
+        <div class="auto-admin-add-sinhvien-v-001">
+            <span class="material-symbols-outlined auto-admin-add-sinhvien-v-002">person_add</span>
+            Hệ thống quản lý
+        </div>
+        <h2 class="auto-admin-add-sinhvien-v-003">Tiếp nhận Sinh viên</h2>
+        <p class="auto-admin-add-sinhvien-v-004">Ghi danh sinh viên mới vào hệ thống đào tạo. Xin vui lòng kiểm tra kỹ mã lớp và mã sinh viên.</p>
+        
+        <div class="auto-admin-add-sinhvien-v-005">
+            <div class="auto-admin-add-sinhvien-v-006">
+                <span class="material-symbols-outlined auto-admin-add-sinhvien-v-007">task_alt</span>
+            </div>
+            <div class="auto-admin-add-sinhvien-v-008">Tài khoản sinh viên sẽ được tạo với mật khẩu mặc định.</div>
+        </div>
+    </div>
+    
+    <div class="form-main-mini">
+        <div class="auto-admin-add-sinhvien-v-009">
+            <a href="/BAITAPLON/client/Admin_Sinhvien" class="btn-form-cancel auto-admin-add-sinhvien-v-010">
+                <span class="material-symbols-outlined auto-admin-add-sinhvien-v-011">arrow_back</span> QUAY LẠI DANH SÁCH
+            </a>
+        </div>
+
+        <form method="POST" action="#" id="admin-student-create-form" data-confirm="Xác nhận thêm sinh viên mới vào hệ thống?">
+            <div class="form-section-title-mini auto-admin-add-sinhvien-v-012">
+                <div class="auto-admin-add-sinhvien-v-013"></div>
+                1. Thông tin tài khoản
+            </div>
+            
+            <div class="grid col-2 gap-1 auto-admin-add-sinhvien-v-009">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">User ID *</label>
+                    <input type="text" name="userId" placeholder="Ví dụ: sv2026001" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Mật khẩu mặc định *</label>
+                    <input type="password" name="password" value="123456" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini auto-admin-add-sinhvien-v-014">
+                    <label class="form-label-mini">Email hệ thống *</label>
+                    <input type="email" name="email" placeholder="example@gmail.com" class="form-control-sm" required>
+                </div>
+            </div>
+
+            <div class="form-section-title-mini auto-admin-add-sinhvien-v-012">
+                <div class="auto-admin-add-sinhvien-v-013"></div>
+                2. Thông tin cá nhân & đào tạo
+            </div>
+            
+            <div class="grid col-2 gap-1">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Họ và tên *</label>
+                    <input type="text" name="name" placeholder="Nguyễn Văn A" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Mã sinh viên *</label>
+                    <input type="text" name="studentCode" placeholder="MSSV" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Khoa quản lý *</label>
+                    <select name="facultyName" id="admin-student-create-faculty" class="form-control-sm" required>
+                        <option value="">-- Chọn Khoa --</option>
+                    </select>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Lớp học *</label>
+                    <select name="className" id="admin-student-create-class" class="form-control-sm" required>
+                        <option value="">-- Chọn Lớp --</option>
+                    </select>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Giới tính</label>
+                    <select name="gender" class="form-control-sm">
+                        <option value="Nam">Nam</option>
+                        <option value="Nữ">Nữ</option>
+                    </select>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Ngày sinh</label>
+                    <input type="date" name="dob" class="form-control-sm">
+                </div>
+            </div>
+
+            <div class="auto-admin-add-sinhvien-v-015">
+                <button type="submit" name="btnSave" class="btn btn-primary btn-sm auto-admin-add-sinhvien-v-016">
+                    TIẾP NHẬN SINH VIÊN
+                </button>
+                <a href="/BAITAPLON/client/Admin_Sinhvien" class="btn btn-outline btn-sm auto-admin-add-sinhvien-v-017">HỦY BỎ</a>
+            </div>
+        </form>
+    </div>
+</div>

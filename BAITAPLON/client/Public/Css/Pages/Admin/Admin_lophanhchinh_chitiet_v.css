@@ -1,0 +1,52 @@
+/* Auto-extracted from Admin/Admin_lophanhchinh_chitiet_v.html */
+.hero-chip {
+    background: rgba(255,255,255,0.1);
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.hero-chip span { font-size: 16px; color: var(--primary); }
+
+.auto-admin-lophanhchinh-chitiet-v-001 { margin-bottom: 1.5rem; }
+.auto-admin-lophanhchinh-chitiet-v-002 { display: flex; align-items: center; gap: 6px; color: var(--text-muted); font-size: 0.75rem; font-weight: 850; text-decoration: none; }
+.auto-admin-lophanhchinh-chitiet-v-003 { font-size: 16px; }
+.auto-admin-lophanhchinh-chitiet-v-004 { background: var(--primary); border-radius: 16px; padding: 25px; color: white; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1); margin-bottom: 2rem; position: relative; overflow: hidden; }
+.auto-admin-lophanhchinh-chitiet-v-005 { position: relative; z-index: 2; }
+.auto-admin-lophanhchinh-chitiet-v-006 { font-size: 0.65rem; text-transform: uppercase; font-weight: 950; letter-spacing: 1.5px; color: var(--primary); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 8px; }
+.auto-admin-lophanhchinh-chitiet-v-007 { font-size: 14px; }
+.auto-admin-lophanhchinh-chitiet-v-008 { display: flex; align-items: baseline; gap: 12px; margin-bottom: 1.25rem; }
+.auto-admin-lophanhchinh-chitiet-v-009 { font-size: 2rem; font-weight: 950; margin: 0; letter-spacing: -1px; }
+.auto-admin-lophanhchinh-chitiet-v-010 { font-family: monospace; font-size: 0.9rem; opacity: 0.6; font-weight: 700; }
+.auto-admin-lophanhchinh-chitiet-v-011 { display: flex; gap: 15px; }
+.auto-admin-lophanhchinh-chitiet-v-012 { position: absolute; right: -10px; bottom: -10px; opacity: 0.05; }
+.auto-admin-lophanhchinh-chitiet-v-013 { font-size: 100px; }
+.auto-admin-lophanhchinh-chitiet-v-014 { margin-bottom: 1.5rem; border-left: 4px solid #0ea5e9; }
+.auto-admin-lophanhchinh-chitiet-v-015 { display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; flex-wrap:wrap; }
+.auto-admin-lophanhchinh-chitiet-v-016 { font-size:0.78rem; color:#64748b; font-weight:900; text-transform:uppercase; }
+.auto-admin-lophanhchinh-chitiet-v-017 { font-size:0.95rem; color:#0f172a; font-weight:900; margin-top:4px; }
+.auto-admin-lophanhchinh-chitiet-v-018 { font-size:0.74rem; color:#475569; font-weight:700; margin-top:4px; }
+.auto-admin-lophanhchinh-chitiet-v-019 { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.auto-admin-lophanhchinh-chitiet-v-020 { min-width:260px; height:38px; }
+.auto-admin-lophanhchinh-chitiet-v-021 { height:38px; border-radius:10px; font-weight:900; }
+.auto-admin-lophanhchinh-chitiet-v-022 { margin-bottom: 1.5rem; border-left: 4px solid var(--primary); }
+.auto-admin-lophanhchinh-chitiet-v-023 { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.auto-admin-lophanhchinh-chitiet-v-024 { display: flex; align-items: center; gap: 10px; }
+.auto-admin-lophanhchinh-chitiet-v-025 { width: 32px; height: 32px; border-radius: 8px; background: var(--primary-light); color: var(--primary); display: flex; align-items: center; justify-content: center; }
+.auto-admin-lophanhchinh-chitiet-v-026 { font-size: 18px; }
+.auto-admin-lophanhchinh-chitiet-v-027 { margin: 0; font-size: 0.9rem; font-weight: 950; color: var(--secondary); }
+.auto-admin-lophanhchinh-chitiet-v-028 { margin: 0; min-width: 250px; }
+.auto-admin-lophanhchinh-chitiet-v-029 { height: 38px; }
+.auto-admin-lophanhchinh-chitiet-v-030 { padding: 0; overflow: hidden; border-radius: 12px; }
+.auto-admin-lophanhchinh-chitiet-v-031 { border: none; }
+.auto-admin-lophanhchinh-chitiet-v-032 { width: 100px; text-align: center; }
+.auto-admin-lophanhchinh-chitiet-v-033 { text-align: center; width: 100px; }
+.auto-admin-lophanhchinh-chitiet-v-034 { text-align: right; width: 140px; }
+.auto-admin-lophanhchinh-chitiet-v-035 { text-align: center; padding: 5rem 2rem; }
+.auto-admin-lophanhchinh-chitiet-v-036 { font-size: 2.5rem; opacity: 0.2; display: block; margin-bottom: 0.5rem; }
+.auto-admin-lophanhchinh-chitiet-v-037 { margin: 0; color: var(--text-muted); font-size: 0.8rem; font-weight: 600; }

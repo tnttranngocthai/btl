@@ -1,0 +1,165 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Academic_v.css">
+<script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+
+<div class="header-main auto-admin-hocbong-v-001">
+    <div class="auto-admin-hocbong-v-002">
+        <div class="auto-admin-hocbong-v-003">
+            <span class="material-symbols-outlined auto-admin-hocbong-v-004">workspace_premium</span>
+        </div>
+        <h2 class="title-main auto-admin-hocbong-v-005">Xét duyệt học bổng tự động</h2>
+    </div>
+    <p class="subtitle-main auto-admin-hocbong-v-006">Hệ thống phân tích và rà soát Top 5% sinh viên tiêu biểu.</p>
+</div>
+
+<div class="academic-stats-mini auto-admin-hocbong-v-007">
+    <div class="stat-mini primary">
+        <span class="mini-label"><span class="material-symbols-outlined">groups</span> SV Ngành</span>
+        <div id="admin-scholarships-total-students" class="mini-value">0</div>
+    </div>
+    <div class="stat-mini primary">
+        <span class="mini-label"><span class="material-symbols-outlined">military_tech</span> Chỉ tiêu (5%)</span>
+        <div id="admin-scholarships-limit" class="mini-value">0</div>
+    </div>
+    <div class="stat-mini success">
+        <span class="mini-label"><span class="material-symbols-outlined">emoji_events</span> Loại A/B</span>
+        <div id="admin-scholarships-top-ab" class="mini-value">0</div>
+    </div>
+    <div class="stat-mini warning">
+        <span class="mini-label"><span class="material-symbols-outlined">award_star</span> Loại C</span>
+        <div id="admin-scholarships-top-c" class="mini-value">0</div>
+    </div>
+</div>
+
+<div class="premium-filter-card">
+    <form action="#" method="POST" id="admin-scholarships-form">
+        <div class="filter-grid-mini auto-admin-hocbong-v-008">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khoa / Viện quản lý</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">account_balance</span>
+                    <select name="slFaculty" id="admin-scholarships-faculty" class="premium-select">
+                        <option value="">-- Tất cả khoa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Ngành đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">school</span>
+                    <select name="slNganh" id="admin-scholarships-major" class="premium-select">
+                        <option value="">-- Chọn ngành đào tạo --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khóa</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">badge</span>
+                    <select name="slKhoa" id="admin-scholarships-cohort" class="premium-select" disabled>
+                        <option value="">-- Tất cả khóa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Học kỳ xét</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">calendar_month</span>
+                    <select name="slTerm" id="admin-scholarships-term" class="premium-select">
+                        <option value="">-- Chọn học kỳ --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium auto-admin-hocbong-v-009">
+                    <button type="submit" id="admin-scholarships-submit" name="btnSubmit" class="btn btn-primary btn-sm auto-admin-hocbong-v-010">
+                    <span class="material-symbols-outlined auto-admin-hocbong-v-011">analytics</span> 
+                    TRA CỨU
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-hocbong-v-012">
+    <div class="table-container auto-admin-hocbong-v-013">
+        <table id="scholarshipTable" class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-admin-hocbong-v-014">Hạng</th>
+                    <th>Sinh viên</th>
+                    <th class="auto-admin-hocbong-v-015">Lớp</th>
+                    <th class="auto-admin-hocbong-v-016">TC</th>
+                    <th class="auto-admin-hocbong-v-017">GPA</th>
+                    <th class="auto-admin-hocbong-v-016">ĐRL</th>
+                    <th class="auto-admin-hocbong-v-018">Xếp loại</th>
+                    <th class="auto-admin-hocbong-v-019">Mức thưởng</th>
+                </tr>
+            </thead>
+            <tbody id="admin-scholarships-tbody">
+                <tr>
+                    <td colspan="8" class="auto-admin-hocbong-v-020">
+                        Chưa có dữ liệu xét duyệt.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div id="admin-scholarships-pending-note" class="card auto-admin-hocbong-v-021">
+    <p class="auto-admin-hocbong-v-022"></p>
+</div>
+
+<div id="admin-scholarships-pending-card" class="card auto-admin-hocbong-v-023">
+    <div class="auto-admin-hocbong-v-024">
+        Danh sách chờ điểm rèn luyện
+    </div>
+    <div class="table-container auto-admin-hocbong-v-013">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-admin-hocbong-v-025">Hạng GPA</th>
+                    <th>Sinh viên</th>
+                    <th class="auto-admin-hocbong-v-015">Lớp</th>
+                    <th class="auto-admin-hocbong-v-016">TC</th>
+                    <th class="auto-admin-hocbong-v-017">GPA</th>
+                    <th class="auto-admin-hocbong-v-026">ĐRL</th>
+                    <th>Lý do tạm treo</th>
+                </tr>
+            </thead>
+            <tbody id="admin-scholarships-pending-tbody">
+                <tr>
+                    <td colspan="7" class="auto-admin-hocbong-v-027">
+                        Không có sinh viên chờ điểm rèn luyện.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="auto-admin-hocbong-v-028">
+    <form id="admin-scholarships-notify-form" method="POST" action="#" data-confirm="Xác nhận gửi thông báo học bổng đến sinh viên đủ điều kiện?" class="auto-admin-hocbong-v-029">
+        <button type="submit" id="admin-scholarships-notify" name="btnNotifyScholarship" class="btn btn-primary btn-sm" disabled title="Chỉ gửi cho học kỳ liền trước hiện tại">
+            <span class="material-symbols-outlined auto-admin-hocbong-v-011">campaign</span> GỬI THÔNG BÁO HỌC BỔNG
+        </button>
+    </form>
+
+    <button id="admin-scholarships-export" onclick="exportExcel()" class="btn btn-outline btn-sm auto-admin-hocbong-v-030">
+        <span class="material-symbols-outlined auto-admin-hocbong-v-011">sim_card_download</span> XUẤT EXCEL
+    </button>
+</div>
+<div class="card auto-admin-hocbong-v-031">
+    <p class="auto-admin-hocbong-v-022">
+        Chỉ được gửi thông báo học bổng cho học kỳ liền trước hiện tại.
+    </p>
+</div>
+
+<div class="card auto-admin-hocbong-v-032">
+    <p class="auto-admin-hocbong-v-033">
+        Danh sách học bổng đã loại các sinh viên có học phần trượt trong học kỳ xét. Khóa 74 xử lý theo diện thi lại, từ khóa 75 trở đi xử lý theo diện học lại.
+    </p>
+</div>

@@ -1,0 +1,105 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Forms_v.css">
+
+<div class="form-layout-mini">
+    <div class="form-sidebar-mini">
+        <div class="auto-admin-add-giaovien-v-001">
+            <span class="material-symbols-outlined auto-admin-add-giaovien-v-002">person_add</span>
+            Hệ thống đào tạo
+        </div>
+        <h2 class="auto-admin-add-giaovien-v-003">Thêm mới Giảng viên</h2>
+        <p class="auto-admin-add-giaovien-v-004">Khởi tạo hồ sơ giảng viên mới. Hệ thống sẽ tự động đồng bộ tài khoản truy cập.</p>
+        
+        <div class="auto-admin-add-giaovien-v-005">
+            <div class="auto-admin-add-giaovien-v-006">
+                <span class="material-symbols-outlined auto-admin-add-giaovien-v-007">verified_user</span>
+            </div>
+            <div class="auto-admin-add-giaovien-v-008">Tài khoản sẽ được kích hoạt ngay sau khi lưu.</div>
+        </div>
+    </div>
+    
+    <div class="form-main-mini">
+        <div class="auto-admin-add-giaovien-v-009">
+            <a href="/BAITAPLON/client/Admin_Giaovien" class="btn-form-cancel auto-admin-add-giaovien-v-010">
+                <span class="material-symbols-outlined auto-admin-add-giaovien-v-011">arrow_back</span> QUAY LẠI DANH SÁCH
+            </a>
+        </div>
+
+        <form method="POST" action="#" id="admin-teacher-create-form" data-confirm="Xác nhận thêm giảng viên mới vào hệ thống?">
+            <div class="form-section-title-mini auto-admin-add-giaovien-v-012">
+                <div class="auto-admin-add-giaovien-v-013"></div>
+                1. Thông tin tài khoản đăng nhập
+            </div>
+            
+            <div class="grid col-2 gap-1 auto-admin-add-giaovien-v-009">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Mã giảng viên *</label>
+                    <input type="text" name="teacher_code" placeholder="VD: GVUTT01" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Email nội bộ *</label>
+                    <input type="email" name="email" placeholder="email@utt.edu.vn" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Mật khẩu khởi tạo *</label>
+                    <input type="password" name="password" class="form-control-sm" required>
+                </div>
+            </div>
+
+            <div class="form-section-title-mini auto-admin-add-giaovien-v-012">
+                <div class="auto-admin-add-giaovien-v-013"></div>
+                2. Hồ sơ & Công tác
+            </div>
+            
+            <div class="grid col-2 gap-1">
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Họ và tên *</label>
+                    <input type="text" name="name" placeholder="VD: Nguyễn Văn A" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Khoa / Viện trực thuộc *</label>
+                    <select name="faculty_id" id="admin-teacher-create-faculty" class="form-control-sm" required>
+                        <option value="">-- Chọn Khoa --</option>
+                    </select>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Giới tính</label>
+                    <select name="gender" class="form-control-sm">
+                        <option value="Nam">Nam</option>
+                        <option value="Nữ">Nữ</option>
+                    </select>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Học vị</label>
+                    <input type="text" name="degree" placeholder="VD: Thạc sĩ" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Bộ môn phụ trách *</label>
+                    <select name="department_id" id="admin-teacher-create-department" class="form-control-sm" required>
+                        <option value="">-- Chọn bộ môn --</option>
+                    </select>
+                </div>
+                <div class="form-group-mini auto-admin-add-giaovien-v-014">
+                    <label class="form-label-mini auto-admin-add-giaovien-v-015">
+                        <input type="checkbox" name="is_department_head" value="1">
+                        <span>Phân quyền trưởng bộ môn</span>
+                    </label>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Ngày sinh</label>
+                    <input type="date" name="birthday" class="form-control-sm" required>
+                </div>
+                <div class="form-group-mini">
+                    <label class="form-label-mini">Số điện thoại</label>
+                    <input type="text" name="phone" class="form-control-sm" required>
+                </div>
+            </div>
+
+            <div class="auto-admin-add-giaovien-v-016">
+                <button type="submit" name="btnLuuAdmin" class="btn btn-primary btn-sm auto-admin-add-giaovien-v-017">
+                    LƯU HỒ SƠ GIẢNG VIÊN
+                </button>
+                <a href="/BAITAPLON/client/Admin_Giaovien" class="btn btn-outline btn-sm auto-admin-add-giaovien-v-018">HỦY BỎ</a>
+            </div>
+        </form>
+    </div>
+</div>

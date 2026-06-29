@@ -1,0 +1,96 @@
+/* Retake Management (Hoc Lai) Styles */
+
+.hl-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.hl-stat-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    border-left: 5px solid var(--border);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.hl-stat-card .label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.hl-stat-card .value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    color: var(--secondary);
+}
+
+.hl-stat-card .value.primary { color: var(--primary); }
+.hl-stat-card .value.danger { color: var(--danger); }
+
+.filter-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) auto auto;
+    gap: 1.25rem;
+    align-items: flex-end;
+}
+
+.hl-badge-success { background: #dcfce7; color: #166534; }
+.hl-badge-danger { background: #fee2e2; color: #991b1b; }
+
+.money-badge {
+    font-weight: 700;
+    color: var(--danger);
+}
+/* Auto-extracted from Admin/Admin_HocLai_v.html */
+.mini-badge-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    padding: 0 10px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 0.72rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.auto-admin-hoclai-v-001 { margin-bottom: 2rem; }
+.auto-admin-hoclai-v-002 { display: flex; align-items: center; gap: 12px; margin-bottom: 0.5rem; }
+.auto-admin-hoclai-v-003 { width: 38px; height: 38px; border-radius: 10px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(15, 23, 42, 0.2); }
+.auto-admin-hoclai-v-004 { font-size: 22px; }
+.auto-admin-hoclai-v-005 { margin: 0; font-size: 1.4rem; }
+.auto-admin-hoclai-v-006 { font-size: 0.85rem; }
+.auto-admin-hoclai-v-007 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.auto-admin-hoclai-v-008 { font-size: 1rem; font-weight: 950; color: var(--secondary); margin-top: 4px; }
+.auto-admin-hoclai-v-009 { font-size: 1.1rem; font-weight: 950; color: var(--primary); margin-top: 4px; }
+.auto-admin-hoclai-v-010 { font-size: 0.7rem; opacity: 0.7; }
+.auto-admin-hoclai-v-011 { grid-template-columns: 1fr 1fr 1fr 1fr 1fr; }
+.auto-admin-hoclai-v-012 { font-size: 0.7rem; color: var(--text-muted); font-weight: 700; margin: 0; }
+.auto-admin-hoclai-v-013 { background: var(--primary); min-width: 250px; height: 38px; border-radius: 12px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1); }
+.auto-admin-hoclai-v-014 { font-size: 18px; }
+.auto-admin-hoclai-v-015 { padding: 0; overflow: hidden; border-radius: 12px; }
+.auto-admin-hoclai-v-016 { border: none; }
+.auto-admin-hoclai-v-017 { width: 50px; text-align: center; }
+.auto-admin-hoclai-v-018 { text-align: center; width: 90px; }
+.auto-admin-hoclai-v-019 { text-align: center; width: 95px; }
+.auto-admin-hoclai-v-020 { text-align: center; width: 150px; }
+.auto-admin-hoclai-v-021 { text-align: center; width: 60px; }
+.auto-admin-hoclai-v-022 { text-align: right; width: 130px; }
+.auto-admin-hoclai-v-023 { text-align: center; padding: 5rem 1rem; color: var(--text-muted); font-size: 0.85rem; }
+.auto-admin-hoclai-v-024 { font-size: 2.5rem; opacity: 0.2; display: block; margin-bottom: 0.5rem; }
+.auto-admin-hoclai-v-025 { margin-top: 1rem; display: flex; justify-content: flex-end; }
+.auto-admin-hoclai-v-026 { border-color: var(--secondary); color: var(--secondary); }
+
+#tableHocLai.policy-retake-only .col-relearn,
+#tableHocLai.policy-relearn-only .col-retake {
+    display: none;
+}

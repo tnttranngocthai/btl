@@ -1,0 +1,100 @@
+<div class="header-main auto-admin-department-v-001">
+    <div class="auto-admin-department-v-002">
+        <div class="auto-admin-department-v-003">
+            <span class="material-symbols-outlined">apartment</span>
+        </div>
+        <h2 class="title-main auto-admin-department-v-004">Phòng ban Admin</h2>
+    </div>
+    <p class="subtitle-main auto-admin-department-v-005">Gán người phụ trách cho từng phòng ban để truy vết rõ đơn vị xử lý khi duyệt workflow.</p>
+</div>
+
+<div id="assignment-form" class="card auto-admin-department-v-006">
+    <form method="POST" id="admin-departments-form" action="#">
+        <div class="filter-grid-mini auto-admin-department-v-007">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Phòng ban</label>
+                <div class="filter-input-group">
+                    <select name="department_id" id="admin-departments-department" class="premium-select" required>
+                        <option value="">-- Chọn phòng --</option>
+                    </select>
+                </div>
+            </div>
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Tài khoản admin</label>
+                <div class="filter-input-group">
+                    <select name="user_id" id="admin-departments-user" class="premium-select" required>
+                        <option value="">-- Chọn admin --</option>
+                    </select>
+                </div>
+            </div>
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Tên người phụ trách</label>
+                <div class="filter-input-group">
+                    <input type="text" name="display_name" id="admin-departments-display-name" class="premium-input" placeholder="VD: Nguyễn Văn A" value="" required>
+                </div>
+            </div>
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Chức danh</label>
+                <div class="filter-input-group">
+                    <input type="text" name="title" id="admin-departments-title" class="premium-input" placeholder="VD: Chuyên viên chính" value="">
+                </div>
+            </div>
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Phụ trách việc gì</label>
+                <div class="filter-input-group">
+                    <input type="text" name="responsibility" id="admin-departments-responsibility" class="premium-input" placeholder="VD: Duyệt phúc khảo, duyệt sửa điểm" value="" required>
+                </div>
+                <label class="auto-admin-department-v-008">
+                    <input type="checkbox" name="is_primary" id="admin-departments-primary" value="1">
+                    <span>Đặt làm đầu mối chính</span>
+                </label>
+            </div>
+            <div>
+                <input type="hidden" name="assignment_id" id="admin-departments-assignment-id" value="0">
+                <button type="submit" id="admin-departments-submit" class="btn btn-primary auto-admin-department-v-009">LƯU</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-department-v-010">
+    <div class="auto-admin-department-v-011">PHÂN CÔNG HIỆN TẠI</div>
+    <div class="table-container auto-admin-department-v-012">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Phòng ban</th>
+                    <th>Tên người phụ trách</th>
+                    <th>Người phụ trách</th>
+                    <th>Vai trò / Phụ trách</th>
+                    <th>Ngày gán</th>
+                    <th class="auto-admin-department-v-013">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody id="admin-departments-assignments">
+                <tr><td colspan="6" class="auto-admin-department-v-014">Đang tải phân công phòng ban...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="card auto-admin-department-v-015">
+    <div class="auto-admin-department-v-011">NHẬT KÝ PHÂN CÔNG PHÒNG BAN</div>
+    <div class="table-container auto-admin-department-v-012">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Phòng ban</th>
+                    <th>Admin</th>
+                    <th>Hành động</th>
+                    <th>Người thay đổi</th>
+                    <th>Ghi chú</th>
+                    <th class="auto-admin-department-v-016">Thời gian</th>
+                </tr>
+            </thead>
+            <tbody id="admin-departments-logs">
+                <tr><td colspan="6" class="auto-admin-department-v-014">Đang tải nhật ký phân công phòng ban...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>

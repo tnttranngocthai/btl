@@ -1,0 +1,75 @@
+<div class="header-main auto-admin-quanlygiaovien-v-001">
+    <div class="auto-admin-quanlygiaovien-v-002">
+        <div class="auto-admin-quanlygiaovien-v-003">
+            <span class="material-symbols-outlined auto-admin-quanlygiaovien-v-004">person_celebrate</span>
+        </div>
+        <h2 class="title-main auto-admin-quanlygiaovien-v-005">Quản lý Giảng viên</h2>
+    </div>
+    <p class="subtitle-main auto-admin-quanlygiaovien-v-006">Danh sách và thông tin chi tiết giảng viên toàn trường.</p>
+</div>
+
+<div class="premium-filter-card">
+    <form action="#" method="POST" id="admin-teachers-form">
+        <div class="filter-grid-mini auto-admin-quanlygiaovien-v-007">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Tìm kiếm giảng viên</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">person_search</span>
+                    <input type="text" name="txtSearch" id="admin-teachers-keyword" class="premium-input" 
+                           value="" 
+                           placeholder="Nhập tên hoặc mã định danh...">
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khoa / Viện đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">account_balance</span>
+                    <select name="slFaculty" id="admin-teachers-faculty" class="premium-select">
+                        <option value="">-- Tất cả khoa / viện --</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-action-box">
+            <div class="auto-admin-quanlygiaovien-v-008">
+                <a href="/BAITAPLON/client/Admin_Giaovien/ImportExcel" id="admin-teachers-import-link" class="btn btn-outline btn-sm auto-admin-quanlygiaovien-v-009">
+                    <span class="material-symbols-outlined auto-admin-quanlygiaovien-v-010">cloud_upload</span> NHẬP (XLSX)
+                </a>
+                <button type="submit" name="btnXuatexcel" id="admin-teachers-export" class="btn btn-outline btn-sm auto-admin-quanlygiaovien-v-011">
+                    <span class="material-symbols-outlined auto-admin-quanlygiaovien-v-010">cloud_download</span> XUẤT BÁO CÁO
+                </button>
+            </div>
+            <a href="/BAITAPLON/client/Admin_Giaovien/Add_giaovien" id="admin-teachers-add" class="btn btn-primary btn-sm auto-admin-quanlygiaovien-v-012">
+                <span class="material-symbols-outlined auto-admin-quanlygiaovien-v-010">add_task</span> THÊM GIẢNG VIÊN MỚI
+            </a>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-quanlygiaovien-v-013">
+    <div class="table-container auto-admin-quanlygiaovien-v-014">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th>Giảng viên</th>
+                    <th class="auto-admin-quanlygiaovien-v-015">Mã GV</th>
+                    <th class="auto-admin-quanlygiaovien-v-016">Học vị</th>
+                    <th>Khoa / Viện</th>
+                    <th>Bộ môn</th>
+                    <th class="auto-admin-quanlygiaovien-v-017">Trạng thái</th>
+                    <th class="auto-admin-quanlygiaovien-v-018">Lịch dạy</th> 
+                    <th class="auto-admin-quanlygiaovien-v-019">Tác vụ</th>
+                </tr>
+            </thead>
+            <tbody id="admin-teachers-tbody">
+                <tr>
+                    <td colspan="8" class="auto-admin-quanlygiaovien-v-020">
+                        Không tìm thấy dữ liệu.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

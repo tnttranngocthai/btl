@@ -1,0 +1,142 @@
+/* Auto-extracted from Admin/Admin_import_sinhvien_v.html */
+/* Tổng thể container */
+    .import-container {
+        background: #fdfdfd;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        font-family: 'Inter', -apple-system, sans-serif;
+        color: #1e293b;
+    }
+
+    /* Card trung tâm */
+    .import-card {
+        width: 100%;
+        max-width: 500px;
+        background: #ffffff;
+        border-radius: 24px;
+        padding: 40px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+        border: 1px solid #f1f5f9;
+        position: relative;
+    }
+
+    /* Nút đóng góc trên */
+    .close-btn {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        text-decoration: none;
+        color: #94a3b8;
+        transition: 0.2s;
+    }
+
+    .close-btn:hover {
+        color: #ef4444;
+    }
+
+    .import-header {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .import-header h2 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 0 10px 0;
+        letter-spacing: -0.02em;
+    }
+
+    .import-header p {
+        font-size: 0.9rem;
+        color: #64748b;
+    }
+
+    /* Vùng Dropzone */
+    .dropzone-area {
+        position: relative;
+        border: 2px dashed #e2e8f0;
+        border-radius: 16px;
+        padding: 40px 20px;
+        text-align: center;
+        background: #f4fdfa;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        overflow: hidden;
+    }
+
+    .dropzone-area:hover {
+        border-color: #3b82f6;
+        background: #f1f5f9;
+    }
+
+    .dropzone-area input[type="file"] {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .upload-icon {
+        width: 56px;
+        height: 56px;
+        background: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        color: #3b82f6;
+    }
+
+    #fileName {
+        font-weight: 600;
+        color: #334155;
+        margin-bottom: 5px;
+    }
+
+    /* Nút bấm chính */
+    .submit-btn {
+        width: 100%;
+        margin-top: 25px;
+        height: 52px;
+        border: none;
+        background: #1e293b;
+        color: white;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.2s;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    .submit-btn:hover {
+        background: #0f172a;
+        transform: none;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+
+    .submit-btn:active {
+        transform: none;
+    }
+
+    /* Ghi chú chân trang */
+    .footer-note {
+        margin-top: 20px;
+        padding: 12px;
+        background: #fffbeb;
+        border-radius: 10px;
+        border-left: 3px solid #f59e0b;
+        color: #92400e;
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+
+.auto-admin-import-sinhvien-v-001 { font-size: 28px; }
+.auto-admin-import-sinhvien-v-002 { font-size: 0.8rem; color: #94a3b8; }

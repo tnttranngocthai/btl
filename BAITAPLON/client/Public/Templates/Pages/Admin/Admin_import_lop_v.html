@@ -1,0 +1,27 @@
+
+
+    <h3>Nhập danh sách lớp</h3>
+    
+    <form action="#" method="POST" id="admin-class-import-form" enctype="multipart/form-data" data-confirm="Xác nhận nhập danh sách lớp từ tệp Excel này?">
+        <div class="form-group">
+            <input type="file" name="txtfile" class="form-control" accept=".xlsx, .xls" required>
+        </div>
+
+        <div class="btn-group">
+            <a href="/BAITAPLON/client/Admin_Lop/Get_data" class="btn btn-secondary">
+                Quay lại
+            </a>
+            
+            <button type="submit" name="btnUpload" class="btn btn-primary">
+                Xác nhận nhập
+            </button>
+        </div>
+    </form>
+
+    <p>
+        <i>
+            <strong>Cấu trúc file:</strong><br>
+            Cột A: Mã lớp | Cột B: Tên lớp | Cột C: Tên khoa | Cột D: Tên ngành
+        </i>
+    </p>
+</div>

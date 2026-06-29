@@ -1,0 +1,60 @@
+<div class="nav-header auto-admin-quanlygiaovien-lichday-v-001" id="admin-teacher-schedules-page" data-teacher-id="">
+    <a href="/BAITAPLON/client/Admin_Giaovien" class="back-btn auto-admin-quanlygiaovien-lichday-v-002">
+        <span class="material-symbols-outlined auto-admin-quanlygiaovien-lichday-v-003">arrow_back</span> 
+        QUẢN LÝ GIẢNG VIÊN
+    </a>
+</div>
+
+<div class="hero-banner-mini auto-admin-quanlygiaovien-lichday-v-004">
+    <div class="auto-admin-quanlygiaovien-lichday-v-005">
+        <span class="material-symbols-outlined auto-admin-quanlygiaovien-lichday-v-006">calendar_month</span>
+        Kế hoạch giảng dạy chi tiết
+    </div>
+    <div class="auto-admin-quanlygiaovien-lichday-v-007">
+        <h2 id="admin-teacher-schedules-name" class="auto-admin-quanlygiaovien-lichday-v-008">GV: --</h2>
+        <div id="admin-teacher-schedules-code" class="auto-admin-quanlygiaovien-lichday-v-009">#--</div>
+    </div>
+    <div class="auto-admin-quanlygiaovien-lichday-v-010">
+        <div id="admin-teacher-schedules-faculty" class="auto-admin-quanlygiaovien-lichday-v-011">
+            <span class="material-symbols-outlined auto-admin-quanlygiaovien-lichday-v-012">account_balance</span>
+            --
+        </div>
+    </div>
+</div>
+
+<div class="card compact-card auto-admin-quanlygiaovien-lichday-v-013">
+    <form method="POST" id="admin-teacher-schedules-form">
+        <div class="grid col-2 gap-1">
+            <div class="form-group-mini">
+                <label class="form-label-mini">Lọc theo Học kỳ:</label>
+                <select name="slTerm" id="admin-teacher-schedules-term" class="form-control-sm">
+                    <option value="Tất cả">Tất cả các học kỳ</option>
+                </select>
+            </div>
+            <div class="form-group-mini">
+                <label class="form-label-mini">Lọc theo Lớp học phần:</label>
+                <select name="slClass" id="admin-teacher-schedules-class" class="form-control-sm">
+                    <option value="Tất cả lớp">Tất cả lớp được phân công</option>
+                </select>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-quanlygiaovien-lichday-v-014">
+    <div class="table-container auto-admin-quanlygiaovien-lichday-v-015">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-admin-quanlygiaovien-lichday-v-016">Kỳ</th>
+                    <th>Học phần & Lớp phối hợp</th>
+                    <th class="auto-admin-quanlygiaovien-lichday-v-017">Mã HP</th>
+                    <th class="auto-admin-quanlygiaovien-lichday-v-018">Trạng thái</th>
+                </tr>
+            </thead>
+            <tbody id="admin-teacher-schedules-tbody">
+                <tr><td colspan="4" class="auto-admin-quanlygiaovien-lichday-v-019">Chưa có lịch dạy được phân công.</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,17 @@
+Options -Indexes
+RewriteEngine On
+
+# Preserve Authorization header for Bearer token API calls
+RewriteCond %{HTTP:Authorization} .
+RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Old root frontend path is redirected to the real client entry.
+RewriteRule ^frontend\.php$ client/ [R=302,L]
+
+# Client SPA routes: /BAITAPLON/client/login, /BAITAPLON/client/Admin_Dashboard, ...
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^client(/.*)?$ client/index.php [QSA,L]
+
+# Root opens the client.
+RewriteRule ^$ client/ [R=302,L]

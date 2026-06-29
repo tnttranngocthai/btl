@@ -1,0 +1,123 @@
+<div class="settings-container-mini">
+    <div class="header-main auto-cai-dat-v-001">
+        <div class="auto-cai-dat-v-002">
+            <div class="auto-cai-dat-v-003">
+                <span class="material-symbols-outlined auto-cai-dat-v-004">security</span>
+            </div>
+            <h2 class="title-main auto-cai-dat-v-005">Cài đặt bảo mật</h2>
+        </div>
+        <p class="subtitle-main auto-cai-dat-v-006">Bảo vệ tài khoản và quản lý quyền truy cập hệ thống của bạn.</p>
+    </div>
+
+    <div class="auto-cai-dat-v-007">
+        <!-- Left: Major security actions -->
+        <div class="auto-cai-dat-v-008">
+            <!-- Change Password Card -->
+            <div class="card compact-card auto-cai-dat-v-009">
+                <div class="auto-cai-dat-v-010">
+                    <span class="material-symbols-outlined auto-cai-dat-v-011">lock_reset</span>
+                    <h3 class="auto-cai-dat-v-012">Đổi mật khẩu truy cập</h3>
+                </div>
+
+                <form method="POST" id="settings-password-form" action="#" class="grid col-2 gap-1">
+                    <div class="form-group-mini auto-cai-dat-v-013">
+                        <label class="form-label-mini">Mật khẩu hiện tại</label>
+                        <input type="password" name="current_password" class="form-control-sm" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="form-group-mini">
+                        <label class="form-label-mini">Mật khẩu mới</label>
+                        <input type="password" name="new_password" class="form-control-sm" placeholder="Tối thiểu 6 ký tự" required>
+                    </div>
+
+                    <div class="form-group-mini">
+                        <label class="form-label-mini">Xác nhận mật khẩu mới</label>
+                        <input type="password" name="confirm_password" class="form-control-sm" placeholder="Nhập lại mật khẩu mới" required>
+                    </div>
+
+                    <div class="auto-cai-dat-v-014">
+                        <button type="submit" name="btnChangePassword" class="btn btn-primary btn-sm auto-cai-dat-v-015">
+                            <span class="material-symbols-outlined auto-cai-dat-v-016">vpn_key</span> CẬP NHẬT MẬT KHẨU
+                        </button>
+                        
+                        <div id="settings-password-feedback" class="auto-cai-dat-v-017">
+                            <span class="material-symbols-outlined auto-cai-dat-v-016">verified</span>
+                            <span data-feedback-text></span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Session Management -->
+            <div class="card compact-card auto-cai-dat-v-009">
+                 <div class="auto-cai-dat-v-018">
+                    <span class="material-symbols-outlined auto-cai-dat-v-011">devices</span>
+                    <h3 class="auto-cai-dat-v-012">Thiết bị đang đăng nhập</h3>
+                </div>
+                
+                <div class="session-list-mini">
+                    <div class="session-item-mini active">
+                        <div class="session-icon-mini"><span class="material-symbols-outlined">desktop_windows</span></div>
+                        <div class="session-info-mini">
+                            <p id="settings-device-name" class="device-name">Trình duyệt trên Thiết bị (Thiết bị hiện tại)</p>
+                            <p id="settings-device-ip" class="device-meta">IP: Không xác định</p>
+                        </div>
+                        <span class="session-badge">ĐANG HOẠT ĐỘNG</span>
+                    </div>
+                </div>
+
+                <div class="auto-cai-dat-v-019">
+                    <a href="#" class="logout-device-btn auto-cai-dat-v-020" data-api-logout="1" data-confirm="Bạn có chắc chắn muốn đăng xuất khỏi thiết bị hiện tại?">
+                        ĐĂNG XUẤT THIẾT BỊ NÀY
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Tips & Status -->
+        <div class="auto-cai-dat-v-008">
+            <div class="card compact-card auto-cai-dat-v-021">
+                <h4 class="auto-cai-dat-v-022">Mức độ bảo mật</h4>
+                <div class="auto-cai-dat-v-023">
+                    <div class="auto-cai-dat-v-024"></div>
+                </div>
+                <p class="auto-cai-dat-v-025">Tài khoản của bạn có mức bảo mật <strong>Khá</strong>. Hãy bật xác thực 2 lớp để tăng tối đa bảo vệ.</p>
+            </div>
+
+            <div class="card compact-card auto-cai-dat-v-026">
+                <h4 class="auto-cai-dat-v-027">Tùy chọn quyền riêng tư</h4>
+                <form method="POST" id="settings-preferences-form" action="#" data-confirm="Xác nhận lưu cài đặt hệ thống?">
+                    <div class="settings-list-mini">
+                        <div class="setting-toggle-mini">
+                            <div>
+                                <p class="s-title-mini">Hiển thị email công khai</p>
+                                <p class="s-desc-mini">Cho phép GV/SV khác thấy email của bạn.</p>
+                            </div>
+                            <label class="switch-mini">
+                                <input type="checkbox" name="show_email">
+                                <span class="slider-mini"></span>
+                            </label>
+                        </div>
+                        <div class="setting-toggle-mini">
+                            <div>
+                                <p class="s-title-mini">Thông báo đăng nhập</p>
+                                <p class="s-desc-mini">Gửi cảnh báo khi có thiết bị mới truy cập.</p>
+                            </div>
+                            <label class="switch-mini">
+                                <input type="checkbox" name="login_alert">
+                                <span class="slider-mini"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="auto-cai-dat-v-028">
+                        <button type="submit" class="btn btn-primary btn-sm auto-cai-dat-v-029">
+                            <span class="material-symbols-outlined auto-cai-dat-v-030">save</span>
+                            LƯU CÀI ĐẶT
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

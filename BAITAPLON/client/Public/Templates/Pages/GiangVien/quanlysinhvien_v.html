@@ -1,0 +1,82 @@
+<div class="header-main auto-quanlysinhvien-v-001">
+    <div class="auto-quanlysinhvien-v-002">
+        <div class="auto-quanlysinhvien-v-003">
+            <span class="material-symbols-outlined auto-quanlysinhvien-v-004">groups</span>
+        </div>
+        <h2 class="title-main auto-quanlysinhvien-v-005">Danh sách lớp học phần</h2>
+    </div>
+    <p class="subtitle-main auto-quanlysinhvien-v-006">Tra cứu nhanh sinh viên theo lớp và cập nhật trạng thái học tập.</p>
+</div>
+
+<div class="teacher-class-stats auto-quanlysinhvien-v-007">
+    <div class="card auto-quanlysinhvien-v-008">
+        <p class="auto-quanlysinhvien-v-009">Sinh viên hiển thị</p>
+        <p id="teacher-student-mgmt-count" class="auto-quanlysinhvien-v-010">0</p>
+    </div>
+    <div class="card auto-quanlysinhvien-v-008">
+        <p class="auto-quanlysinhvien-v-009">Lớp học phần đang chọn</p>
+        <p id="teacher-student-mgmt-selected-class" class="auto-quanlysinhvien-v-011">Tất cả lớp</p>
+    </div>
+    <div class="card auto-quanlysinhvien-v-008">
+        <p class="auto-quanlysinhvien-v-009">Từ khóa tìm kiếm</p>
+        <p id="teacher-student-mgmt-keyword-label" class="auto-quanlysinhvien-v-011">--</p>
+    </div>
+</div>
+
+<div class="premium-filter-card">
+    <form id="teacher-student-mgmt-form" method="POST" action="#">
+        <div class="filter-grid-mini auto-quanlysinhvien-v-012">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Tìm kiếm nhanh</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">search</span>
+                    <input type="text" id="teacher-student-mgmt-keyword" name="txtname" class="premium-input"
+                           placeholder="Mã SV, tên sinh viên..."
+                           value="">
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Lớp học phần</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">class</span>
+                    <select id="teacher-student-mgmt-class" name="ddlclass" class="premium-select">
+                        <option value="">-- Tất cả các lớp --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <button type="submit" class="btn btn-primary auto-quanlysinhvien-v-013">
+                    TÌM KIẾM
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-quanlysinhvien-v-014">
+    <div class="table-container auto-quanlysinhvien-v-015">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-quanlysinhvien-v-016">STT</th>
+                    <th>Thông tin sinh viên</th>
+                    <th class="auto-quanlysinhvien-v-017">Mã SV</th>
+                    <th class="auto-quanlysinhvien-v-018">Học phần / Lớp HP</th>
+                    <th class="auto-quanlysinhvien-v-017">Ngày sinh</th>
+                    <th class="auto-quanlysinhvien-v-019">Trạng thái</th>
+                    <th class="auto-quanlysinhvien-v-020">Hành động</th>
+                </tr>
+            </thead>
+            <tbody id="teacher-student-mgmt-tbody">
+                <tr>
+                    <td colspan="7" class="auto-quanlysinhvien-v-021">
+                        <span class="material-symbols-outlined auto-quanlysinhvien-v-022">person_search</span>
+                        Không tìm thấy sinh viên nào phù hợp.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,135 @@
+<link rel="stylesheet" href="/BAITAPLON/client/Public/Css/Pages/Admin/Admin_Academic_v.css">
+<script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+
+<div class="header-main auto-admin-hoclai-v-001">
+    <div class="auto-admin-hoclai-v-002">
+        <div class="auto-admin-hoclai-v-003">
+            <span class="material-symbols-outlined auto-admin-hoclai-v-004">school</span>
+        </div>
+        <h2 class="title-main auto-admin-hoclai-v-005">Quản lý Học lại / Thi lại</h2>
+    </div>
+    <p class="subtitle-main auto-admin-hoclai-v-006">Theo dõi từng học phần trượt, quy chế áp dụng theo khóa, trạng thái đã học lại hoặc thi lại và điểm sau xử lý.</p>
+</div>
+
+<div class="academic-stats-mini auto-admin-hoclai-v-007">
+    <div class="stat-mini danger">
+        <span class="mini-label"><span class="material-symbols-outlined">error</span> Lượt môn đang nợ</span>
+        <div id="admin-remediations-total" class="mini-value">0</div>
+    </div>
+    <div class="stat-mini primary">
+        <span class="mini-label"><span class="material-symbols-outlined">groups</span> Sinh viên liên quan</span>
+        <div id="admin-remediations-students" class="mini-value">0</div>
+    </div>
+    <div class="stat-mini warning">
+        <span class="mini-label"><span class="material-symbols-outlined">swap_horiz</span> Học lại / Thi lại</span>
+        <div id="admin-remediations-ratio" class="mini-value-small auto-admin-hoclai-v-008">
+            0 / 0
+        </div>
+    </div>
+    <div class="stat-mini primary">
+        <span class="mini-label"><span class="material-symbols-outlined">payments</span> Dự toán học lại</span>
+        <div id="admin-remediations-total-cost" class="mini-value-small auto-admin-hoclai-v-009">
+            0 <small class="auto-admin-hoclai-v-010">VNĐ</small>
+        </div>
+    </div>
+</div>
+
+<div class="premium-filter-card">
+    <form id="admin-remediations-form" action="#" method="POST">
+        <div class="filter-grid-mini auto-admin-hoclai-v-011">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khoa / Viện chủ quản</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">account_balance</span>
+                    <select id="admin-remediations-faculty" name="slFaculty" class="premium-select">
+                        <option value="">-- Chọn khoa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Ngành học chuyên sâu</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">school</span>
+                    <select id="admin-remediations-major" name="slNganh" class="premium-select">
+                        <option value="">-- Chọn ngành --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khóa</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">badge</span>
+                    <select id="admin-remediations-cohort" name="slKhoa" class="premium-select" disabled>
+                        <option value="">-- Tất cả khóa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Học kỳ phát sinh</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">calendar_month</span>
+                    <select id="admin-remediations-term" name="slTerm" class="premium-select">
+                        <option value="">-- Tất cả học kỳ --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Lớp hành chính</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">groups</span>
+                    <select id="admin-remediations-class" name="slClass" class="premium-select" disabled>
+                        <option value="">-- Tất cả lớp --</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        
+        <div class="filter-action-box">
+            <p class="auto-admin-hoclai-v-012">* Khóa 74 trượt thì thi lại. Từ khóa 75 trở đi trượt thì học lại toàn bộ học phần.</p>
+                <button type="submit" id="admin-remediations-submit" name="btnSubmit" class="btn btn-primary btn-sm auto-admin-hoclai-v-013">
+                <span class="material-symbols-outlined auto-admin-hoclai-v-014">radar</span> BẮT ĐẦU RÀ SOÁT
+            </button>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-hoclai-v-015">
+    <div class="table-container auto-admin-hoclai-v-016">
+        <table id="tableHocLai" class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-admin-hoclai-v-017">STT</th>
+                    <th>Sinh viên</th>
+                    <th>Học phần trượt</th>
+                    <th class="auto-admin-hoclai-v-018">Quy chế</th>
+                    <th class="auto-admin-hoclai-v-019">Điểm trượt</th>
+                    <th class="auto-admin-hoclai-v-019 col-retake">Đã thi lại?</th>
+                    <th class="auto-admin-hoclai-v-018 col-retake">Điểm thi lại</th>
+                    <th class="auto-admin-hoclai-v-019 col-relearn">Đã học lại?</th>
+                    <th class="auto-admin-hoclai-v-018 col-relearn">Điểm học lại</th>
+                    <th class="auto-admin-hoclai-v-020">Trạng thái</th>
+                    <th class="auto-admin-hoclai-v-021">ĐRL</th>
+                    <th class="auto-admin-hoclai-v-022">Chi phí dự kiến</th>
+                </tr>
+            </thead>
+            <tbody id="admin-remediations-tbody">
+                <tr>
+                    <td colspan="12" class="auto-admin-hoclai-v-023">
+                        <span class="material-symbols-outlined auto-admin-hoclai-v-024">assignment_turned_in</span>
+                        Chưa phát hiện học phần cần học lại hoặc thi lại.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="auto-admin-hoclai-v-025">
+    <button onclick="exportExcelHL()" class="btn btn-outline btn-sm auto-admin-hoclai-v-026">
+        <span class="material-symbols-outlined auto-admin-hoclai-v-014">local_atm</span> XUẤT BÁO CÁO HỌC LẠI / THI LẠI
+    </button>
+</div>

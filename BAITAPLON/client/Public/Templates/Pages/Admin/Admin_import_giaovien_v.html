@@ -1,0 +1,37 @@
+
+
+    <div class="import-box">
+        <div class="card card-minimal">
+            <div class="card-header-clean">
+                <h3>
+                    <span class="material-symbols-outlined auto-admin-import-giaovien-v-001">excel_attach</span>
+                    Nhập danh sách giáo viên
+                </h3>
+            </div>
+            
+            <div class="card-body file-upload-section">
+                <form action="#" method="POST" id="admin-teacher-import-form" enctype="multipart/form-data" data-confirm="Xác nhận nhập dữ liệu giảng viên từ tệp Excel này?">
+                    <div class="mb-4">
+                        <label for="txtfile" class="form-label-bold">Chọn tệp Excel từ máy tính</label>
+                        <input type="file" name="txtfile" id="txtfile" class="form-control custom-input-file" accept=".xlsx, .xls" required>
+                    </div>
+
+                    <div class="btn-group-custom">
+                        <button type="submit" name="btnUpload" class="btn-confirm">
+                            <span class="material-symbols-outlined auto-admin-import-giaovien-v-002">upload</span>
+                            Xác nhận nhập
+                        </button>
+                        <a href="/BAITAPLON/client/Admin_Giaovien/Get_data" class="btn-return">
+                            Quay lại
+                        </a>
+                    </div>
+                </form>
+
+                <div class="note-box">
+                    <strong>Thông tin tệp mẫu:</strong>
+                    <p>File phải gồm 9 cột theo đúng thứ tự: Mã GV, Họ tên, Email, Giới tính, Ngày sinh, SĐT, Địa chỉ, Khoa, Học vị.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

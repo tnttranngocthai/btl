@@ -1,0 +1,51 @@
+<div class="container auto-verify-code-v-001">
+    <!-- Left Side -->
+    <div class="left-side">
+        <div class="overlay">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA3oaxz-Tjbs58MX1rUWgYDRRiy1pHYeOThAhu2Y6qCWVR2v1TMm6RaBW18-8Ab8_5y7hYP8UT16GVnPp0bh_a7AiK3ijXWeNrcs-mTHYf3ZD5ipMAXJRbTgvU5b8JqqS0uE4rndcG9sWM2qO3CkNSYIsjAvrv27Ikw2bm9eIV130zrvzi_dE79yd7HK4SejW4dB3hWLWS8DLt4Ls8JIjd-1elfrBp4E4euzdkFJTOdVaD9ZOg-KCPiWpu5d7BlrFI-pLDcS-2aqkc" alt="Branding" />
+            <div class="gradient"></div>
+        </div>
+        <div class="left-content">
+            <div class="logo">
+                <span class="material-symbols-outlined">school</span>
+                <h2>UTT Portal</h2>
+            </div>
+            <h1>Bảo mật tài khoản</h1>
+            <p>Chúng tôi đã gửi mã xác nhận đến email đã đăng ký của bạn. Vui lòng kiểm tra và nhập mã để tiếp tục.</p>
+        </div>
+    </div>
+
+    <div class="right-side">
+        <div class="login-box auto-verify-code-v-002">
+            <a href="/BAITAPLON/client/login/forgotPassword" class="auto-verify-code-v-003">
+                <span class="material-symbols-outlined auto-verify-code-v-004">arrow_back</span>
+                Thay đổi thông tin
+            </a>
+            
+            <h1>Xác minh mã OTP</h1>
+            <p>Mã xác nhận được gửi tới: <b id="verify-code-masked-email" class="auto-verify-code-v-005">email của bạn</b></p>
+
+            <!-- Simulation Hint -->
+                <div data-demo-reset-code-wrap class="auto-verify-code-v-006">
+                    <span class="material-symbols-outlined auto-verify-code-v-007">info</span>
+                    Hệ thống giả lập: Mã của bạn là <span id="verify-code-demo-code" class="auto-verify-code-v-008"></span>
+                </div>
+            <form id="verify-code-form" method="POST" action="#">
+                <label for="otp_code">Mã xác nhận (6 chữ số)</label>
+                <div class="input-group">
+                    <span class="material-symbols-outlined">vibration</span>
+                    <input type="text" id="otp_code" name="otp_code" placeholder="Nhập mã 6 chữ số" maxlength="6" required autofocus autocomplete="one-time-code" />
+                </div>
+
+                <button type="submit" name="btnVerifyCode">Xác nhận mã</button>
+            </form>
+
+            <div class="divider">Không nhận được mã?</div>
+            <div class="support auto-verify-code-v-009">
+                <p class="auto-verify-code-v-010">
+                    Vui lòng đợi 60s để yêu cầu gửi lại mã hoặc liên hệ phòng Đào tạo nếu email không khả dụng.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

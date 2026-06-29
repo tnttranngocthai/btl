@@ -1,0 +1,95 @@
+<div class="header-main auto-admin-lophanhchinh-v-001">
+    <div class="auto-admin-lophanhchinh-v-002">
+        <div class="auto-admin-lophanhchinh-v-003">
+            <span class="material-symbols-outlined auto-admin-lophanhchinh-v-004">account_balance</span>
+        </div>
+        <h2 class="title-main auto-admin-lophanhchinh-v-005">Quản lý Lớp Hành chính</h2>
+    </div>
+    <p class="subtitle-main auto-admin-lophanhchinh-v-006">Phân bổ và quản lý danh sách lớp chính quy toàn trường.</p>
+</div>
+
+<div class="premium-filter-card">
+    <form id="admin-classes-form" method="POST" action="#">
+        <div class="filter-grid-mini auto-admin-lophanhchinh-v-007">
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Tìm kiếm lớp học</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">search</span>
+                    <input type="text" id="admin-classes-keyword" name="txtSearch" class="premium-input" 
+                           value=""
+                           placeholder="Mã/Tên lớp..."
+                           >
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Khoa / Viện đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">account_balance</span>
+                    <select id="admin-classes-faculty" name="slFaculty" class="premium-select">
+                        <option value="">-- Tất cả Khoa --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-item-premium">
+                <label class="filter-label-premium">Ngành học đào tạo</label>
+                <div class="filter-input-group">
+                    <span class="material-symbols-outlined filter-icon-premium">school</span>
+                    <select id="admin-classes-major" name="slNganh" class="premium-select">
+                        <option value="">-- Tất cả Ngành --</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-action-box">
+            <div class="auto-admin-lophanhchinh-v-008">
+                <a href="/BAITAPLON/client/Admin_Lop/ImportExcel" id="admin-classes-import-link" class="btn btn-outline btn-sm auto-admin-lophanhchinh-v-009">
+                    <span class="material-symbols-outlined auto-admin-lophanhchinh-v-010">cloud_upload</span> NHẬP (XLSX)
+                </a>
+                <button type="submit" id="admin-classes-export" name="btnExportExcel" class="btn btn-outline btn-sm auto-admin-lophanhchinh-v-011">
+                    <span class="material-symbols-outlined auto-admin-lophanhchinh-v-010">description</span> XUẤT (XLSX)
+                </button>
+            </div>
+            <a href="/BAITAPLON/client/Admin_Lop/Add_lop" id="admin-classes-add" class="btn btn-primary btn-sm auto-admin-lophanhchinh-v-012">
+                <span class="material-symbols-outlined auto-admin-lophanhchinh-v-010">add_circle</span> THÊM LỚP MỚI
+            </a>
+        </div>
+    </form>
+</div>
+
+<div class="card auto-admin-lophanhchinh-v-013">
+    <div class="table-container auto-admin-lophanhchinh-v-014">
+        <table class="table-sm">
+            <thead>
+                <tr>
+                    <th class="auto-admin-lophanhchinh-v-015">Mã lớp</th>
+                    <th>Tên Lớp Hành Chính</th>
+                    <th>Khoa Quản lý</th>
+                    <th>Ngành đào tạo</th>
+                    <th class="auto-admin-lophanhchinh-v-016">Hành động</th>
+                </tr>
+            </thead>
+            <tbody id="admin-classes-tbody">
+                <tr>
+                    <td colspan="5" class="auto-admin-lophanhchinh-v-017">
+                        <span class="material-symbols-outlined auto-admin-lophanhchinh-v-018">folder_off</span>
+                        Dữ liệu trống.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="auto-admin-lophanhchinh-v-019">
+    <p class="auto-admin-lophanhchinh-v-020">
+        Tổng cộng: <span id="admin-classes-total" class="auto-admin-lophanhchinh-v-021">0</span> lớp
+    </p>
+    <div class="auto-admin-lophanhchinh-v-022">
+        <button class="btn btn-outline btn-sm auto-admin-lophanhchinh-v-023" disabled>TRƯỚC</button>
+        <button class="btn btn-primary btn-sm auto-admin-lophanhchinh-v-024">1</button>
+        <button class="btn btn-outline btn-sm auto-admin-lophanhchinh-v-023">SAU</button>
+    </div>
+</div>

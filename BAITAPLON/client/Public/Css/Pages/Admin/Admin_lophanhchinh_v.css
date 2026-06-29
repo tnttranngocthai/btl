@@ -1,0 +1,109 @@
+/* Class Management Styles */
+
+.filter-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.filter-main {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.search-field {
+    flex: 1;
+}
+
+.select-filters {
+    display: flex;
+    gap: 10px;
+}
+
+.action-bar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.btn-detail {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    background-color: var(--primary-light);
+    color: var(--primary) !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+    border-radius: var(--radius-sm);
+    transition: 0.2s;
+}
+
+.btn-detail:hover {
+    background-color: var(--primary);
+    color: var(--white) !important;
+}
+
+.pagination-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+    padding: 1rem;
+    background: white;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+}
+
+.page-controls {
+    display: flex;
+    gap: 5px;
+}
+
+.page-btn {
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.page-btn.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.page-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+/* Auto-extracted from Admin/Admin_lophanhchinh_v.html */
+.auto-admin-lophanhchinh-v-001 { margin-bottom: 2rem; }
+.auto-admin-lophanhchinh-v-002 { display: flex; align-items: center; gap: 12px; margin-bottom: 0.5rem; }
+.auto-admin-lophanhchinh-v-003 { width: 38px; height: 38px; border-radius: 10px; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(15, 23, 42, 0.2); }
+.auto-admin-lophanhchinh-v-004 { font-size: 22px; }
+.auto-admin-lophanhchinh-v-005 { margin: 0; font-size: 1.4rem; }
+.auto-admin-lophanhchinh-v-006 { font-size: 0.85rem; }
+.auto-admin-lophanhchinh-v-007 { grid-template-columns: 1.5fr 1fr 1fr; }
+.auto-admin-lophanhchinh-v-008 { display: flex; gap: 10px; }
+.auto-admin-lophanhchinh-v-009 { border-radius: 12px; border-color: var(--secondary); color: var(--secondary); height: 38px; }
+.auto-admin-lophanhchinh-v-010 { font-size: 18px; }
+.auto-admin-lophanhchinh-v-011 { border-radius: 12px; border-color: #10b981; color: #10b981; height: 38px; }
+.auto-admin-lophanhchinh-v-012 { background: var(--primary); font-weight: 950; margin: 0; border-radius: 12px; height: 38px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15); }
+.auto-admin-lophanhchinh-v-013 { padding: 0; overflow: hidden; border-radius: 12px; }
+.auto-admin-lophanhchinh-v-014 { border: none; }
+.auto-admin-lophanhchinh-v-015 { width: 100px; text-align: center; }
+.auto-admin-lophanhchinh-v-016 { text-align: right; width: 120px; }
+.auto-admin-lophanhchinh-v-017 { text-align: center; padding: 6rem 1rem; color: var(--text-muted); }
+.auto-admin-lophanhchinh-v-018 { font-size: 3rem; opacity: 0.2; display: block; margin-bottom: 1rem; }
+.auto-admin-lophanhchinh-v-019 { margin-top: 1rem; padding: 10px 1.5rem; background: #fff; border-radius: 12px; border: 1.5px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+.auto-admin-lophanhchinh-v-020 { font-size: 0.75rem; font-weight: 800; color: var(--secondary); margin: 0; }
+.auto-admin-lophanhchinh-v-021 { color: var(--primary); }
+.auto-admin-lophanhchinh-v-022 { display: flex; gap: 4px; }
+.auto-admin-lophanhchinh-v-023 { padding: 4px 12px; }
+.auto-admin-lophanhchinh-v-024 { padding: 4px 12px; background: var(--primary); }
